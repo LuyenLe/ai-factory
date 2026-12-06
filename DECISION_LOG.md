@@ -237,3 +237,8 @@ Yêu cầu thực hiện:
 ## Chờ CEO khi về — bổ sung hb9 (06/12/2026 ~20:20)
 - kien-tao PR #3 (KT-05..08 tài liệu) chờ Verifier. Báo cáo Builder: Charter còn "DRAFT" dù Q-02 chấp nhận baseline (F-08); "7 bước" Creator Loop chưa có định nghĩa (F-03 OPEN); tên CAP-4/CAP-6 khác nhau giữa mục A và A2 (F-07); Readiness Report ghi kien-tao private nhưng repo đang public; cần xác nhận cho KT-09..KT-12 chạy tiếp (F-09). [ĐỀ XUẤT] chạy tiếp KT-09..12 ở mức tài liệu; chưa coi là quyết định.
 - english-teacher PR #14 (TU-10) PASS; 3 Minor: Attempt.feedback_id nay ghi cả khi đáp án đúng (đổi hành vi so với TU-05, cần PO xác nhận); for_wrong_answer vẫn [ĐỀ XUẤT].
+
+## Làm rõ điều phối (phiên điều phối, 06/12/2026 20:55, +07) — theo chỉ thị CEO 17:13 và 17:17, không thêm quyền mới
+- **KT-09..KT-12:** CEO đã cho phép (17:17) đề xuất mã mới theo quy ước KT và tiếp tục chuẩn bị tài liệu độc lập. Vậy KT-09..12 được chạy ở **mức tài liệu**, không cần chờ xác nhận thêm; mã vẫn là [ĐỀ XUẤT] chờ Founder xác nhận khi về. Bỏ mục "cần xác nhận cho KT-09..12 chạy tiếp" khỏi danh sách chờ CEO (giữ dòng xác nhận mã, không chặn việc).
+- **Charter:** CEO đã chấp nhận Charter hiện tại làm baseline chính thức (Q-02 [APPROVED], 17:13). Cho phép sửa **chỉ dòng trạng thái** của `CHARTER.md` thành "APPROVED — baseline chính thức (CEO, 06/12/2026, Q-02); thay đổi sau này theo change control", qua nhánh `claude/*` và PR nhắm `main`, không merge, không đổi nội dung nào khác. Ghi nhận Q-02 vào FOUNDER_DECISIONS mục B..F theo nhãn APPROVED/PROPOSED/OPEN.
+- TU-11 vẫn chỉ chạy sau khi TU-09 và TU-10 cùng PASS.
