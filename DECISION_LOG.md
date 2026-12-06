@@ -264,3 +264,7 @@ Yêu cầu thực hiện:
 ## Chờ CEO khi về — bổ sung hb13 (06/12/2026 ~23:20)
 - english-teacher PR #15 (TU-11) Verifier PASS @9b1dabc (QA comment 7460481771): vitest 152/152, e2e 27/27, axe 0 vi phạm trên 21 route; hiệu năng là mô phỏng; chưa kiểm screen reader/thiết bị thật. [ĐỀ XUẤT] tên/định dạng tệp xuất v1 và UI mặc định tiếng Việt vẫn chờ PO.
 - Còn chờ Verifier: kien-tao PR #4, #5, #6, #7.
+
+## Chờ CEO khi về — bổ sung hb14 (07/12/2026 ~00:15)
+- kien-tao PR #4 (KT-09, head 498b44c) Verifier CONDITIONAL PASS (QA comment 7461355285): C1 tham chiếu mã F-xx sai (câu hỏi mở phải là OQ-xx; F-09 không tồn tại); C2 Q-05 bị liệt vào căn cứ [APPROVED] trong khi CEO giữ PROPOSED. Cần một vòng sửa của Builder (không chặn việc khác).
+- Còn chờ Verifier: kien-tao PR #5, #6, #7.
