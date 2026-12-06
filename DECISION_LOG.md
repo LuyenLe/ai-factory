@@ -51,3 +51,7 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 ### 2026-12-06 (trước 16:00) – CEO điều chỉnh N lần 2 [APPROVED]
 - N trước 16:00 ngày 06/12: 4 → 6 (tổng cả ngày tối đa 6; sau 16:00 hôm nay không mở thêm). Dùng 2 session còn lại cho TU-00 Recon rồi TU-01 ADR, trong phạm vi G0 (mở có điều kiện); ADR phải nằm trong khung AU-4 thì G1 mới mở. Chạm hạn mức tuần → tạm dừng theo ngoại lệ H-07.
 - Ghi chú vận hành (heartbeat): theo báo cáo mục 3.6, PR con chỉ mở khi PR cha có Verifier PASS. Session thứ 6 sẽ được quyết định sau khi TU-00 xong: nếu TU-01 xây xếp chồng lên TU-00 chưa có Verifier PASS thì vi phạm 3.6, nên ưu tiên Verifier cho TU-00; TU-01 để lượt kế. Nêu rõ trong báo cáo.
+
+### 2026-12-06 (trước 16:00) – CEO điều chỉnh N lần 3 [APPROVED]
+- N hôm nay 6 → 8 để mở TU-01 (Builder rồi Verifier độc lập). Trước khi tạo nhánh TU-01 kiểm điều kiện PR con (3.6) với PR english-teacher#4. ADR phải nằm trong khung AU-4 (React+Vite+TS, JSON, local-first IndexedDB, Vitest/Playwright/axe, không hosting, chi phí 0, license MIT/Apache/BSD/ISC); trong khung → G1 mở, lệch → BLOCKED chờ CEO. Không mở việc khác. Sau 16:00 N vẫn 8, không mở thêm.
+- Kiểm 3.6 lúc 2026-12-06T13:50:10+07:00: PR#4 open, head 9fb3d51 = verifier_pass_sha; PR#3 open, head 38f4362 = verifier_pass_sha; hợp lệ. TU-01 nhánh từ đầu nhánh PR#4.
