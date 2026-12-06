@@ -254,3 +254,9 @@ Yêu cầu thực hiện:
 - english-teacher PR #15 (TU-11) Verifier CONDITIONAL PASS @586a419: 152 vitest, 27 e2e, axe 0 vi phạm trên 21 route; hiệu năng là mô phỏng; Minor C1: tệp docs/evidence/TU-07-lcp.json lẫn trong diff (cần Builder hoàn nguyên). [ĐỀ XUẤT] tên/định dạng tệp xuất v1 và UI mặc định tiếng Việt chờ PO.
 - kien-tao PR #3: Builder đã sửa C1–C4, head 134ff57, chờ Verifier re-verify.
 - kien-tao PR #6 (KT-10, head bd77810) Builder xong, chờ Verifier; OPEN-10-01..08 trong tài liệu; mã KT-10 [ĐỀ XUẤT] chờ Founder.
+
+## Chờ CEO khi về — bổ sung hb12 (06/12/2026 ~23:15)
+- kien-tao PR #3 (KT-05..08) Verifier PASS @134ff57 (QA comment 7460437908); việc sửa dòng Status của CHARTER.md vẫn cần PR riêng.
+- english-teacher PR #15 (TU-11): Builder đã hoàn nguyên TU-07-lcp.json, head 9b1dabc, 152 vitest pass; chờ Verifier re-verify.
+- kien-tao PR #7 (KT-11, head 03dc585) Builder xong, chờ Verifier; OPEN-11-01..11 trong tài liệu (chuyên gia thẩm định, phạm vi AI Coach, người quyết tiêu chí đạt, nơi lưu hồ sơ vì repo public, nguồn lực); mã KT-11 [ĐỀ XUẤT] chờ Founder.
+- Chờ Verifier: kien-tao PR #4, #5, #6, #7 và english-teacher PR #15.
