@@ -38,3 +38,4 @@ timestamp_vn,date_vn,session_id,role,task,repo
 2026-12-06T23:07:00+07:00,2026-12-06,hb12-verifier-kt-pr3,Verifier,KT PR3 re-verify @134ff57,kien-tao
 2026-12-06T23:07:00+07:00,2026-12-06,hb12-builder-tu11-fix,Builder,TU-11 fix C1 (revert TU-07-lcp.json),english-teacher
 2026-12-06T23:07:00+07:00,2026-12-06,hb12-builder-kt11,Builder,KT-11,kien-tao
+2026-12-06T23:08:26+07:00,2026-12-06,hb13-verifier-tu11-reverify,Verifier,TU-11 PR15 re-verify @9b1dabc,english-teacher
