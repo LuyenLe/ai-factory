@@ -260,3 +260,7 @@ Yêu cầu thực hiện:
 - english-teacher PR #15 (TU-11): Builder đã hoàn nguyên TU-07-lcp.json, head 9b1dabc, 152 vitest pass; chờ Verifier re-verify.
 - kien-tao PR #7 (KT-11, head 03dc585) Builder xong, chờ Verifier; OPEN-11-01..11 trong tài liệu (chuyên gia thẩm định, phạm vi AI Coach, người quyết tiêu chí đạt, nơi lưu hồ sơ vì repo public, nguồn lực); mã KT-11 [ĐỀ XUẤT] chờ Founder.
 - Chờ Verifier: kien-tao PR #4, #5, #6, #7 và english-teacher PR #15.
+
+## Chờ CEO khi về — bổ sung hb13 (06/12/2026 ~23:20)
+- english-teacher PR #15 (TU-11) Verifier PASS @9b1dabc (QA comment 7460481771): vitest 152/152, e2e 27/27, axe 0 vi phạm trên 21 route; hiệu năng là mô phỏng; chưa kiểm screen reader/thiết bị thật. [ĐỀ XUẤT] tên/định dạng tệp xuất v1 và UI mặc định tiếng Việt vẫn chờ PO.
+- Còn chờ Verifier: kien-tao PR #4, #5, #6, #7.
