@@ -61,3 +61,11 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 2. "Không API ngoài" chỉ áp dụng runtime ứng dụng hay cả mạng lúc dev (npm registry, tải trình duyệt Playwright)? (Q-A3)
 3. R-1 (G0): Q-03 cấm công thức scoring nhưng spec §7 còn `score`/`best_score`; PO làm rõ trước TU-05/06.
 - Hệ quả: GATE-G1 BLOCKED; TU-02..TU-08 chờ. Việc không bị chặn còn lại: KT chờ Founder; không có TU english-teacher nào ngoài chuỗi G1.
+
+### 2026-12-06 – CEO quyết định G1 và điều chỉnh N [APPROVED] (trả lời Decision Packet G1)
+1. License: cho phép MPL-2.0 và BlueOak-1.0.0 cho gói dev/test/build, dùng nguyên bản, không sửa mã (axe-core, @axe-core/playwright, lightningcss, lru-cache). Gói runtime của ứng dụng chỉ MIT, Apache-2.0, BSD, ISC. Không đổi Vite, không bỏ axe.
+2. "Không API ngoài" chỉ áp dụng runtime ứng dụng (không API ngoài, không telemetry). Lúc phát triển được dùng npm registry, không dịch vụ ngoài khác; Playwright dùng Chrome hệ thống, không tải trình duyệt. Không telemetry phải kiểm chứng bằng rà gói; chưa kiểm chứng được thì UNKNOWN.
+3. Q-03: `score`, `best_score` là trường dữ liệu thô, null/UNKNOWN khi chưa có quy tắc; `is_correct` chỉ cho bài có đáp án đã duyệt. Không công thức tổng hợp, ngưỡng mastery, mastery_state, gợi ý ôn tập.
+- Hiệu lực: ADR TU-01 coi là nằm trong khung AU-4 theo ba điểm trên; **G1 = OPEN**. ADR đổi khỏi khung này thì BLOCKED lại chờ CEO. G2 vẫn theo AU-4 (7 thực thể + Verifier PASS).
+- N hôm nay 8 → 12 (còn 4 session), thay mọi giới hạn "không mở thêm" trước đó. Dùng cho TU-02 (Builder rồi Verifier độc lập) và việc kế tiếp không bị chặn; tuân thủ trần đồng thời và mục 3.6. Từ 07/12 N theo bảng đã ký.
+- Ghi chú vận hành: ADR-0001 (PR#5 @17167bf, CONDITIONAL PASS) không bị sửa để giữ verifier_pass_sha; các quyết định trên ghi ở đây và sẽ thành ADR bổ sung ở lượt sau. Kiểm 3.6 trước TU-02: PR#3 @38f4362, PR#4 @9fb3d51, PR#5 @17167bf đều open, head = verifier_pass_sha (xem lệnh kiểm).
