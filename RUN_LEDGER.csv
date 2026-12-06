@@ -26,4 +26,4 @@ timestamp_vn,date_vn,session_id,role,task,repo
 2026-12-06T18:14:00+07:00,2026-12-06,hb8-builder-tu10,Builder,TU-10,english-teacher
 2026-12-06T20:08:54+07:00,2026-12-06,hb9-verifier-tu10,Verifier,TU-10 PR14,english-teacher
 2026-12-06T20:08:54+07:00,2026-12-06,hb9-builder-kt05-08,Builder,KT-05..08,kien-tao
-2026-12-06T20:11:30+07:00,2026-12-06,hb9-builder-tu11,Builder,TU-11,english-teacher
+2026-12-06T20:11:30+07:00,2026-12-06,hb9-builder-tu09-fix1,Builder,TU-09 fix vong 1 (OBS-1),english-teacher
