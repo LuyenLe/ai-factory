@@ -102,3 +102,65 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 - Không merge: PR smoke #1 (cả hai repo), #2 hb2d của english-teacher.
 - Cập nhật cho HANDOVER_REPORT: câu "chưa PR nào được merge" không còn đúng sau mục này.
 - Chưa làm: chạy lại npm ci/test (kỳ vọng 133), test:e2e (kỳ vọng 20) trên `integration` mới; bật lại ruleset (việc của CEO); G3/G4; tắt heartbeat trước 14/12.
+
+## CEO/Founder — Quyết định BANYA Q-01..Q-13 (06/12/2026 17:13, +07) [APPROVED bởi CEO, nguyên văn từ chat]
+> Ghi bởi phiên chat theo chỉ thị của CEO. Mọi mục dưới đây là quyết định của CEO/Founder; heartbeat đọc mục này để mở lại KT-05..08. Cấm tự phê duyệt kiến trúc, bảo mật, ngân sách AI, G1.
+
+Tôi thống nhất phương án xử lý các câu hỏi BANYA như sau:
+
+**Q-01 — Sáu năng lực cốt lõi**
+Sử dụng bản dự thảo 6 năng lực GPT-6 đề xuất trong cuộc trao đổi này làm bản nháp chính thức để Founder review và duyệt câu chữ. Không tự thay đổi ý nghĩa triết lý.
+
+**Q-02:** Chấp nhận Product Charter hiện tại làm baseline chính thức. Các thay đổi sau này phải theo quy trình change control.
+
+**Q-03:** MVP đầu tiên chỉ phục vụ Founder. Không tài khoản, không đăng nhập, không thu phí, không phát hành cho người dùng khác. PRD đề xuất danh sách tính năng cụ thể, Founder duyệt trước khi triển khai.
+
+**Q-04:** Áp dụng nguyên tắc local-first:
+- Dữ liệu thuộc quyền kiểm soát của Founder.
+- Không tự động gửi dữ liệu cá nhân lên cloud hoặc dịch vụ bên ngoài.
+- Không đưa dữ liệu thật vào repository, đặc biệt repository công khai.
+- Founder có quyền xuất và xóa dữ liệu.
+- Phương án đồng bộ giữa thiết bị, backup, encryption và recovery phải được thiết kế, kiểm chứng trước khi phê duyệt kiến trúc.
+- Không mặc định rằng chỉ một thiết bị là phương án lưu trữ cuối cùng.
+
+**Q-05:** Chọn cấu trúc thử nghiệm 6 tuần:
+- 2 tuần TU-07: kiểm chứng Creator Loop thủ công.
+- 4 tuần Self-Pilot ứng dụng: chỉ bắt đầu sau khi TU-07 và các approval gate liên quan được thông qua.
+Không ép người dùng hoàn thành đủ 7 bước hoặc ghi chép hằng ngày. Thiếu dữ liệu phải ghi nhận là chưa đủ dữ liệu, không tự kết luận thất bại.
+
+**Q-06:** Giữ các nguyên tắc cấm trong Product Charter và bổ sung:
+- Không chẩn đoán hoặc đưa lời khuyên y tế/tâm lý thay chuyên gia.
+- Không phủ nhận cảm xúc hoặc dùng trạng thái cơ thể để mặc định bác bỏ vấn đề thực tế.
+- Không thao túng cảm xúc, tạo sự phụ thuộc vào AI hoặc ép duy trì streak.
+- Không sử dụng dữ liệu cá nhân ngoài mục đích đã được Founder đồng ý.
+- Không tự mở rộng tính năng, phát sinh chi phí hoặc sử dụng dịch vụ trả phí khi chưa được duyệt.
+
+**Q-07:** Chưa đặt KPI sản phẩm cứng. Self-Pilot vẫn cần chỉ số quan sát và bằng chứng hành vi, nhưng không biến chỉ số thành áp lực sử dụng.
+
+**Q-08:** Chuyên gia phù hợp phải review nội dung và Safety Gate trước khi bật AI Coach. Bắt buộc có thẩm định phù hợp trước khi mở rộng cho người dùng khác. TU-03 vẫn là blocker theo governance hiện tại.
+
+**Q-09:** Xác nhận BANYA là pilot thứ hai của AI Project Factory, sau English Teacher. Phân biệt rõ Factory Pilot với Self-Pilot của sản phẩm.
+
+**Q-10:** Chỉ Founder sử dụng trong MVP và Self-Pilot. Mở rộng đối tượng người dùng phải có quyết định riêng.
+
+**Q-11:** Ưu tiên PWA, mobile-first, hỗ trợ sử dụng trên điện thoại và máy tính. Chưa phê duyệt công nghệ lưu trữ, hosting, VPN hoặc cơ chế đồng bộ cho đến khi hoàn thành kiểm chứng kỹ thuật và bảo mật.
+
+**Q-12:** Không phát sinh chi phí định kỳ trong Self-Pilot. Mọi chi phí API AI, hosting hoặc dịch vụ bên ngoài cần được Founder duyệt riêng trước khi sử dụng.
+
+**Q-13:** Chỉ sử dụng nguồn lực còn dư sau RUVENIX, không đặt deadline cứng và không làm ảnh hưởng ưu tiên RUVENIX.
+
+### Yêu cầu tiếp theo (CEO)
+1. Cập nhật các câu trả lời được Founder chấp nhận vào FOUNDER_DECISIONS và các tài liệu liên quan.
+2. Phân biệt APPROVED, PROPOSED và OPEN.
+3. Không tự phê duyệt các quyết định kiến trúc, bảo mật, ngân sách AI hoặc triển khai G1.
+4. Hoàn thiện PRD ở mức tài liệu để Founder review.
+5. Chưa viết code, chưa bật AI Coach, chưa đưa dữ liệu thật vào hệ thống.
+6. Báo cáo các mâu thuẫn hoặc dependency còn tồn tại, không tự giải quyết bằng cách thay đổi quyết định của Founder.
+Dừng sau khi hoàn thành tài liệu và báo cáo, chờ Founder review.
+
+### Ghi chú vận hành cho heartbeat (phiên chat ghi, không phải quyết định của CEO)
+- Phạm vi: KT-05..08 chỉ ở mức tài liệu (FOUNDER_DECISIONS B–F, PRD, UX ở mức mô tả). Không code, không bật AI Coach, không dữ liệu thật, không phê duyệt kiến trúc/bảo mật/ngân sách AI/G1.
+- Q-01 chưa ghi được nguyên văn: "bản dự thảo 6 năng lực GPT-6 đề xuất" không nằm trong repo hay nhánh state. Ghi mô tả CAP-1..6 là [PENDING] (chờ CEO dán bản dự thảo); không tự viết. Khi có bản dự thảo thì gắn [PROPOSED] chờ Founder duyệt câu chữ.
+- Q-08 nhắc "TU-03" và Q-05 nhắc "TU-07 / Creator Loop": các mã này không có trong registry kien-tao (chỉ có KT-01..08) và không có định nghĩa trong nguồn. Ghi là dependency chưa rõ (trùng mã TU của english-teacher), không đoán nghĩa.
+- Q-09 xác nhận BANYA là Pilot 2, nhưng các tài liệu hiện ghi "Preparation workstream – not Pilot 2": báo cáo mâu thuẫn, không tự sửa nhãn trước khi CEO chốt.
+- Phân loại: Q-02..Q-13 do CEO duyệt = [APPROVED]; PRD, danh sách tính năng, phương án đồng bộ/backup/encryption = [PROPOSED]; còn lại = [OPEN].

@@ -1,1 +1,1 @@
-KT: PR#2 verified_pr_open. KT-05..08 vẫn blocked (Charter DRAFT; chưa có mục [APPROVED] ngoài CAP A). Chờ Founder duyệt Charter + FOUNDER_DECISIONS B–F.
+KT: CEO đã quyết Q-01..Q-13 (xem cuối DECISION_LOG.md, 06/12 17:13). KT-05..08 mở (todo), chỉ ở mức tài liệu: cập nhật FOUNDER_DECISIONS B–F (APPROVED/PROPOSED/OPEN), hoàn thiện PRD để Founder review, báo cáo mâu thuẫn/dependency (Q-01 thiếu bản dự thảo, mã TU-03/TU-07, nhãn "not Pilot 2"). Không code, không dữ liệu thật, không bật AI Coach, không phê duyệt kiến trúc/bảo mật/ngân sách AI/G1. Xong thì dừng chờ Founder review.
