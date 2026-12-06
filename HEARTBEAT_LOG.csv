@@ -24,3 +24,4 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-07T00:09:33+07:00,"hb14: KT PR4 (KT-09) CONDITIONAL PASS @498b44c (QA comment 7461355285; C1 ma F-xx sai nen la OQ-xx, C2 Q-05 de PROPOSED)",0 them,ghi ket qua Verifier
 2026-12-07T01:08:19+07:00,"mo Verifier KT PR5 (KT-12) + Builder sua KT PR4 C1/C2; KT PR6/7 cho luot sau (tran 1 Verifier)",2 (hb15-verifier-kt-pr5 hb15-builder-kt09-fix),che do day du: tran 2 Builder + 1 Verifier
 2026-12-07T01:08:55+07:00,"hb15: Builder KT-09 fix C1/C2 xong, KT PR4 head b1759a0 (cho Verifier re-verify)",0 them,ghi ket qua Builder
+2026-12-07T01:09:04+07:00,"hb15: KT PR5 (KT-12) CONDITIONAL PASS @a63b97d (QA comment 7462228935; C1 ma F-xx sai nen la OQ-xx, C2 ghi ro nguon PR3 @134ff57)",0 them,ghi ket qua Verifier

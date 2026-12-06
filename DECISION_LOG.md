@@ -268,3 +268,8 @@ Yêu cầu thực hiện:
 ## Chờ CEO khi về — bổ sung hb14 (07/12/2026 ~00:15)
 - kien-tao PR #4 (KT-09, head 498b44c) Verifier CONDITIONAL PASS (QA comment 7461355285): C1 tham chiếu mã F-xx sai (câu hỏi mở phải là OQ-xx; F-09 không tồn tại); C2 Q-05 bị liệt vào căn cứ [APPROVED] trong khi CEO giữ PROPOSED. Cần một vòng sửa của Builder (không chặn việc khác).
 - Còn chờ Verifier: kien-tao PR #5, #6, #7.
+
+## Chờ CEO khi về — bổ sung hb15 (07/12/2026 ~01:15)
+- kien-tao PR #4 (KT-09): Builder đã sửa C1/C2, head b1759a0, chờ Verifier re-verify.
+- kien-tao PR #5 (KT-12) Verifier CONDITIONAL PASS @a63b97d (QA comment 7462228935): C1 mã F-xx sai (phải OQ-xx); C2 ghi rõ nguồn PR #3 @134ff57. Cần một vòng sửa của Builder (không chặn việc khác).
+- Còn chờ Verifier: kien-tao PR #6, #7 (và re-verify PR #4).
