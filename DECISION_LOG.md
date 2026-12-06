@@ -47,3 +47,7 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 ### 2026-12-06 (trước 16:00) – CEO điều chỉnh N [APPROVED]
 - Hạn mức tuần reset 16:00. N trước 16:00 ngày 06/12 nâng từ 2 lên 4 (tổng cả ngày vẫn tối đa 6). Dùng 2 session mới cho hai Verifier độc lập: PR english-teacher#3 (S0) và PR kien-tao#2 (KT-01/02/04); xét G0 theo AU-4 khi Verifier xong. Không mở việc nào khác trước 16:00.
 - Ghi chú vận hành: chạy hai Verifier tuần tự (trần đồng thời H-04(d) = 1 Verifier).
+
+### 2026-12-06 (trước 16:00) – CEO điều chỉnh N lần 2 [APPROVED]
+- N trước 16:00 ngày 06/12: 4 → 6 (tổng cả ngày tối đa 6; sau 16:00 hôm nay không mở thêm). Dùng 2 session còn lại cho TU-00 Recon rồi TU-01 ADR, trong phạm vi G0 (mở có điều kiện); ADR phải nằm trong khung AU-4 thì G1 mới mở. Chạm hạn mức tuần → tạm dừng theo ngoại lệ H-07.
+- Ghi chú vận hành (heartbeat): theo báo cáo mục 3.6, PR con chỉ mở khi PR cha có Verifier PASS. Session thứ 6 sẽ được quyết định sau khi TU-00 xong: nếu TU-01 xây xếp chồng lên TU-00 chưa có Verifier PASS thì vi phạm 3.6, nên ưu tiên Verifier cho TU-00; TU-01 để lượt kế. Nêu rõ trong báo cáo.
