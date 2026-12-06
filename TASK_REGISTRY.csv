@@ -8,7 +8,7 @@ TU-02,english-teacher,Content contract (7 thực thể; G2),verified_pr_open,GAT
 GATE-G2,english-teacher,Verifier Gate Check G2,done_OPEN (chờ CEO xác nhận M-1),TU-02,,L2,,0,,,none,,,,
 TU-03,english-teacher,Shell và pathway,verified_pr_open,GATE-G2,,L2,,1,claude/tu-03-a1-shell,english-teacher PR7 head b85ed69,english-teacher PR6,claude/tu-02-a1-content-contract,c221ba9,b85ed69,QA PR7 comment 7453469293
 TU-04,english-teacher,Lesson player,verified_pr_open,TU-03,,L2,,1,claude/tu-04-a1-lesson-player,english-teacher PR8 head 1a67d07,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,1a67d07,QA PR8 comment 7453716096
-TU-05,english-teacher,Exercise engine,pr_open_awaiting_verifier,TU-03,,L2,,1,claude/tu-05-a1-exercise-engine,english-teacher PR9 head b8e5653,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,
+TU-05,english-teacher,Exercise engine,verified_pr_open,TU-03,,L2,,1,claude/tu-05-a1-exercise-engine,english-teacher PR9 head b8e5653,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,b8e5653,QA PR9 comment 7453735096
 TU-06,english-teacher,Progress và review,blocked,TU-05,chờ G2,L2,,0,,,TU-05,integration,,,
 TU-07,english-teacher,QA và hardening,blocked,TU-04;TU-06,chờ G2,L2,,0,,,TU-06,integration,,,
 TU-08,english-teacher,Handover bản nháp (DoD#1 BLOCKED chờ G3),todo,TU-07,G3 CEO,L2,,0,,,TU-07,integration,,,
