@@ -11,7 +11,7 @@ TU-04,english-teacher,Lesson player,verified_pr_open,TU-03,,L2,,1,claude/tu-04-a
 TU-05,english-teacher,Exercise engine,verified_pr_open,TU-03,,L2,,1,claude/tu-05-a1-exercise-engine,english-teacher PR9 head b8e5653,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,b8e5653,QA PR9 comment 7453735096
 TU-06,english-teacher,Progress và review,verified_pr_open,TU-05,,L2,,1,claude/tu-06-a1-progress-review,english-teacher PR10 head d705e5f,english-teacher PR9,claude/tu-05-a1-exercise-engine,b8e5653,d705e5f,QA PR10 comment 7453812711
 TU-07,english-teacher,QA và hardening,verified_pr_open,TU-04;TU-06,,L2,,1,claude/tu-07-a1-qa-hardening,english-teacher PR11 head 83f0ebb,english-teacher PR10,claude/tu-06-a1-progress-review,d705e5f,83f0ebb,QA PR11 comment 7453969465
-TU-08,english-teacher,Handover bản nháp (DoD#1 BLOCKED chờ G3),in_progress@hb7-builder-tu08,TU-07,G3 CEO (DoD#1),L2,2026-12-06T17:52:22+07:00,1,claude/tu-08-a1-handover,,english-teacher PR11,claude/tu-07-a1-qa-hardening,83f0ebb,
+TU-08,english-teacher,Handover bản nháp (DoD#1 BLOCKED chờ G3),pr_open_awaiting_verifier,TU-07,G3 CEO (DoD#1),L2,,1,claude/tu-08-a1-handover,english-teacher PR12 head 394556f,english-teacher PR11,claude/tu-07-a1-qa-hardening,83f0ebb,
 KT-01,kien-tao,Đọc Charter và Known-Info,verified_pr_open,,,L2,,1,claude/kt-01-a1-discovery,kien-tao PR2,none,main,fc67362,72ac7fb,QA: PR2 comment 7452101159
 KT-02,kien-tao,Gap log và câu hỏi cho Founder,verified_pr_open,,,L2,,0,,,none,main,,,
 KT-04,kien-tao,Data inventory và rủi ro privacy,verified_pr_open,,,L2,,0,,,none,main,,,
