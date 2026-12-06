@@ -94,3 +94,11 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 - Phạm vi: không thêm quy tắc đánh giá mức thành thạo; không đánh dấu DoD nào đạt. Quy tắc thật chờ PO duyệt sau.
 - Tác động: không sửa TU-02, không chạy lại Verifier cho chuỗi PR #3..#12.
 - Ghi bởi heartbeat theo thông báo của CEO trong phiên; STATE vẫn COMPLETE.
+
+## MERGE-1 — CEO phá cửa sổ merge (06/12/2026 16:40, +07)
+- Quyết định (CEO, trong chat): [APPROVED] tắt ruleset `no-merge-window` ở english-teacher và kien-tao, yêu cầu Claude merge các PR đã Verifier PASS.
+- english-teacher (base `integration`, merge commit, không squash): #3, #4, #5, #6, #7, #8 theo thứ tự. #9 xung đột cơ học với #8 đã biết, nên merge thẳng #11 ghim đúng head `83f0ebb` (đúng head Verifier PASS); #9 và #10 tự chuyển sang merged. Sau đó #12 (handover) @ `394556f`. `integration` @ `3719503`.
+- kien-tao (base `main`): #2 @ `72ac7fb` đã merge.
+- Không merge: PR smoke #1 (cả hai repo), #2 hb2d của english-teacher.
+- Cập nhật cho HANDOVER_REPORT: câu "chưa PR nào được merge" không còn đúng sau mục này.
+- Chưa làm: chạy lại npm ci/test (kỳ vọng 133), test:e2e (kỳ vọng 20) trên `integration` mới; bật lại ruleset (việc của CEO); G3/G4; tắt heartbeat trước 14/12.
