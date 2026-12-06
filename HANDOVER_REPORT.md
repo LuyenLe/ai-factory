@@ -51,3 +51,6 @@ Số session thực dùng: 22 trong 06/12 (Builder và Verifier độc lập, m�
 1. Xóa/tắt heartbeat (hạn 14/12/2026), nhắn "HEARTBEAT OFF".
 2. Đọc báo cáo này, QA_AND_DEFECT_LOG, Decision Packet (cuối DECISION_LOG).
 3. Merge theo thứ tự trong docs/handover/merge-and-deploy.md: Settings → Rules → no-merge-window → Enforcement = Disabled → merge → đặt lại Active.
+
+## Cập nhật hb19 (07/12/2026 05:11)
+Sau các lượt bổ sung (KT-09..KT-12, TU-09..TU-11): kien-tao PR #4–#7 đều Verifier PASS (PR #7 @3779765, QA 7465879103). Không còn task sẵn sàng; STATE=COMPLETE.
