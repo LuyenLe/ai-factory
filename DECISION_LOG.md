@@ -233,3 +233,7 @@ Yêu cầu thực hiện:
 ## Chờ CEO khi về — bổ sung hb8 (06/12/2026 ~18:20)
 - [ĐỀ XUẤT] TU-10 (PR #14) thêm trường tùy chọn `FeedbackItem.for_wrong_answer` vào content contract để gắn phản hồi riêng cho đáp án sai (schema hiện không có chỗ). Tương thích ngược. Chờ CEO xác nhận; chưa coi là quyết định.
 - TU-09 (PR #13) CONDITIONAL PASS: cần sửa dòng bảng OBS-1 trong docs/handover/open-items.md.
+
+## Chờ CEO khi về — bổ sung hb9 (06/12/2026 ~20:20)
+- kien-tao PR #3 (KT-05..08 tài liệu) chờ Verifier. Báo cáo Builder: Charter còn "DRAFT" dù Q-02 chấp nhận baseline (F-08); "7 bước" Creator Loop chưa có định nghĩa (F-03 OPEN); tên CAP-4/CAP-6 khác nhau giữa mục A và A2 (F-07); Readiness Report ghi kien-tao private nhưng repo đang public; cần xác nhận cho KT-09..KT-12 chạy tiếp (F-09). [ĐỀ XUẤT] chạy tiếp KT-09..12 ở mức tài liệu; chưa coi là quyết định.
+- english-teacher PR #14 (TU-10) PASS; 3 Minor: Attempt.feedback_id nay ghi cả khi đáp án đúng (đổi hành vi so với TU-05, cần PO xác nhận); for_wrong_answer vẫn [ĐỀ XUẤT].
