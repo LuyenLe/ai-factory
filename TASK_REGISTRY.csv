@@ -7,7 +7,7 @@ GATE-G1,english-teacher,Verifier Gate Check G1,done_OPEN_by_CEO_decision,TU-01,,
 TU-02,english-teacher,Content contract (7 thực thể; G2),verified_pr_open,GATE-G1,,L2,,1,claude/tu-02-a1-content-contract,english-teacher PR6 head c221ba9,english-teacher PR5,claude/tu-01-a1-architecture,17167bf,c221ba9,QA PR6 comment 7453397149
 GATE-G2,english-teacher,Verifier Gate Check G2,done_OPEN (chờ CEO xác nhận M-1),TU-02,,L2,,0,,,none,,,,
 TU-03,english-teacher,Shell và pathway,verified_pr_open,GATE-G2,,L2,,1,claude/tu-03-a1-shell,english-teacher PR7 head b85ed69,english-teacher PR6,claude/tu-02-a1-content-contract,c221ba9,b85ed69,QA PR7 comment 7453469293
-TU-04,english-teacher,Lesson player,in_progress@hb7-builder-tu04,TU-03,,L2,2026-12-06T17:24:55+07:00,1,claude/tu-04-a1-lesson-player,,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,
+TU-04,english-teacher,Lesson player,pr_open_awaiting_verifier,TU-03,,L2,,1,claude/tu-04-a1-lesson-player,english-teacher PR8 head 1a67d07,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,
 TU-05,english-teacher,Exercise engine,in_progress@hb7-builder-tu05,TU-03,,L2,2026-12-06T17:24:55+07:00,1,claude/tu-05-a1-exercise-engine,,english-teacher PR7,claude/tu-03-a1-shell,b85ed69,
 TU-06,english-teacher,Progress và review,blocked,TU-05,chờ G2,L2,,0,,,TU-05,integration,,,
 TU-07,english-teacher,QA và hardening,blocked,TU-04;TU-06,chờ G2,L2,,0,,,TU-06,integration,,,
