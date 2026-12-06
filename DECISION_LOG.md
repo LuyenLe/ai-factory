@@ -164,3 +164,38 @@ Dừng sau khi hoàn thành tài liệu và báo cáo, chờ Founder review.
 - Q-08 nhắc "TU-03" và Q-05 nhắc "TU-07 / Creator Loop": các mã này không có trong registry kien-tao (chỉ có KT-01..08) và không có định nghĩa trong nguồn. Ghi là dependency chưa rõ (trùng mã TU của english-teacher), không đoán nghĩa.
 - Q-09 xác nhận BANYA là Pilot 2, nhưng các tài liệu hiện ghi "Preparation workstream – not Pilot 2": báo cáo mâu thuẫn, không tự sửa nhãn trước khi CEO chốt.
 - Phân loại: Q-02..Q-13 do CEO duyệt = [APPROVED]; PRD, danh sách tính năng, phương án đồng bộ/backup/encryption = [PROPOSED]; còn lại = [OPEN].
+
+## CEO — Chỉ thị điều phối BANYA song song (06/12/2026 17:17, +07) [APPROVED bởi CEO, tóm lược trung thành từ chat; CAP nguyên văn]
+Thay thế các ghi chú vận hành 17:13 ở ba điểm Q-01, mã TU/KT và Q-09. Phần còn lại của khối 17:13 vẫn hiệu lực.
+
+### Điều phối
+- 06–13/12: English Teacher (workstream triển khai chính) và BANYA (workstream chuẩn bị sản phẩm, KHÔNG phải triển khai code ứng dụng) chạy song song để dùng hết quota trước đợt reset ~10/12. Thứ tự chiến lược không đổi: English Teacher → BANYA/KIẾN TẠO → RUVENIX.
+- CEO không điều phối từng task. Ưu tiên việc cần nhiều reasoning/nghiên cứu/tài liệu trước reset. Không tạo tài liệu trùng lặp chỉ để tăng khối lượng. Việc độc lập vẫn chạy khi một task bị chặn; "chưa được duyệt" khác "không làm được".
+- Nhãn: APPROVED = Founder đã duyệt; PROPOSED = được nghiên cứu/soạn thảo nhưng chưa là quyết định; OPEN = cần Founder trả lời; BLOCKED = chỉ khi một việc cụ thể thực sự không thể tiếp tục.
+
+### Q-01 — Sáu năng lực (PROPOSED — PENDING FOUNDER APPROVAL), nguyên văn:
+- CAP-1 — Tự nhận thức: Nhận biết cảm xúc, suy nghĩ, nhu cầu, giá trị, điểm mạnh, giới hạn và các khuôn mẫu hành vi của bản thân.
+- CAP-2 — Chấp nhận thực tại: Nhìn nhận sự việc như nó đang diễn ra, phân biệt sự thật với diễn giải, chấp nhận những điều ngoài khả năng kiểm soát mà không phủ nhận cảm xúc hay khó khăn thực tế.
+- CAP-3 — Tự điều chỉnh: Nhận biết trạng thái bản thân và từng bước điều chỉnh cảm xúc, suy nghĩ, phản ứng, năng lượng và hành vi phù hợp với hoàn cảnh.
+- CAP-4 — Trách nhiệm với lựa chọn: Nhận diện điều mình có thể kiểm soát, chủ động chịu trách nhiệm với lựa chọn và hành động của bản thân mà không tự đổ lỗi cho những điều ngoài quyền kiểm soát.
+- CAP-5 — Học hỏi và phát triển liên tục: Học từ trải nghiệm, phản hồi và sai lầm để từng bước mở rộng hiểu biết, năng lực và khả năng thích nghi.
+- CAP-6 — Chủ động kiến tạo cuộc sống: Xác định cuộc sống mình mong muốn, chuyển hóa giá trị và mục tiêu thành lựa chọn, hành động cụ thể, liên tục điều chỉnh hướng đi từ trải nghiệm thực tế.
+Không dừng PRD/discovery để chờ duyệt câu chữ; mọi tài liệu dùng nội dung này phải giữ nhãn PROPOSED.
+
+### Q-05/Q-08 — mã công việc
+- BANYA dùng mã KT-01..KT-08 của chính dự án. CẤM nhập TU-03, TU-07 của English Teacher; mọi chỗ trong khối 17:13 nhắc "TU-07"/"TU-03" phải đọc là chưa gán mã KT, không suy diễn.
+- Đối chiếu KT hiện có và xác định việc chuẩn bị cho: (a) thử nghiệm Creator Loop thủ công 14 ngày, (b) Self-Pilot ứng dụng 4 tuần, (c) thẩm định chuyên môn và Safety Gate trước khi bật AI Coach. Không tự suy diễn nội dung các mã KT; nếu chưa có task phù hợp thì đề xuất mã mới theo quy ước KT.
+- Phương án Q-05 và Q-08 giữ PROPOSED chờ Founder; vẫn chuẩn bị tài liệu độc lập không phụ thuộc.
+
+### Q-09 — nhãn Pilot
+- GIỮ nhãn "Không phải Pilot 2" (Preparation workstream – not Pilot 2). BANYA là dự án thứ hai trong trình tự sản phẩm sau English Teacher, KHÔNG đồng nghĩa Pilot 2 của Factory. Không đổi nhãn Pilot. (Thay mục "báo mâu thuẫn Q-09" ở khối 17:13.)
+
+### Nhóm việc BANYA được phép tiến hành (mức tài liệu)
+PRD và truy vết về Charter; User Journey và Creator Loop; phân tích chức năng Core MVP và AI MVP; Data Flow, Threat Model, Privacy và Security Design; test cases và Safety Gate Test Matrix; kế hoạch Self-Pilot và bộ công cụ thử nghiệm thủ công; kiểm tra nhất quán tài liệu/dependency/acceptance criteria/backlog; phân tích rủi ro và mâu thuẫn.
+Vẫn cấm: code ứng dụng, bật AI Coach, dữ liệu thật, tự duyệt kiến trúc/bảo mật/ngân sách AI/G1, biến PROPOSED thành quyết định.
+
+### Báo cáo CEO (cuối đợt hoặc khi hoàn tất)
+Một báo cáo gộp, tách riêng: (1) tiến độ English Teacher, (2) tiến độ BANYA, (3) việc xong trước reset, (4) việc đang làm và dependency, (5) quyết định thực sự cần Founder duyệt, (6) rủi ro và việc chưa xác minh được, (7) kế hoạch sau reset. Chỉ nêu deliverable cụ thể, không báo chung chung; không hỏi lặp từng bước nhỏ.
+
+### Vai trò
+Claude Web (phiên chat) = Orchestrator; Claude VS = Builder; GPT-6 = Independent Reviewer; Gemini = Independent Verifier khi cần.
