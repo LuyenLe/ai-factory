@@ -13,9 +13,33 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 - Charter KIẾN TẠO có `Status: DRAFT — Pending Founder Approval` → chỉ dùng cho discovery (KT-01..KT-04), không làm cơ sở PRD. `FOUNDER_DECISIONS.md` chỉ có mục A (CAP-1..6 `[APPROVED]`, chưa có mô tả).
 - English Teacher: spec v1.0, Rev 2.3 có đủ. Repo greenfield.
 
+### 2026-12-06 12:03 – CEO trả lời Q-01..Q-07 (PR english-teacher#3) – [APPROVED] trừ khi ghi khác
+- Q-01 [APPROVED]: A rút gọn. Factory được đề xuất nhãn Must/Should/Could và Acceptance Criteria, gắn [ĐỀ XUẤT]; PO duyệt theo lô; chỉ mục PO duyệt mới thành Approved. Baseline = spec v1.0 trên english-teacher `origin/main` (docs/source/ENGLISH_TEACHER_MVP_SPEC_v1.0.md); CEO đồng bộ vào `integration` sau cửa sổ. GAP-20 không phải Blocker.
+- Q-02 [APPROVED]: Không triển khai short written response trong MVP hiện tại. FR-04 và loại bài này giữ blocked / not implemented; không loại bỏ hay đổi phạm vi FR-04.
+- Q-03 [APPROVED]: Chỉ lưu attempts và kết quả thô. Chưa làm mastery rules, mastery_state, review recommendation. Không tự đặt ngưỡng/công thức scoring.
+- Q-04 [APPROVED]: A. Local-only, không hosting, không dịch vụ ngoài, chi phí định kỳ 0.
+- Q-05 [APPROVED]: A. Một learner profile cục bộ, không đăng nhập, không backend, không admin web. CLI import = giải pháp kỹ thuật Factory đề xuất [ĐỀ XUẤT], chưa phải quyết định đã duyệt.
+- Q-06 [APPROVED]: Giữ mặc định synthetic fixtures có nhãn. DoD-01 chưa đạt cho đến khi có approved sample content thực tế.
+- Q-07 [APPROVED]: Giữ mặc định Stage 00–07 với nội dung UNKNOWN/placeholder cho đến khi có nguồn curriculum chính thức.
+- Chỉ thị CEO: không đổi phạm vi spec; không tự đánh dấu DoD đạt khi chưa đủ điều kiện; không yêu cầu CEO/Founder duyệt lại mục đã chốt. Từ 16:00 theo N của ngày: mở Verifier cho PR english-teacher#3 và kien-tao#2, xét G0 theo AU-4, rồi tiếp tục các TU không bị chặn theo quyền đã cấp.
+- Ghi chú vận hành: chưa phải 16:00 và đã dùng 2/2 session trước 16:00, nên chưa mở session mới. Trạng thái gap trong PR#3 (tệp docs/discovery/*) sẽ được cập nhật bởi session sau, không sửa trực tiếp ở nhánh `state`.
+
+### Trạng thái gap/Blocker theo quyết định CEO (bảng điều hành; nguồn gốc vẫn là PR#3, chưa Verifier)
+| Mục | Trạng thái |
+|---|---|
+| Q-01 / GAP-20 (baseline, vị trí spec) | Đã giải quyết [APPROVED]; không phải Blocker |
+| Q-02 / FR-04 short written response | [APPROVED] blocked / not implemented |
+| Q-03 mastery | [APPROVED] chỉ lưu thô; mastery_state = not_evaluated |
+| Q-04 hosting/chi phí | [APPROVED] local-only |
+| Q-05 profile/admin | [APPROVED]; CLI import [ĐỀ XUẤT] |
+| Q-06 nội dung | [APPROVED] fixture; DoD-01 chưa đạt |
+| Q-07 curriculum | [APPROVED] Stage 00–07 placeholder |
+| Nhãn Must/Should/Could và AC của 109 mục | [ĐỀ XUẤT] chờ PO duyệt theo lô; Approved = 0 |
+| Gap/Blocker còn lại ngoài Q-01..Q-07 | [PENDING]; G0 do Verifier đánh giá lúc ≥16:00 |
+
 ## Phần 2 – Decision Packet (chờ CEO)
 (chưa có)
 
 ### Decision Packet (06/12 lượt 1)
-- english-teacher PR#3 (S0): 22 gap, trong đó 7 Blocker; 7 câu hỏi PO (Q-01..Q-07) tại docs/discovery/blockers-and-questions.md. Spec chưa có trên `integration` (chỉ trên main) – Q-01. Registry dùng 6 loại (thêm "Source fact") – CEO/PO xác nhận. Điều kiện G0 ("không có Blocker mới") cần Verifier đánh giá; chưa mở cổng.
+- [ĐÃ TRẢ LỜI 06/12 12:03 – xem Phần 1] english-teacher PR#3 (S0): 22 gap, trong đó 7 Blocker; 7 câu hỏi PO (Q-01..Q-07) tại docs/discovery/blockers-and-questions.md. Spec chưa có trên `integration` (chỉ trên main) – Q-01. Registry dùng 6 loại (thêm "Source fact") – CEO/PO xác nhận. Điều kiện G0 ("không có Blocker mới") cần Verifier đánh giá; chưa mở cổng.
 - kien-tao PR#2 (KT-01/02/04): 19 gap, 13 câu hỏi Founder [PENDING]; Charter còn DRAFT.
