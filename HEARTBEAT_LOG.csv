@@ -27,3 +27,5 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-07T01:09:04+07:00,"hb15: KT PR5 (KT-12) CONDITIONAL PASS @a63b97d (QA comment 7462228935; C1 ma F-xx sai nen la OQ-xx, C2 ghi ro nguon PR3 @134ff57)",0 them,ghi ket qua Verifier
 2026-12-07T02:09:56+07:00,"mo Verifier KT PR6 (KT-10) + Builder sua KT PR5 C1/C2; KT PR7 va re-verify PR4 cho luot sau (tran 1 Verifier)",2 (hb16-verifier-kt-pr6 hb16-builder-kt12-fix),che do day du: tran 2 Builder + 1 Verifier
 2026-12-07T02:09:56+07:00,"hb16: KT PR6 (KT-10) CONDITIONAL PASS @bd77810 (QA comment 7463115386; C1 ma F-xx sai nen la OQ-xx, C2 tien to T-xx, C3 ghi chu tom luoc Q-05); KT PR5 Builder sua xong head c329a8a",0 them,ghi ket qua
+2026-12-07T03:09:33+07:00,"mo Verifier KT PR7 (KT-11) + Builder sua KT PR6 C1-C3; re-verify PR4/PR5/PR6 cho luot sau (tran 1 Verifier)",2 (hb17-verifier-kt-pr7 hb17-builder-kt10-fix),che do day du: tran 2 Builder + 1 Verifier
+2026-12-07T03:09:33+07:00,"hb17: KT PR7 (KT-11) CONDITIONAL PASS @03dc585 (QA comment 7464032869; C1 nhan Q-08 mo ho, C2 SG-13 dan nham C-06, C3 tieu de S1 'trich' thanh 'tom luoc'); KT PR6 Builder sua xong head 079a801",0 them,ghi ket qua

@@ -44,3 +44,5 @@ timestamp_vn,date_vn,session_id,role,task,repo
 2026-12-07T01:08:19+07:00,2026-12-07,hb15-builder-kt09-fix,Builder,KT-09 fix C1/C2 PR4,kien-tao
 2026-12-07T02:09:56+07:00,2026-12-07,hb16-verifier-kt-pr6,Verifier,KT PR6 (KT-10) @bd77810,kien-tao
 2026-12-07T02:09:56+07:00,2026-12-07,hb16-builder-kt12-fix,Builder,KT-12 fix C1/C2 PR5,kien-tao
+2026-12-07T03:09:33+07:00,2026-12-07,hb17-verifier-kt-pr7,Verifier,KT PR7 (KT-11) @03dc585,kien-tao
+2026-12-07T03:09:33+07:00,2026-12-07,hb17-builder-kt10-fix,Builder,KT-10 fix C1-C3 PR6,kien-tao
