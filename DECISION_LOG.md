@@ -73,3 +73,8 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 ### Decision Packet – G2 (06/12, PR english-teacher#6) – [PENDING, CEO xác nhận khi về, không chặn việc kế tiếp]
 - M-1: giữ trường `mastery_state` (cố định `not_evaluated`, không logic) theo spec §7 và mặc định báo cáo 5.2, hay bỏ hẳn? Heartbeat coi G2 OPEN vì điều kiện AU-4 (7 thực thể + Verifier PASS) đạt; TU-03 (shell) không đụng trường này. Nếu CEO chọn bỏ → sửa TU-02 và chạy lại Verifier.
 - Đề xuất Builder cần PO duyệt: định dạng Exercise.feedback, metadata.exercise_id, qa_approved_lessons, các enum; thiếu content_version cho Exercise.
+
+### 2026-12-06 14:30 – CEO cập nhật chính sách số session [APPROVED] (thay bảng N cũ)
+- 06/12 đến hết 10/12: không đặt trần số session/ngày. Mỗi lượt mở mọi việc sẵn sàng (phụ thuộc xong, 3.6 đạt, không bị chặn) đến trần đồng thời (2 Builder + 1 Verifier). Chỉ dừng vì: hết việc sẵn sàng, cổng chờ CEO, hoặc STOP_USAGE. Không tạo việc ngoài registry để tiêu quota. 11/12–13/12: tối đa 6 session/ngày (giờ VN). Vẫn ghi mỗi session vào RUN_LEDGER.csv.
+- H-07: ngoại lệ tiếp tục sau chạm hạn mức tuần nâng lên tối đa 3 lần.
+- Kiểm 3.6 lượt 7 (2026-12-06T14:24:48+07:00): PR#3..#7 open, head = verifier_pass_sha (38f4362, 9fb3d51, 17167bf, c221ba9, b85ed69). TU-04 và TU-05 cùng parent PR#7.
