@@ -283,3 +283,7 @@ Yêu cầu thực hiện:
 - kien-tao PR #7 (KT-11, head 03dc585) Verifier CONDITIONAL PASS (QA comment 7464032869): C1 nhãn Q-08 mơ hồ; C2 SG-13 dẫn nhầm C-06; C3 tiêu đề §1 nên ghi "tóm lược trung thành". Cần một vòng sửa của Builder.
 - kien-tao PR #6 (KT-10): Builder đã sửa C1–C3, head 079a801, chờ Verifier re-verify.
 - Còn chờ Verifier: re-verify kien-tao PR #4 (b1759a0), #5 (c329a8a), #6 (079a801).
+
+## Chờ CEO khi về — bổ sung hb18 (07/12/2026 04:09)
+- kien-tao PR #4 (KT-09), #5 (KT-12), #6 (KT-10) Verifier PASS ở head b1759a0 / c329a8a / 079a801; chỉ tài liệu. Cả ba phụ thuộc PR #3 chưa merge (CEO merge #3 trước hoặc cùng đợt rồi rà ID). Mã KT-09..12 vẫn [ĐỀ XUẤT] chờ Founder.
+- kien-tao PR #7 (KT-11): Builder đã sửa C1–C4, head 3779765, chờ Verifier re-verify (lượt sau).
