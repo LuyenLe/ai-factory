@@ -88,3 +88,9 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 - G-01: DoD#1/Product Acceptance BLOCKED chờ approved sample content. G-10 (ngưỡng tải mobile) và G-11 (chuẩn accessibility) vẫn [ĐỀ XUẤT]; PO đặt ngưỡng.
 - Policy gợi ý: typed_answer chuẩn hóa (trim/hoa-thường), quy tắc chọn feedback (E-3), rule `completed` (P-2), export/import tiến độ (P-9) — chờ PO.
 - Auditor khác hãng cho TU-02/05/07 chưa chạy (dời khi CEO về).
+
+## M-1 — mastery_state
+- Quyết định (CEO/PO, 06/12/2026 16:32): [APPROVED] giữ trường `mastery_state` với giá trị cố định `not_evaluated` trong MVP.
+- Phạm vi: không thêm quy tắc đánh giá mức thành thạo; không đánh dấu DoD nào đạt. Quy tắc thật chờ PO duyệt sau.
+- Tác động: không sửa TU-02, không chạy lại Verifier cho chuỗi PR #3..#12.
+- Ghi bởi heartbeat theo thông báo của CEO trong phiên; STATE vẫn COMPLETE.
