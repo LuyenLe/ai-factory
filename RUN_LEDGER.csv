@@ -4,3 +4,4 @@ timestamp_vn,date_vn,session_id,role,task,repo
 2026-12-06T12:10:04+07:00,2026-12-06,hb2-verifier-s0,Verifier,S0 + Gate Check G0,english-teacher
 2026-12-06T12:12:15+07:00,2026-12-06,hb2-verifier-kt,Verifier,KT-01/02/04 PR2,kien-tao
 2026-12-06T13:47:03+07:00,2026-12-06,hb3-builder-tu00,Builder,TU-00,english-teacher
+2026-12-06T13:48:20+07:00,2026-12-06,hb3-verifier-tu00,Verifier,TU-00 PR4,english-teacher
