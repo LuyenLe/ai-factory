@@ -249,3 +249,7 @@ Yêu cầu thực hiện:
 - kien-tao PR #3 (KT-05..08) Verifier CONDITIONAL PASS @e3f1d57 (không chặn): C1 B-07 APPROVED vs PROPOSED của Q-05/Q-08; C2 ID F-01..F-08 trùng giữa tính năng PRD và câu hỏi mở; C3 F-08/F-09 lỗi thời sau làm rõ 20:55; C4 nhắc AU-4 G1. Cần một vòng sửa của Builder.
 - TU-11 Builder đang chạy (hb10); PR sẽ báo ở lượt sau.
 - TU-11 Builder xong: english-teacher PR #15 (head 586a419, đích integration, cha #13 và #14), chờ Verifier độc lập. Hiệu năng là mô phỏng (median ~1.1 s); chưa đo thiết bị thật, chưa kiểm screen reader thật. [ĐỀ XUẤT] chờ PO: tên/định dạng tệp xuất v1 và UI mặc định tiếng Việt; câu chữ nhãn tiếng Việt chưa duyệt.
+
+## Chờ CEO khi về — bổ sung hb11 (06/12/2026 ~23:00)
+- english-teacher PR #15 (TU-11) Verifier CONDITIONAL PASS @586a419: 152 vitest, 27 e2e, axe 0 vi phạm trên 21 route; hiệu năng là mô phỏng; Minor C1: tệp docs/evidence/TU-07-lcp.json lẫn trong diff (cần Builder hoàn nguyên). [ĐỀ XUẤT] tên/định dạng tệp xuất v1 và UI mặc định tiếng Việt chờ PO.
+- kien-tao PR #3: Builder đã sửa C1–C4, head 134ff57, chờ Verifier re-verify.
