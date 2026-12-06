@@ -82,3 +82,9 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 
 ### Quyết định vận hành – TU-07 hai cha (2026-12-06T14:38:52+07:00) [ADR vận hành, đảo ngược được]
 - TU-07 phụ thuộc TU-04 (PR#8 @1a67d07, nhánh con của PR#7) và TU-06 (PR#10 @d705e5f, chuỗi PR#9→#7). Hai nhánh song song cùng từ PR#7. Nhánh TU-07 tạo từ đầu PR#10 (parent_pr = 10), rồi cập nhật bằng **git merge** đầu PR#8 (không force-push, không merge PR nào; chỉ trên nhánh claude/* của chính task), giải xung đột (router.ts/App.tsx đã được Verifier cảnh báo) tối thiểu và ghi lại. depends_on gồm cả PR#8 @1a67d07. Verifier phải kiểm cả hai điều kiện 3.6 và kết quả hợp nhất. Nếu hợp nhất cần đổi hành vi của TU-04/TU-05/TU-06 ngoài xung đột cơ học → dừng, ghi Decision Packet.
+
+### Decision Packet – TU-07 (06/12, PR english-teacher#11) – [PENDING, CEO/PO]
+- OBS-1 (khoảng trống tích hợp): block `exercise` trong lesson player vẫn là stub (T4-3/E-11) và shell không có liên kết điều hướng tới `#/exercises`; người học chưa đi được player→exercise bằng UI. Cần PO quyết cách nối (ngoài phạm vi TU-04/05 hiện tại).
+- G-01: DoD#1/Product Acceptance BLOCKED chờ approved sample content. G-10 (ngưỡng tải mobile) và G-11 (chuẩn accessibility) vẫn [ĐỀ XUẤT]; PO đặt ngưỡng.
+- Policy gợi ý: typed_answer chuẩn hóa (trim/hoa-thường), quy tắc chọn feedback (E-3), rule `completed` (P-2), export/import tiến độ (P-9) — chờ PO.
+- Auditor khác hãng cho TU-02/05/07 chưa chạy (dời khi CEO về).

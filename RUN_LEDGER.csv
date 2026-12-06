@@ -19,3 +19,4 @@ timestamp_vn,date_vn,session_id,role,task,repo
 2026-12-06T14:35:39+07:00,2026-12-06,hb7-verifier-tu06,Verifier,TU-06 PR10,english-teacher
 2026-12-06T14:38:52+07:00,2026-12-06,hb7-builder-tu07,Builder,TU-07,english-teacher
 2026-12-06T14:48:31+07:00,2026-12-06,hb7-verifier-tu07,Verifier,TU-07 PR11,english-teacher
+2026-12-06T14:52:22+07:00,2026-12-06,hb7-builder-tu08,Builder,TU-08,english-teacher
