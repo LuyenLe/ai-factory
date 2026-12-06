@@ -22,3 +22,4 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-06T23:09:44+07:00,"hb13: TU-11 PR15 PASS @9b1dabc",0 them,ghi ket qua Verifier
 2026-12-07T00:08:37+07:00,"mo Verifier KT PR4 (KT-09); khong co Builder san sang; KT PR5/6/7 cho luot sau (tran 1 Verifier)",1 (hb14-verifier-kt-pr4),che do day du: tran 2 Builder + 1 Verifier; khong tao viec trung lap
 2026-12-07T00:09:33+07:00,"hb14: KT PR4 (KT-09) CONDITIONAL PASS @498b44c (QA comment 7461355285; C1 ma F-xx sai nen la OQ-xx, C2 Q-05 de PROPOSED)",0 them,ghi ket qua Verifier
+2026-12-07T01:08:19+07:00,"mo Verifier KT PR5 (KT-12) + Builder sua KT PR4 C1/C2; KT PR6/7 cho luot sau (tran 1 Verifier)",2 (hb15-verifier-kt-pr5 hb15-builder-kt09-fix),che do day du: tran 2 Builder + 1 Verifier
