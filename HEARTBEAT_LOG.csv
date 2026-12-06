@@ -12,3 +12,4 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-06T18:22:00+07:00,TU-09 Builder PR13 + Verifier CONDITIONAL PASS; TU-10 Builder PR14 (Verifier de luot sau),3 (hb8-builder-tu09 hb8-verifier-tu09 hb8-builder-tu10),che do 50%: da dung 3/3 session gio nay; TU-11 cho TU-10 Verifier PASS
 2026-12-06T20:11:30+07:00,"TU-10 Verifier PASS (PR14); KT-05..08 Builder xong kien-tao PR3 head e3f1d57 (cho Verifier); TU-11 giu cho vi TU-09 moi CONDITIONAL; mo Builder sua TU-09 (vong 1)",3 (hb9-verifier-tu10 hb9-builder-kt05-08 hb9-builder-tu09-fix1),che do 50%: 3/3 session gio nay
 2026-12-06T20:12:10+07:00,Builder TU-09 fix vong 1 xong (PR13 head 5d499d0); Verifier TU-09 re-verify va Verifier KT PR3 de luot sau; TU-11 cho TU-09 PASS,0 them (3 session da mo gio nay),che do 50% dung 3/3
+2026-12-06T22:09:30+07:00,guard: heartbeat.last_finished trong (hb10 bat dau 22:08:24 chua ket thuc); thoat,0,tranh chay chong lan
