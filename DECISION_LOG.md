@@ -273,3 +273,8 @@ Yêu cầu thực hiện:
 - kien-tao PR #4 (KT-09): Builder đã sửa C1/C2, head b1759a0, chờ Verifier re-verify.
 - kien-tao PR #5 (KT-12) Verifier CONDITIONAL PASS @a63b97d (QA comment 7462228935): C1 mã F-xx sai (phải OQ-xx); C2 ghi rõ nguồn PR #3 @134ff57. Cần một vòng sửa của Builder (không chặn việc khác).
 - Còn chờ Verifier: kien-tao PR #6, #7 (và re-verify PR #4).
+
+## Chờ CEO khi về — bổ sung hb16 (07/12/2026 ~02:15)
+- kien-tao PR #6 (KT-10, head bd77810) Verifier CONDITIONAL PASS (QA comment 7463115386): C1 mã F-xx sai (phải OQ-xx), C2 tiền tố T-xx lẫn giữa KT-09 và KT-12, C3 ghi chú Q-05 là tóm lược. Cần một vòng sửa của Builder (không chặn việc khác).
+- kien-tao PR #5 (KT-12): Builder đã sửa C1/C2, head c329a8a, chờ Verifier re-verify.
+- Còn chờ Verifier: kien-tao PR #7 (KT-11), re-verify PR #4 (head b1759a0) và PR #5.
