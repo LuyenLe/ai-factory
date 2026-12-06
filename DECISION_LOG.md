@@ -43,3 +43,7 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 ### Decision Packet (06/12 lượt 1)
 - [ĐÃ TRẢ LỜI 06/12 12:03 – xem Phần 1] english-teacher PR#3 (S0): 22 gap, trong đó 7 Blocker; 7 câu hỏi PO (Q-01..Q-07) tại docs/discovery/blockers-and-questions.md. Spec chưa có trên `integration` (chỉ trên main) – Q-01. Registry dùng 6 loại (thêm "Source fact") – CEO/PO xác nhận. Điều kiện G0 ("không có Blocker mới") cần Verifier đánh giá; chưa mở cổng.
 - kien-tao PR#2 (KT-01/02/04): 19 gap, 13 câu hỏi Founder [PENDING]; Charter còn DRAFT.
+
+### 2026-12-06 (trước 16:00) – CEO điều chỉnh N [APPROVED]
+- Hạn mức tuần reset 16:00. N trước 16:00 ngày 06/12 nâng từ 2 lên 4 (tổng cả ngày vẫn tối đa 6). Dùng 2 session mới cho hai Verifier độc lập: PR english-teacher#3 (S0) và PR kien-tao#2 (KT-01/02/04); xét G0 theo AU-4 khi Verifier xong. Không mở việc nào khác trước 16:00.
+- Ghi chú vận hành: chạy hai Verifier tuần tự (trần đồng thời H-04(d) = 1 Verifier).
