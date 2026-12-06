@@ -229,3 +229,7 @@ Yêu cầu thực hiện:
 - Điều kiện 3.6 cho TU-09 và TU-10: các PR #3..#12 đã được CEO yêu cầu merge vào `integration` @37195033325afdccce8f5f9561ab7f53f7248567 (06/12 16:40, mục MERGE-1). Nhánh TU mới tạo từ `integration` hiện tại, base_branch=integration, PR nhắm `integration`; registry cũ vẫn ghi "verified_pr_open" cho TU trước đó: coi là đã merge, không phải việc còn mở.
 - TU-09 và TU-10 có thể chạy song song (2 Builder); Verifier độc lập cho từng TU; TU-11 sau khi cả hai Verifier PASS. Mỗi PASS phải kèm bằng chứng kiểm thử (lệnh, kết quả, SHA).
 - Không đổi spec, không mở G3/G4/DoD, không đánh dấu DoD đạt.
+
+## Chờ CEO khi về — bổ sung hb8 (06/12/2026 ~18:20)
+- [ĐỀ XUẤT] TU-10 (PR #14) thêm trường tùy chọn `FeedbackItem.for_wrong_answer` vào content contract để gắn phản hồi riêng cho đáp án sai (schema hiện không có chỗ). Tương thích ngược. Chờ CEO xác nhận; chưa coi là quyết định.
+- TU-09 (PR #13) CONDITIONAL PASS: cần sửa dòng bảng OBS-1 trong docs/handover/open-items.md.
