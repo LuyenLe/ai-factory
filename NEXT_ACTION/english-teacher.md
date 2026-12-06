@@ -1,1 +1,1 @@
-TU-02+ bị chặn bởi G1 (CEO quyết license MPL/BlueOak và Q-A3). Không mở việc english-teacher nào cho đến khi có quyết định. KT chờ Founder. Hôm nay 8/8 session.
+TU-04 (Lesson player) và TU-05 (Exercise engine) sẵn sàng, cùng parent PR7 @b85ed69 (kiểm 3.6 trước khi tạo nhánh); có thể chạy song song (2 Builder). Hôm nay 12/12 session. Từ 07/12 N=10. Mở: Builder TU-04 + Builder TU-05, rồi Verifier. Dọn m-1/m-2/m-4 của TU-03 chỉ qua nhánh mới (commit mới vào PR7 làm mất PASS).

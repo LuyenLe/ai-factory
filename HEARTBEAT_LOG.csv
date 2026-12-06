@@ -6,3 +6,4 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-06T12:13:03+07:00,Verifier PASS cho ET#3 (S0) va KT#2; G0 OPEN co dieu kien; dung 4/4 session truoc 16:00,1 (hb2-verifier-kt),CEO chi thi N=4
 2026-12-06T13:49:07+07:00,TU-00 Builder (PR4) + Verifier PASS; khong mo TU-01 vi 6/6 session va de tranh xep chong chua Verifier,2 (hb3-builder-tu00 hb3-verifier-tu00),CEO N=6 truoc 16:00; TU-01 de luot sau (3.6)
 2026-12-06T13:55:15+07:00,TU-01 Builder (PR5) + Verifier CONDITIONAL PASS; G1 BLOCKED (license MPL-2.0 vs khung AU-4); khong mo them,2 (hb4-builder-tu01 hb4-verifier-tu01),CEO N=8; da dung 8/8
+2026-12-06T14:09:14+07:00,TU-02 Verifier PASS (G2 OPEN; M-1 mastery_state cho CEO); TU-03 Builder (PR7) + Verifier PASS; het 12/12 session hom nay,6 (hb5-builder-tu02 hb5-verifier-tu02 hb6-builder-tu03 hb6-verifier-tu03 + 2 truoc do tinh trong hb3/hb4),CEO N=8->12; G1 mo theo quyet dinh CEO; dung vi het N
