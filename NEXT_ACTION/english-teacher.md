@@ -1,1 +1,1 @@
-TU-01 ADR: sẵn sàng (parent PR4 có Verifier PASS @9fb3d51; kiểm điều kiện 3.6 trước khi tạo nhánh; ADR trong khung AU-4). Hôm nay đã dùng 6/6 session; mở TU-01 từ 07/12 (N=10). Lưu ý: Playwright browsers chưa có; Chrome for Testing 158 có sẵn.
+TU-02+ bị chặn bởi G1 (CEO quyết license MPL/BlueOak và Q-A3). Không mở việc english-teacher nào cho đến khi có quyết định. KT chờ Founder. Hôm nay 8/8 session.

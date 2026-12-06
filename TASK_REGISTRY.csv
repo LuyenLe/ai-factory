@@ -2,15 +2,15 @@ id,project,title,status,depends_on,blocked_by,level,lease_until,attempt,branch,p
 S0,english-teacher,Intake & Discovery (registry đối chiếu spec; Gate Check G0 sau đó),verified_pr_open,,,L2,,1,claude/tu-s0-a1-discovery,english-teacher PR3,none,integration,37eebe4,,verifier_pass 38f4362; QA: PR3 comment 7452087698
 GATE-G0,english-teacher,Verifier Gate Check G0 (điều kiện AU-4),done_OPEN_conditional,S0,,L2,,0,,,none,,,,
 TU-00,english-teacher,Recon (greenfield),verified_pr_open,GATE-G0,,L2,,1,claude/tu-00-a1-recon,english-teacher PR4,none,integration,37eebe4,,9fb3d51,QA: PR4 comment 7453236139
-TU-01,english-teacher,Architecture ADR (khung G1),pr_open_awaiting_verifier,TU-00,,L2,,1,claude/tu-01-a1-architecture,english-teacher PR5 head 17167bf,english-teacher PR4,claude/tu-00-a1-recon,9fb3d51,
-GATE-G1,english-teacher,Verifier Gate Check G1,todo,TU-01,,L2,,0,,,none,,,,
+TU-01,english-teacher,Architecture ADR (khung G1),conditional_pass_pr_open,TU-00,,L2,,1,claude/tu-01-a1-architecture,english-teacher PR5 head 17167bf,english-teacher PR4,claude/tu-00-a1-recon,9fb3d51,17167bf (CONDITIONAL; QA PR5 comment 7453304808)
+GATE-G1,english-teacher,Verifier Gate Check G1,blocked,TU-01,CEO: license MPL-2.0 (axe-core) vs khung AU-4,L2,,0,,,none,,,,
 TU-02,english-teacher,Content contract (7 thực thể; G2),todo,GATE-G1,,L2,,0,,,TU-01,integration,,,
 GATE-G2,english-teacher,Verifier Gate Check G2,todo,TU-02,,L2,,0,,,none,,,,
-TU-03,english-teacher,Shell và pathway,todo,GATE-G2,,L2,,0,,,TU-02,integration,,,
-TU-04,english-teacher,Lesson player,todo,TU-03,,L2,,0,,,TU-03,integration,,,
-TU-05,english-teacher,Exercise engine,todo,TU-03,,L2,,0,,,TU-03,integration,,,
-TU-06,english-teacher,Progress và review,todo,TU-05,,L2,,0,,,TU-05,integration,,,
-TU-07,english-teacher,QA và hardening,todo,TU-04;TU-06,,L2,,0,,,TU-06,integration,,,
+TU-03,english-teacher,Shell và pathway,blocked,GATE-G2,chờ G1 (CEO),L2,,0,,,TU-02,integration,,,
+TU-04,english-teacher,Lesson player,blocked,TU-03,chờ G1 (CEO),L2,,0,,,TU-03,integration,,,
+TU-05,english-teacher,Exercise engine,blocked,TU-03,chờ G1 (CEO),L2,,0,,,TU-03,integration,,,
+TU-06,english-teacher,Progress và review,blocked,TU-05,chờ G1 (CEO),L2,,0,,,TU-05,integration,,,
+TU-07,english-teacher,QA và hardening,blocked,TU-04;TU-06,chờ G1 (CEO),L2,,0,,,TU-06,integration,,,
 TU-08,english-teacher,Handover bản nháp (DoD#1 BLOCKED chờ G3),todo,TU-07,G3 CEO,L2,,0,,,TU-07,integration,,,
 KT-01,kien-tao,Đọc Charter và Known-Info,verified_pr_open,,,L2,,1,claude/kt-01-a1-discovery,kien-tao PR2,none,main,fc67362,72ac7fb,QA: PR2 comment 7452101159
 KT-02,kien-tao,Gap log và câu hỏi cho Founder,verified_pr_open,,,L2,,0,,,none,main,,,

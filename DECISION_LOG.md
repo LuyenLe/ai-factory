@@ -55,3 +55,9 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 ### 2026-12-06 (trước 16:00) – CEO điều chỉnh N lần 3 [APPROVED]
 - N hôm nay 6 → 8 để mở TU-01 (Builder rồi Verifier độc lập). Trước khi tạo nhánh TU-01 kiểm điều kiện PR con (3.6) với PR english-teacher#4. ADR phải nằm trong khung AU-4 (React+Vite+TS, JSON, local-first IndexedDB, Vitest/Playwright/axe, không hosting, chi phí 0, license MIT/Apache/BSD/ISC); trong khung → G1 mở, lệch → BLOCKED chờ CEO. Không mở việc khác. Sau 16:00 N vẫn 8, không mở thêm.
 - Kiểm 3.6 lúc 2026-12-06T13:50:10+07:00: PR#4 open, head 9fb3d51 = verifier_pass_sha; PR#3 open, head 38f4362 = verifier_pass_sha; hợp lệ. TU-01 nhánh từ đầu nhánh PR#4.
+
+### Decision Packet – G1 BLOCKED (06/12, TU-01 PR english-teacher#5) – [PENDING, chờ CEO]
+1. Cho phép MPL-2.0 (axe-core, @axe-core/playwright; lightningcss qua Vite) và BlueOak-1.0.0 (lru-cache) làm dependency dev/test, hay yêu cầu thay thế (ví dụ Vite 7 không kéo lightningcss; bỏ axe)? AU-4 tự mâu thuẫn: yêu cầu axe nhưng chỉ cho MIT/Apache/BSD/ISC.
+2. "Không API ngoài" chỉ áp dụng runtime ứng dụng hay cả mạng lúc dev (npm registry, tải trình duyệt Playwright)? (Q-A3)
+3. R-1 (G0): Q-03 cấm công thức scoring nhưng spec §7 còn `score`/`best_score`; PO làm rõ trước TU-05/06.
+- Hệ quả: GATE-G1 BLOCKED; TU-02..TU-08 chờ. Việc không bị chặn còn lại: KT chờ Founder; không có TU english-teacher nào ngoài chuỗi G1.

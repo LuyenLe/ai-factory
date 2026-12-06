@@ -8,3 +8,7 @@ Còn mở: R-1 (Major) Q-03 cấm công thức scoring nhưng DoD3/Exercise.scor
 Preparation workstream – not Pilot 2. 0 Major, 4 Minor (KI-40 không có ID riêng; PR-06 suy luận không nguồn; mitigation PR-02 là đề xuất Builder; Q-04 có ngoặc gợi ý). 33/33 mục Charter khớp, 13/13 câu hỏi [PENDING], CAP giữ UNKNOWN. Comment: PR2 issuecomment-7452101159.
 ## TU-00 – english-teacher PR#4 @ 9fb3d51 – Verifier PASS (hb3-verifier-tu00, 06/12)
 0 Major, 3 Minor (thiếu bằng chứng git status sạch; bảng Spec vs Repo gộp §7/§8; rủi ro #5 gán Playwright cho TU-07 theo Rev 2.3). PR#3 vẫn ở 38f4362. Comment: PR4 issuecomment-7453236139.
+## TU-01 – english-teacher PR#5 @ 17167bf – Verifier CONDITIONAL PASS (hb4-verifier-tu01, 06/12)
+0 Major, 4 Minor (thiếu bảng 2–3 phương án/lớp theo AC TU-01; số gói quét lệch nhẹ 95 vs 92; @types/* UNKNOWN nhưng là MIT; metadata PR#4 vẫn ghi verifier_pass_sha pending). Điều kiện 3.6 đạt. Comment: PR5 issuecomment-7453304808.
+## Gate Check G1 = BLOCKED (chờ CEO)
+Lệch khung AU-4: L-1 axe-core & @axe-core/playwright MPL-2.0 (khung vừa yêu cầu axe vừa chỉ MIT/Apache/BSD/ISC); L-2 vite 8.4.1→lightningcss MPL-2.0, jsdom 31→lru-cache BlueOak-1.0.0; L-3 Playwright browsers UNKNOWN; telemetry UNKNOWN. Không nới license, không đổi khung.
