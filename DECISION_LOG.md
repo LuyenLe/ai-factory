@@ -253,3 +253,4 @@ Yêu cầu thực hiện:
 ## Chờ CEO khi về — bổ sung hb11 (06/12/2026 ~23:00)
 - english-teacher PR #15 (TU-11) Verifier CONDITIONAL PASS @586a419: 152 vitest, 27 e2e, axe 0 vi phạm trên 21 route; hiệu năng là mô phỏng; Minor C1: tệp docs/evidence/TU-07-lcp.json lẫn trong diff (cần Builder hoàn nguyên). [ĐỀ XUẤT] tên/định dạng tệp xuất v1 và UI mặc định tiếng Việt chờ PO.
 - kien-tao PR #3: Builder đã sửa C1–C4, head 134ff57, chờ Verifier re-verify.
+- kien-tao PR #6 (KT-10, head bd77810) Builder xong, chờ Verifier; OPEN-10-01..08 trong tài liệu; mã KT-10 [ĐỀ XUẤT] chờ Founder.

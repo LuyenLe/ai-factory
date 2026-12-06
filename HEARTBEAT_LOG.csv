@@ -16,3 +16,4 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-06T22:20:00+07:00,"TU-09 PASS (PR13); KT-09 PR4, KT-12 PR5 Builder xong; KT PR3 CONDITIONAL; TU-11 Builder dang chay",5 (hb10-verifier-tu09 hb10-builder-kt09 hb10-builder-kt12 hb10-verifier-kt-pr3 hb10-builder-tu11),che do day du: khong tran; Verifier KT PR4/PR5 va fix PR3 de luot sau
 2026-12-06T22:30:00+07:00,"TU-11 Builder xong PR15 (cho Verifier)",0 them,ghi nhan ket qua Builder mo o hb10; Verifier de luot sau
 2026-12-06T22:56:19+07:00,"mo Verifier TU-11 PR15, Builder sua KT PR3 (C1-C4), Builder KT-10; KT PR4/PR5 verifier de luot sau (tran 1 Verifier)",3 (hb11-verifier-tu11 hb11-builder-kt-pr3-fix hb11-builder-kt10),che do day du: tran 2 Builder + 1 Verifier
+2026-12-06T22:58:00+07:00,"hb11 xong: TU-11 PR15 CONDITIONAL PASS; KT PR3 fix 134ff57 cho re-verify; KT-10 PR6 built; KT PR4/PR5/PR3/PR6 cho Verifier",0 them,ghi ket qua 3 session hb11
