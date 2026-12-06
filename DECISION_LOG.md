@@ -246,3 +246,5 @@ Yêu cầu thực hiện:
 ## Chờ CEO khi về — bổ sung hb10 (06/12/2026 ~22:15)
 - TU-09 (english-teacher PR #13) Verifier PASS @5d499d0; TU-10 PASS trước đó; TU-11 mở.
 - kien-tao PR #4 (KT-09, head 498b44c) và PR #5 (KT-12, head a63b97d) chờ Verifier; câu hỏi OPEN-09-01..07 và O-01..O-08 nằm trong tài liệu; [ĐỀ XUẤT] mã KT-09..12 chờ Founder xác nhận; chưa coi là quyết định.
+- kien-tao PR #3 (KT-05..08) Verifier CONDITIONAL PASS @e3f1d57 (không chặn): C1 B-07 APPROVED vs PROPOSED của Q-05/Q-08; C2 ID F-01..F-08 trùng giữa tính năng PRD và câu hỏi mở; C3 F-08/F-09 lỗi thời sau làm rõ 20:55; C4 nhắc AU-4 G1. Cần một vòng sửa của Builder.
+- TU-11 Builder đang chạy (hb10); PR sẽ báo ở lượt sau.
