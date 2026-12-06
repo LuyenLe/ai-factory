@@ -2,7 +2,7 @@ id,project,title,status,depends_on,blocked_by,level,lease_until,attempt,branch,p
 S0,english-teacher,Intake & Discovery (registry đối chiếu spec; Gate Check G0 sau đó),verified_pr_open,,,L2,,1,claude/tu-s0-a1-discovery,english-teacher PR3,none,integration,37eebe4,,verifier_pass 38f4362; QA: PR3 comment 7452087698
 GATE-G0,english-teacher,Verifier Gate Check G0 (điều kiện AU-4),done_OPEN_conditional,S0,,L2,,0,,,none,,,,
 TU-00,english-teacher,Recon (greenfield),verified_pr_open,GATE-G0,,L2,,1,claude/tu-00-a1-recon,english-teacher PR4,none,integration,37eebe4,,9fb3d51,QA: PR4 comment 7453236139
-TU-01,english-teacher,Architecture ADR (khung G1),in_progress@hb4-builder-tu01,TU-00,,L2,2026-12-06T15:50:10+07:00,1,claude/tu-01-a1-architecture,,english-teacher PR4,claude/tu-00-a1-recon,9fb3d51,
+TU-01,english-teacher,Architecture ADR (khung G1),pr_open_awaiting_verifier,TU-00,,L2,,1,claude/tu-01-a1-architecture,english-teacher PR5 head 17167bf,english-teacher PR4,claude/tu-00-a1-recon,9fb3d51,
 GATE-G1,english-teacher,Verifier Gate Check G1,todo,TU-01,,L2,,0,,,none,,,,
 TU-02,english-teacher,Content contract (7 thực thể; G2),todo,GATE-G1,,L2,,0,,,TU-01,integration,,,
 GATE-G2,english-teacher,Verifier Gate Check G2,todo,TU-02,,L2,,0,,,none,,,,
