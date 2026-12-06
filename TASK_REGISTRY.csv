@@ -4,9 +4,9 @@ GATE-G0,english-teacher,Verifier Gate Check G0 (điều kiện AU-4),done_OPEN_c
 TU-00,english-teacher,Recon (greenfield),verified_pr_open,GATE-G0,,L2,,1,claude/tu-00-a1-recon,english-teacher PR4,none,integration,37eebe4,,9fb3d51,QA: PR4 comment 7453236139
 TU-01,english-teacher,Architecture ADR (khung G1),conditional_pass_pr_open,TU-00,,L2,,1,claude/tu-01-a1-architecture,english-teacher PR5 head 17167bf,english-teacher PR4,claude/tu-00-a1-recon,9fb3d51,17167bf (CONDITIONAL; QA PR5 comment 7453304808)
 GATE-G1,english-teacher,Verifier Gate Check G1,done_OPEN_by_CEO_decision,TU-01,,L2,,0,,,none,,,,
-TU-02,english-teacher,Content contract (7 thực thể; G2),pr_open_awaiting_verifier,GATE-G1,,L2,,1,claude/tu-02-a1-content-contract,english-teacher PR6 head c221ba9,english-teacher PR5,claude/tu-01-a1-architecture,17167bf,
-GATE-G2,english-teacher,Verifier Gate Check G2,todo,TU-02,,L2,,0,,,none,,,,
-TU-03,english-teacher,Shell và pathway,blocked,GATE-G2,chờ G2,L2,,0,,,TU-02,integration,,,
+TU-02,english-teacher,Content contract (7 thực thể; G2),verified_pr_open,GATE-G1,,L2,,1,claude/tu-02-a1-content-contract,english-teacher PR6 head c221ba9,english-teacher PR5,claude/tu-01-a1-architecture,17167bf,c221ba9,QA PR6 comment 7453397149
+GATE-G2,english-teacher,Verifier Gate Check G2,done_OPEN (chờ CEO xác nhận M-1),TU-02,,L2,,0,,,none,,,,
+TU-03,english-teacher,Shell và pathway,in_progress@hb6-builder-tu03,GATE-G2,,L2,2026-12-06T16:03:23+07:00,1,claude/tu-03-a1-shell,,english-teacher PR6,claude/tu-02-a1-content-contract,c221ba9,
 TU-04,english-teacher,Lesson player,blocked,TU-03,chờ G2,L2,,0,,,TU-03,integration,,,
 TU-05,english-teacher,Exercise engine,blocked,TU-03,chờ G2,L2,,0,,,TU-03,integration,,,
 TU-06,english-teacher,Progress và review,blocked,TU-05,chờ G2,L2,,0,,,TU-05,integration,,,

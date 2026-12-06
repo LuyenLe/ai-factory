@@ -12,3 +12,7 @@ Preparation workstream – not Pilot 2. 0 Major, 4 Minor (KI-40 không có ID ri
 0 Major, 4 Minor (thiếu bảng 2–3 phương án/lớp theo AC TU-01; số gói quét lệch nhẹ 95 vs 92; @types/* UNKNOWN nhưng là MIT; metadata PR#4 vẫn ghi verifier_pass_sha pending). Điều kiện 3.6 đạt. Comment: PR5 issuecomment-7453304808.
 ## Gate Check G1 = BLOCKED (chờ CEO)
 Lệch khung AU-4: L-1 axe-core & @axe-core/playwright MPL-2.0 (khung vừa yêu cầu axe vừa chỉ MIT/Apache/BSD/ISC); L-2 vite 8.4.1→lightningcss MPL-2.0, jsdom 31→lru-cache BlueOak-1.0.0; L-3 Playwright browsers UNKNOWN; telemetry UNKNOWN. Không nới license, không đổi khung.
+## TU-02 – english-teacher PR#6 @ c221ba9 – Verifier PASS (hb5-verifier-tu02, 06/12)
+0 Major, 5 Minor. Độc lập: npm ci sạch, typecheck 0, vitest 29/29, validate-content đúng, license-check OK; 16 fixture phản ví dụ (15 hỏng bị bắt đúng). Đúng 7 thực thể spec §7. Runtime chỉ zod (MIT); dev có MPL-2.0 (lightningcss) được CEO cho phép. M-1 mastery_state cố định not_evaluated; M-2 "đáp án đã duyệt" chưa có trạng thái; M-3 answer_key chỉ kiểm chặt cho bài chọn, Exercise thiếu content_version, enum là đề xuất; M-4 license-check đọc lockfile (đã đối chiếu); M-5 PR chồng. Comment: PR6 issuecomment-7453397149.
+## Gate Check G2 = OPEN (7 thực thể + Verifier PASS), kèm điểm cần CEO xác nhận M-1
+Spec §7 có mastery_state; schema giữ trường này cố định not_evaluated (khớp mặc định báo cáo 5.2). Quyết định G1 nêu "không triển khai mastery_state": nếu CEO hiểu là cấm cả trường thì G2 → BLOCKED.

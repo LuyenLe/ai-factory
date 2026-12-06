@@ -69,3 +69,7 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 - Hiệu lực: ADR TU-01 coi là nằm trong khung AU-4 theo ba điểm trên; **G1 = OPEN**. ADR đổi khỏi khung này thì BLOCKED lại chờ CEO. G2 vẫn theo AU-4 (7 thực thể + Verifier PASS).
 - N hôm nay 8 → 12 (còn 4 session), thay mọi giới hạn "không mở thêm" trước đó. Dùng cho TU-02 (Builder rồi Verifier độc lập) và việc kế tiếp không bị chặn; tuân thủ trần đồng thời và mục 3.6. Từ 07/12 N theo bảng đã ký.
 - Ghi chú vận hành: ADR-0001 (PR#5 @17167bf, CONDITIONAL PASS) không bị sửa để giữ verifier_pass_sha; các quyết định trên ghi ở đây và sẽ thành ADR bổ sung ở lượt sau. Kiểm 3.6 trước TU-02: PR#3 @38f4362, PR#4 @9fb3d51, PR#5 @17167bf đều open, head = verifier_pass_sha (xem lệnh kiểm).
+
+### Decision Packet – G2 (06/12, PR english-teacher#6) – [PENDING, CEO xác nhận khi về, không chặn việc kế tiếp]
+- M-1: giữ trường `mastery_state` (cố định `not_evaluated`, không logic) theo spec §7 và mặc định báo cáo 5.2, hay bỏ hẳn? Heartbeat coi G2 OPEN vì điều kiện AU-4 (7 thực thể + Verifier PASS) đạt; TU-03 (shell) không đụng trường này. Nếu CEO chọn bỏ → sửa TU-02 và chạy lại Verifier.
+- Đề xuất Builder cần PO duyệt: định dạng Exercise.feedback, metadata.exercise_id, qa_approved_lessons, các enum; thiếu content_version cho Exercise.
