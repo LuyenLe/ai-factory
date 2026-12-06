@@ -30,3 +30,5 @@ timestamp_vn,date_vn,session_id,role,task,repo
 2026-12-06T22:10:00+07:00,2026-12-06,hb10-verifier-tu09,Verifier,TU-09 PR13 reverify,english-teacher
 2026-12-06T22:10:00+07:00,2026-12-06,hb10-builder-kt09,Builder,KT-09,kien-tao
 2026-12-06T22:10:00+07:00,2026-12-06,hb10-builder-kt12,Builder,KT-12,kien-tao
+2026-12-06T22:14:00+07:00,2026-12-06,hb10-verifier-kt-pr3,Verifier,KT PR3 (KT-05..08),kien-tao
+2026-12-06T22:14:00+07:00,2026-12-06,hb10-builder-tu11,Builder,TU-11,english-teacher

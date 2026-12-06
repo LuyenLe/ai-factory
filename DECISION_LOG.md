@@ -242,3 +242,7 @@ Yêu cầu thực hiện:
 - **KT-09..KT-12:** CEO đã cho phép (17:17) đề xuất mã mới theo quy ước KT và tiếp tục chuẩn bị tài liệu độc lập. Vậy KT-09..12 được chạy ở **mức tài liệu**, không cần chờ xác nhận thêm; mã vẫn là [ĐỀ XUẤT] chờ Founder xác nhận khi về. Bỏ mục "cần xác nhận cho KT-09..12 chạy tiếp" khỏi danh sách chờ CEO (giữ dòng xác nhận mã, không chặn việc).
 - **Charter:** CEO đã chấp nhận Charter hiện tại làm baseline chính thức (Q-02 [APPROVED], 17:13). Cho phép sửa **chỉ dòng trạng thái** của `CHARTER.md` thành "APPROVED — baseline chính thức (CEO, 06/12/2026, Q-02); thay đổi sau này theo change control", qua nhánh `claude/*` và PR nhắm `main`, không merge, không đổi nội dung nào khác. Ghi nhận Q-02 vào FOUNDER_DECISIONS mục B..F theo nhãn APPROVED/PROPOSED/OPEN.
 - TU-11 vẫn chỉ chạy sau khi TU-09 và TU-10 cùng PASS.
+
+## Chờ CEO khi về — bổ sung hb10 (06/12/2026 ~22:15)
+- TU-09 (english-teacher PR #13) Verifier PASS @5d499d0; TU-10 PASS trước đó; TU-11 mở.
+- kien-tao PR #4 (KT-09, head 498b44c) và PR #5 (KT-12, head a63b97d) chờ Verifier; câu hỏi OPEN-09-01..07 và O-01..O-08 nằm trong tài liệu; [ĐỀ XUẤT] mã KT-09..12 chờ Founder xác nhận; chưa coi là quyết định.
