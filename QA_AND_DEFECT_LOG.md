@@ -1,0 +1,6 @@
+# QA_AND_DEFECT_LOG
+## S0 – english-teacher PR#3 @ 38f4362 – Verifier PASS (hb2-verifier-s0, 06/12)
+0 Major, 4 Minor (m1 TU rows ghép ô; m2 thiếu spec dòng 7-12 & cây thư mục §8; m3 phân loại ASM-03/OD-02/07/08; m4 Q-01 gộp 4 khóa). Script: 109 ID, 100/100 trích khớp, 63 trích dẫn gap, 0 lỗi. Comment: PR3 issuecomment-7452087698.
+## Gate Check G0 = OPEN có điều kiện (AU-4)
+Registry khớp nguyên văn; 7 Blocker S0 đã có quyết định CEO 12:03. Điều kiện: chỉ mở baseline (spec SHA-256 dac97273…8ea8, registry @38f4362); Approved=0; mỗi TU vẫn phải đạt Readiness D03; không đụng FR-04/mastery/hosting/auth; không đánh dấu DoD đạt; head PR đổi thì kiểm lại.
+Còn mở: R-1 (Major) Q-03 cấm công thức scoring nhưng DoD3/Exercise.scoring còn → PO làm rõ khi duyệt AC TU-05/06; R-2 CLI import [ĐỀ XUẤT]; R-3 DoD1 chưa đạt; R-4 gap đợt 2; R-5 gap-log chưa cập nhật theo CEO, spec chưa có trên integration.
