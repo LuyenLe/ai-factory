@@ -1,5 +1,5 @@
 id,project,title,status,depends_on,blocked_by,level,lease_until,attempt,branch,pr,parent_pr,base_branch,base_sha,verifier_pass_sha,evidence
-S0,english-teacher,Intake & Discovery (registry đối chiếu spec; Gate Check G0 sau đó),in_progress@hb1-builder-s0,,,L2,2026-12-06T14:14:31+07:00,1,claude/tu-s0-a1-discovery,,none,integration,,,
+S0,english-teacher,Intake & Discovery (registry đối chiếu spec; Gate Check G0 sau đó),pr_open_awaiting_verifier,,,L2,,1,claude/tu-s0-a1-discovery,english-teacher PR3,none,integration,37eebe4,,head 38f4362
 GATE-G0,english-teacher,Verifier Gate Check G0 (điều kiện AU-4),todo,S0,,L2,,0,,,none,,,,
 TU-00,english-teacher,Recon (greenfield),todo,GATE-G0,,L2,,0,,,none,integration,,,
 TU-01,english-teacher,Architecture ADR (khung G1),todo,TU-00,,L2,,0,,,TU-00,integration,,,

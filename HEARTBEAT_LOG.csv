@@ -1,1 +1,2 @@
 timestamp_vn,decision,sessions_opened,reason
+2026-12-06T11:18:45+07:00,open S0 + KT discovery Builders; da dung 2/2 session truoc 16:00,2 (hb1-builder-s0 hb1-builder-kt),bootstrap state; PR ET#3 va KT#2 cho Verifier

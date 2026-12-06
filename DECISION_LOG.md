@@ -15,3 +15,7 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 
 ## Phần 2 – Decision Packet (chờ CEO)
 (chưa có)
+
+### Decision Packet (06/12 lượt 1)
+- english-teacher PR#3 (S0): 22 gap, trong đó 7 Blocker; 7 câu hỏi PO (Q-01..Q-07) tại docs/discovery/blockers-and-questions.md. Spec chưa có trên `integration` (chỉ trên main) – Q-01. Registry dùng 6 loại (thêm "Source fact") – CEO/PO xác nhận. Điều kiện G0 ("không có Blocker mới") cần Verifier đánh giá; chưa mở cổng.
+- kien-tao PR#2 (KT-01/02/04): 19 gap, 13 câu hỏi Founder [PENDING]; Charter còn DRAFT.
