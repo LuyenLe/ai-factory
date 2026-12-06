@@ -6,3 +6,5 @@ Registry khớp nguyên văn; 7 Blocker S0 đã có quyết định CEO 12:03. �
 Còn mở: R-1 (Major) Q-03 cấm công thức scoring nhưng DoD3/Exercise.scoring còn → PO làm rõ khi duyệt AC TU-05/06; R-2 CLI import [ĐỀ XUẤT]; R-3 DoD1 chưa đạt; R-4 gap đợt 2; R-5 gap-log chưa cập nhật theo CEO, spec chưa có trên integration.
 ## KT-01/02/04 – kien-tao PR#2 @ 72ac7fb – Verifier PASS (hb2-verifier-kt, 06/12)
 Preparation workstream – not Pilot 2. 0 Major, 4 Minor (KI-40 không có ID riêng; PR-06 suy luận không nguồn; mitigation PR-02 là đề xuất Builder; Q-04 có ngoặc gợi ý). 33/33 mục Charter khớp, 13/13 câu hỏi [PENDING], CAP giữ UNKNOWN. Comment: PR2 issuecomment-7452101159.
+## TU-00 – english-teacher PR#4 @ 9fb3d51 – Verifier PASS (hb3-verifier-tu00, 06/12)
+0 Major, 3 Minor (thiếu bằng chứng git status sạch; bảng Spec vs Repo gộp §7/§8; rủi ro #5 gán Playwright cho TU-07 theo Rev 2.3). PR#3 vẫn ở 38f4362. Comment: PR4 issuecomment-7453236139.

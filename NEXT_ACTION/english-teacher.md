@@ -1,1 +1,1 @@
-Sau 16:00: TU-00 Recon (greenfield, parent none, G0 open có điều kiện) -> TU-01 ADR. Tuân thủ điều kiện G0 trong QA_AND_DEFECT_LOG.
+TU-01 ADR: sẵn sàng (parent PR4 có Verifier PASS @9fb3d51; kiểm điều kiện 3.6 trước khi tạo nhánh; ADR trong khung AU-4). Hôm nay đã dùng 6/6 session; mở TU-01 từ 07/12 (N=10). Lưu ý: Playwright browsers chưa có; Chrome for Testing 158 có sẵn.

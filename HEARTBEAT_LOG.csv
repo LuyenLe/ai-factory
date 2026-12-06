@@ -4,3 +4,4 @@ timestamp_vn,decision,sessions_opened,reason
 2026-12-06T12:09:00+07:00,khong lam gi; khong mo session,0,chua den 16:00 va da dung 2/2 session truoc 16:00
 2026-12-06T12:10:04+07:00,nang N len 4 truoc 16:00; mo Verifier S0,1 (hb2-verifier-s0),CEO chi thi; Verifier KT tuan tu sau
 2026-12-06T12:13:03+07:00,Verifier PASS cho ET#3 (S0) va KT#2; G0 OPEN co dieu kien; dung 4/4 session truoc 16:00,1 (hb2-verifier-kt),CEO chi thi N=4
+2026-12-06T13:49:07+07:00,TU-00 Builder (PR4) + Verifier PASS; khong mo TU-01 vi 6/6 session va de tranh xep chong chua Verifier,2 (hb3-builder-tu00 hb3-verifier-tu00),CEO N=6 truoc 16:00; TU-01 de luot sau (3.6)
