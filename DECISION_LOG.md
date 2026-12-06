@@ -79,3 +79,6 @@ Operational pilot – no Factory Acceptance claim. KIẾN TẠO: Preparation wor
 - H-07: ngoại lệ tiếp tục sau chạm hạn mức tuần nâng lên tối đa 3 lần.
 - Kiểm 3.6 lượt 7 (2026-12-06T14:24:48+07:00): PR#3..#7 open, head = verifier_pass_sha (38f4362, 9fb3d51, 17167bf, c221ba9, b85ed69). TU-04 và TU-05 cùng parent PR#7.
 - Kiểm 3.6 trước TU-06 (2026-12-06T14:31:51+07:00): PR#3..#7, #9 open, head = verifier_pass_sha (b8e5653 cho #9). TU-06 xếp chồng trên PR#9. Lưu ý: TU-07 phụ thuộc cả TU-04 (PR#8) và TU-06 (PR#9 chain) — hai nhánh song song; cần Planner quyết cách hợp nhất (nhánh con merge nhánh kia, không force-push).
+
+### Quyết định vận hành – TU-07 hai cha (2026-12-06T14:38:52+07:00) [ADR vận hành, đảo ngược được]
+- TU-07 phụ thuộc TU-04 (PR#8 @1a67d07, nhánh con của PR#7) và TU-06 (PR#10 @d705e5f, chuỗi PR#9→#7). Hai nhánh song song cùng từ PR#7. Nhánh TU-07 tạo từ đầu PR#10 (parent_pr = 10), rồi cập nhật bằng **git merge** đầu PR#8 (không force-push, không merge PR nào; chỉ trên nhánh claude/* của chính task), giải xung đột (router.ts/App.tsx đã được Verifier cảnh báo) tối thiểu và ghi lại. depends_on gồm cả PR#8 @1a67d07. Verifier phải kiểm cả hai điều kiện 3.6 và kết quả hợp nhất. Nếu hợp nhất cần đổi hành vi của TU-04/TU-05/TU-06 ngoài xung đột cơ học → dừng, ghi Decision Packet.
