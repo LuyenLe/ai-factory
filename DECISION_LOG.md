@@ -199,3 +199,33 @@ Một báo cáo gộp, tách riêng: (1) tiến độ English Teacher, (2) tiế
 
 ### Vai trò
 Claude Web (phiên chat) = Orchestrator; Claude VS = Builder; GPT-6 = Independent Reviewer; Gemini = Independent Verifier khi cần.
+
+## CEO — Quyết định gói English Teacher A1–A7 (06/12/2026 17:31, +07) [APPROVED, nguyên văn từ chat]
+CEO xác nhận quyết định cho gói English Teacher S0:
+
+1. Đồng ý thêm liên kết từ khối bài tập trong bài học sang màn bài tập. Không thay đổi cách chấm.
+2. Đồng ý chuẩn hóa đáp án: loại bỏ khoảng trắng thừa, không phân biệt hoa/thường, giữ nguyên dấu câu.
+3. Đồng ý ưu tiên phản hồi riêng của đáp án sai nếu nội dung đã được duyệt; nếu không có thì dùng phản hồi chung của bài. Không tự tạo nội dung giáo dục.
+4. Đồng ý tính bài học hoàn thành khi người học chủ động bấm "Hoàn thành" sau khi xem hết nội dung. Không phụ thuộc điểm.
+5. Đồng ý MVP chỉ hỗ trợ xuất tiến độ JSON. Chức năng nhập để sau.
+6. Accessibility: WCAG 2.1 AA. Performance target: màn hình đầu tiên có thể tương tác trong tối đa 3 giây trên điện thoại Android tầm trung, mạng 4G, tải lạnh.
+7. Đồng ý giao diện tiếng Việt, nội dung học tiếng Anh.
+
+Cho phép bổ sung TU-09 đến TU-11 tương ứng với các quyết định trên và triển khai trong phạm vi được duyệt.
+Yêu cầu thực hiện:
+- Ghi nhận nguyên văn các quyết định vào DECISION_LOG.md.
+- Đánh dấu các nội dung trên là [APPROVED].
+- Không tự mở rộng phạm vi hoặc thay đổi các yêu cầu khác trong spec.
+- Mỗi TU phải có Builder và Verifier độc lập; chỉ báo PASS khi có bằng chứng kiểm thử.
+- Những phần phụ thuộc nội dung giáo dục chưa được duyệt tiếp tục BLOCKED.
+- Câu hỏi phát sinh sau 22:00 đưa vào "Chờ CEO khi về", gắn [ĐỀ XUẤT]; không coi là quyết định đã duyệt.
+- Tiếp tục các công việc độc lập, không chờ các câu hỏi chưa được trả lời.
+Đây là phê duyệt cho 7 quyết định trên, không phải phê duyệt G3, G4 hoặc toàn bộ nghiệm thu dự án.
+
+### Phân công TU (phiên điều phối ghi; ánh xạ quyết định → TU, không thêm phạm vi)
+- **TU-09** = quyết định 1 và 4: liên kết khối `exercise` → màn bài tập (không đổi cách chấm); nút "Hoàn thành" chủ động sau khi xem hết nội dung, không phụ thuộc điểm (giải OBS-1, P-2).
+- **TU-10** = quyết định 2 và 3: chuẩn hóa `typed_answer` (trim và gộp khoảng trắng thừa, không phân biệt hoa/thường, giữ dấu câu); chọn feedback: ưu tiên phản hồi riêng của đáp án sai nếu nội dung đã duyệt có, nếu không dùng phản hồi chung của bài. Dùng fixture tổng hợp "NOT EDUCATIONAL CONTENT"; phần phụ thuộc nội dung giáo dục chưa duyệt tiếp tục BLOCKED, không tự viết nội dung.
+- **TU-11** = quyết định 5, 6, 7: xuất tiến độ JSON do người dùng chủ động (không nhập); giao diện tiếng Việt, nội dung học tiếng Anh; kiểm WCAG 2.1 AA bằng axe cộng kiểm tay và mục tiêu hiệu năng (màn hình đầu tương tác ≤3 giây, Android tầm trung, 4G, tải lạnh). Bằng chứng hiệu năng: mô phỏng (CPU throttle và hồ sơ mạng 4G, Playwright/Chrome hệ thống); nếu không có thiết bị thật thì ghi rõ "mô phỏng", không tuyên bố đạt trên thiết bị thật; không tuyên bố tuân thủ WCAG ngoài kết quả công cụ và kiểm tay đã ghi. TU-11 phụ thuộc TU-09 và TU-10 (hai cha: dùng git merge như TU-07, không force-push, giải xung đột cơ học tối thiểu).
+- Điều kiện 3.6 cho TU-09 và TU-10: các PR #3..#12 đã được CEO yêu cầu merge vào `integration` @37195033325afdccce8f5f9561ab7f53f7248567 (06/12 16:40, mục MERGE-1). Nhánh TU mới tạo từ `integration` hiện tại, base_branch=integration, PR nhắm `integration`; registry cũ vẫn ghi "verified_pr_open" cho TU trước đó: coi là đã merge, không phải việc còn mở.
+- TU-09 và TU-10 có thể chạy song song (2 Builder); Verifier độc lập cho từng TU; TU-11 sau khi cả hai Verifier PASS. Mỗi PASS phải kèm bằng chứng kiểm thử (lệnh, kết quả, SHA).
+- Không đổi spec, không mở G3/G4/DoD, không đánh dấu DoD đạt.
