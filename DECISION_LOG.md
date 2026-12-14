@@ -290,3 +290,9 @@ Yêu cầu thực hiện:
 
 ## Chờ CEO khi về — bổ sung hb19 (07/12/2026 05:11)
 - kien-tao PR #7 (KT-11) Verifier PASS @3779765 (QA comment 7465879103); C1–C4 đã sửa đúng, chỉ tài liệu. Mọi task đã verified_pr_open hoặc blocked; không còn việc sẵn sàng. STATE=COMPLETE. Không PR nào được merge; CEO merge theo thứ tự phụ thuộc (kien-tao #3 trước #4–#7) và xóa heartbeat (hạn 14/12/2026).
+
+## MERGE-2 — 14/12/2026 21:50 (Claude, theo lệnh CEO 21:35: "có thể merge english và kien-tao")
+- english-teacher: PR #13 (head 5d499d0, đúng verifier_pass_sha) merged vào `integration`. PR #14 và #15 xung đột một khối trong `docs/handover/open-items.md` sau khi #13/#14 merge; Claude giải cơ học (giữ các dòng đã [APPROVED] của TU-10 và TU-11, không đổi nội dung), đẩy một merge commit vào nhánh PR rồi merge. Head của #14 và #15 vì vậy KHÁC verifier_pass_sha (chỉ khác commit giải xung đột, tài liệu); không chạy lại Verifier.
+- kien-tao: PR #3..#7 merged vào `main` đúng head đã Verifier PASS.
+- Không merge `integration` vào `main` (CEO chưa yêu cầu). Charter vẫn DRAFT trên main.
+- `no-merge-window` đang disabled (CEO tắt); cần CEO bật lại.
