@@ -296,3 +296,9 @@ Yêu cầu thực hiện:
 - kien-tao: PR #3..#7 merged vào `main` đúng head đã Verifier PASS.
 - Không merge `integration` vào `main` (CEO chưa yêu cầu). Charter vẫn DRAFT trên main.
 - `no-merge-window` đang disabled (CEO tắt); cần CEO bật lại.
+
+## CEO — 14/12/2026 22:24 (ghi bởi Claude theo nguyên văn ý CEO)
+- Việc 1: CEO báo đã bật lại ruleset `no-merge-window`.
+- Việc 2: CEO đồng ý sửa dòng Status của CHARTER (kien-tao). Claude mở PR #8 (chỉ đổi dòng Status); CEO duyệt và merge.
+- Việc 3 (mã KT-09..KT-12) và việc 4 (english-teacher: tên trường `for_wrong_answer`; tên/định dạng tệp xuất v1; `feedback_id` ghi cả khi đáp án đúng): CEO "nếu không gây ảnh hưởng gì thì duyệt". Claude đánh giá: chỉ là tên gọi/tùy chọn tương thích ngược, sản phẩm chưa phát hành, local-only → [APPROVED có điều kiện: nếu sau này phát hiện ảnh hưởng thì quay lại hỏi CEO]. Không bao gồm nhãn tiếng Việt, nội dung giáo dục, G3, G4.
+- Việc 6 (G3/G4, nhãn 109 mục, nội dung giáo dục, đo thiết bị thật): CEO yêu cầu Claude nêu rõ từng việc cần làm; chưa duyệt.
