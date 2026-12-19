@@ -1,0 +1,61 @@
+{
+ "piper": {
+  "load_s": 0.41,
+  "rows(idx,gen_s,audio_s,rtf)": [
+   [
+    1,
+    0.2,
+    4.46,
+    0.046
+   ],
+   [
+    2,
+    0.13,
+    4.3,
+    0.029
+   ],
+   [
+    3,
+    0.32,
+    9.71,
+    0.033
+   ],
+   [
+    4,
+    0.11,
+    3.77,
+    0.029
+   ],
+   [
+    5,
+    0.11,
+    3.81,
+    0.028
+   ],
+   [
+    6,
+    0.24,
+    4.56,
+    0.052
+   ],
+   [
+    7,
+    0.12,
+    4.39,
+    0.027
+   ],
+   [
+    8,
+    0.13,
+    4.84,
+    0.028
+   ]
+  ]
+ },
+ "edge": [
+  [
+   1,
+   "ERR ClientConnectorCertificateError: Cannot connect to host speech.platform.bing.com:443 ssl:True [SSLCertVerificatio"
+  ]
+ ]
+}
