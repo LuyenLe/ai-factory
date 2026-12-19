@@ -9,9 +9,9 @@ Trạng thái: **tất cả DRAFT, chưa duyệt, chưa đăng.** Chưa có ngư
 | N03-001 | Đồ bếp/gia dụng | Text Post | `N03-001/post.md` | CHỜ CEO |
 
 ## Kiểm tra trước khi đăng (chưa đạt hết)
-- [ ] N05: mở trang Sleep Foundation, đối chiếu nguyên văn.
-- [ ] N10: đối chiếu từ điển; người đọc tiếng Anh xem lại.
-- [ ] N03: chọn sản phẩm thật, đọc trang sản phẩm; điều khoản Shopee Affiliate.
+- [x] N05: đã đối chiếu trang Sleep Foundation (19/12/2026), khớp; câu "không có tư thế hoàn hảo" chưa kiểm bài gốc.
+- [x] N10: đã đối chiếu Cambridge Dictionary, khớp; nên có người đọc tiếng Anh xem văn phong lần cuối.
+- [ ] N03: chọn sản phẩm thật, đọc trang sản phẩm. Điều khoản Shopee Affiliate: **không đọc được** (shopee.vn trả 503 cho trình tải tự động) — CEO dán nội dung điều khoản hoặc đọc giúp mục công bố affiliate.
 - [ ] Nghe giọng TTS (video N05) và duyệt.
 - [ ] Quy tắc nền tảng: thời lượng/tỉ lệ/nhãn nội dung AI — UNKNOWN, đọc trang chính thức.
 - [ ] CEO đặt ngưỡng SCALE/ITERATE/STOP trước khi đăng (xem `../04_experiment_proposals.md`).
