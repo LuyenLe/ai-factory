@@ -180,7 +180,7 @@ Chọn 5 cụm điểm cao/niche (đủ điều kiện 'đáng sản xuất'); t
 - **3 hook:** (A) Sáng nay miếng thịt vẫn nằm ngoài bàn từ đêm qua. · (B) Ba cách rã đông được khuyến nghị, một chỗ thì không. · (C) Bạn rã đông thịt ở đâu?
 - **Cảnh mở đầu (hình):** Đồng hồ treo trên miếng thịt ngoài bàn; nhảy sang tủ lạnh.
 - **Điểm tạo tò mò:** Nỗi lo thật (an toàn thực phẩm) có đáp án gọn.
-- **Outline:** Hook: miếng thịt ngoài bàn → 3 cách: tủ lạnh, nước lạnh kín túi, lò vi sóng → Không để ngoài bàn → Không cấp đông lại thịt đã rã đông hoàn toàn (nguồn báo; cần nguồn chính thức) → Mời bình luận
+- **Outline:** Hook: miếng thịt ngoài bàn → 3 cách: tủ lạnh, nước lạnh kín túi, lò vi sóng → Không để ngoài bàn → (ĐÃ BỎ ý 'không cấp đông lại': nguồn báo Việt nói không nên, còn các trang chính phủ Canada/Hồng Kông/Mỹ trong kết quả tìm kiếm nói thịt rã đông trong tủ lạnh có thể cấp đông lại, cách khác phải nấu trước; cần mở trang gốc để giải quyết mâu thuẫn) → Mời bình luận
 - **CTA:** Chia sẻ cho người hay để thịt ngoài bàn.
 - **Vì sao xem hết / lưu / chia sẻ:** Chia sẻ để nhắc người thân.
 - **Format / nền tảng ưu tiên:** video 25–30 giây / Facebook Reels

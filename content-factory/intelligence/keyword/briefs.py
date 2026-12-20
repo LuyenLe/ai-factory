@@ -66,7 +66,7 @@ B = [
 ("N03-K09","Rã đông thịt: 3 cách, 1 chỗ không","Rã đông đúng cách","existing (N03-027, chưa đủ nguồn)",
  ["Sáng nay miếng thịt vẫn nằm ngoài bàn từ đêm qua.","Ba cách rã đông được khuyến nghị, một chỗ thì không.","Bạn rã đông thịt ở đâu?"],
  "Đồng hồ treo trên miếng thịt ngoài bàn; nhảy sang tủ lạnh.","Nỗi lo thật (an toàn thực phẩm) có đáp án gọn.",
- ["Hook: miếng thịt ngoài bàn","3 cách: tủ lạnh, nước lạnh kín túi, lò vi sóng","Không để ngoài bàn","Không cấp đông lại thịt đã rã đông hoàn toàn (nguồn báo; cần nguồn chính thức)","Mời bình luận"],
+ ["Hook: miếng thịt ngoài bàn","3 cách: tủ lạnh, nước lạnh kín túi, lò vi sóng","Không để ngoài bàn","(ĐÃ BỎ ý 'không cấp đông lại': nguồn báo Việt nói không nên, còn các trang chính phủ Canada/Hồng Kông/Mỹ trong kết quả tìm kiếm nói thịt rã đông trong tủ lạnh có thể cấp đông lại, cách khác phải nấu trước; cần mở trang gốc để giải quyết mâu thuẫn)","Mời bình luận"],
  "Chia sẻ cho người hay để thịt ngoài bàn.","Chia sẻ để nhắc người thân.","An toàn thực phẩm: CHƯA đủ nguồn chính thức (USDA bị chặn). Không nêu số nhiệt độ.","video 25–30 giây","Facebook Reels"),
 ("N03-K03","Thử nam châm cho bếp từ","Chảo cũ lên được bếp từ không?","existing (N03-004, nguồn đã mở)",
  ["Chảo cũ ở nhà có lên được bếp từ không?","Thử bằng nam châm tủ lạnh trong 5 giây.","Đừng bỏ chảo cũ vội, thử trước đã."],

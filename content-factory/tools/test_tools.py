@@ -41,4 +41,9 @@ class KeywordData(unittest.TestCase):
         for r in R:
             self.assertLessEqual(r["D"], 4); self.assertLessEqual(r["T"], 3)
             if r["tier"] in "CX": self.assertFalse(r["worth"])
+class KeywordCollect(unittest.TestCase):
+    def test_parse(self):
+        import keyword_collect as k
+        self.assertEqual(k.parse('["q",["a b","c"]]'), ["a b", "c"])
+        with self.assertRaises(ValueError): k.parse('{"x":1}')
 if __name__ == "__main__": unittest.main()

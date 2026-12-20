@@ -26,7 +26,7 @@ Không sửa `content/backlog.csv`. Mỗi ý được gán vào cụm (bảng `i
 | N03-K04 | Nồi inox có dùng được bếp từ không | B | 3.6 | Các nguồn nói không hoàn toàn thống nhất → góc làm rõ |
 | N05-K03 | Nằm ngửa hay nằm nghiêng: nguồn không thống nhất | B | 3.55 | Hellobacsi nói không phải ai đau lưng cũng nên nằm ngửa; Vinmec coi nằm ngửa phù hợp: bất đồng giữa nguồn là góc khác biệt |
 | N10-K16 | Lỗi dịch từng chữ từ tiếng Việt | B | 3.45 | Ý tưởng sê-ri: gom các cặp theo chữ Việt gốc (mượn, nói, nghe, làm). Tín hiệu gián tiếp từ K01/K05 |
-| N03-K10 | Rã đông: không cấp đông lại, sai lầm | B | 3.45 | Chưa có trong backlog |
+| N03-K10 | Rã đông: không cấp đông lại, sai lầm | B | 3.45 | Chưa có trong backlog. MÂU THUẪN NGUỒN: báo Việt nói không cấp đông lại; kết quả tìm kiếm từ trang chính phủ nước ngoài nói thịt rã đông tro |
 | N10-K17 | Bắt lỗi trong một câu | B | 3.4 | Ví dụ sai/đúng lấy từ trang dạy học; dạng quiz hợp video |
 | N03-K08 | Vệ sinh máy xay sinh tố | B | 3.3 | Chưa có trong backlog |
 | N10-K09 | Luyện nghe ngắn | B | 3.2 | Tiêu đề kênh KISS English có luyện nghe, mẫu câu |

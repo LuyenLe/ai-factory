@@ -57,3 +57,10 @@ Không đăng, không affiliate, không trả phí, không đổi ngách, không
 | Kiểm trực tiếp | phiên âm cap/cat/can lấy từ Cambridge (đã mở); USDA/British Council vẫn không mở được |
 | Chưa làm | đọc bình luận video, số liệu đối thủ, Google Trends, mở toàn trang các nguồn tìm kiếm |
 | Gói duyệt trước đó | Creative validation (đợt 2) đã commit `602e930`; trang artifact đã cập nhật (riêng tư) |
+
+## Đợt 4 (20/12/2026) — theo yêu cầu CEO lần 3
+- Bỏ nhãn nội bộ khỏi ảnh/video người xem: cờ `--public` ở `tools/render_album.py`, `tools/render_reel.py`; bản gốc giữ nguyên, bản mới ở `assets/*/public/`; trạng thái kiểm chứng giữ trong `content/*.json` và `render_log.json`.
+- N03-004: tạo `content/N03-004.json` (QA PASS), dựng album, gói review cuối `N03-004_FINAL_REVIEW.md`.
+- N03-027, N10-007: giữ CHỜ, ứng viên nguồn thay thế ghi ở `WAITING_SOURCES.md` (chưa mở trực tiếp). Phát hiện mâu thuẫn "cấp đông lại" giữa báo Việt và nguồn nước ngoài, đã gắn cờ trong cụm N03-K08.
+- Bảng 20 giọng `VOICE_SUMMARY_TABLE.md`; `CEO_DECISION_PACKAGE.md`; trang artifact cập nhật.
+- Quyền truy cập: `SOURCE_ACCESS_REQUEST.md` gửi CEO; **allowlist chưa đổi**. `tools/keyword_collect.py` + `gap_queries.txt` sẵn sàng, chưa chạy (chưa có quyền). Test: 12 OK.

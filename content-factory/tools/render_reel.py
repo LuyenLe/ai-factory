@@ -36,7 +36,8 @@ def main():
             r = subprocess.run(["ffmpeg","-y","-v","error","-f","f32le","-ar",str(SR),"-ac","1","-i","-",p], input=a_.astype(np.float32).tobytes()); r.check_returncode()
         gen = mixed; log["en_voice"] = os.path.basename(a[a.index("--en-voice")+1])
     plain = lambda t: t.replace("[[","").replace("]]","")
-    foot = f"{spec['status']} - chờ CEO duyệt | Nguồn: " + "; ".join(x["ref"] for x in spec["sources"])
+    foot = ("" if "--public" in a else f"{spec['status']} - chờ CEO duyệt | ") + "Nguồn: " + "; ".join(x["ref"] for x in spec["sources"])
+    log["public_render"] = "--public" in a; log["status_in_spec"] = spec["status"]
     for i, sc in enumerate(spec["scenes"], 1):
         ts = time.time(); ap = os.path.join(out, f"a{i}.wav"); gen(sc["say"], ap); g = time.time()-ts
         sp = os.path.join(out, f"s{i}.png"); slide(sp, sc["title"], plain(sc["say"]), foot); pv = os.path.join(out, f"p{i}.mp4")

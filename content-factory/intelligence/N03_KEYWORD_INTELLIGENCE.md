@@ -64,7 +64,7 @@ Liên kết: [Master](KEYWORD_RESEARCH_MASTER.md) · [Scorecard](CONTENT_OPPORTU
 | Mã | Cơ hội | Từ khóa chính | Vấn đề | Điểm | Bằng chứng | Ghi chú |
 |---|---|---|---|---|---|---|
 | K04 | Nồi inox có dùng được bếp từ không | bếp từ dùng nồi inox được không [OBS] | inox nào nhiễm từ | 3.6 | B | Các nguồn nói không hoàn toàn thống nhất → góc làm rõ |
-| K10 | Rã đông: không cấp đông lại, sai lầm | không cấp đông lại thịt đã rã đông [OBS] | lãng phí hoặc không an toàn | 3.45 | B | Chưa có trong backlog |
+| K10 | Rã đông: không cấp đông lại, sai lầm | không cấp đông lại thịt đã rã đông [OBS] | lãng phí hoặc không an toàn | 3.45 | B | Chưa có trong backlog. MÂU THUẪN NGUỒN: báo Việt nói không cấp đông lại; kết quả tìm kiếm từ trang chính phủ nước ngoài nói thịt rã đông trong tủ lạnh có thể cấp đông lại, rã đông bằng nước/lò vi sóng phải nấu trước. Chưa mở trang gốc: không đưa thành khẳng định |
 | K08 | Vệ sinh máy xay sinh tố | làm sạch máy xay sinh tố [OBS] | cặn, mùi, sợ hỏng máy | 3.3 | B | Chưa có trong backlog |
 | K05 | Đáy nồi phẳng, đường kính cho bếp từ | đường kính nồi bếp từ [OBS] | bếp không nhận nồi | 3.0 | B | Con số 10–26 cm từ trang bán lẻ; chưa có nguồn nhà sản xuất |
 | K06 | Chọn mua nồi chiên theo nhu cầu (Tết, giá) | nồi chiên không dầu nên mua Tết 2026 [OBS] | chọn mẫu | 2.5 | B | Hướng mua hàng của nhà bán lẻ; xung đột với 'không quảng cáo' |
