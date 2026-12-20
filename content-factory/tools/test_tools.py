@@ -14,4 +14,19 @@ class T(unittest.TestCase):
         import importlib.util
         src = open(os.path.join(HERE, "metrics.py")).read().replace("\nmain()\n", "\n")
         ns = {}; exec(src, ns); lo, hi = ns["wilson"](30, 1000); self.assertTrue(0.020 < lo < 0.022 and 0.042 < hi < 0.043)
+    def test_plan_matrix_valid(self): self.assertEqual(run("plan_build.py").returncode, 0)
+    def test_audit_grade_rules(self):
+        import backlog_audit as ba
+        s = {c: 5 for c in ba.CRIT}; self.assertEqual(ba.grade(s)[1], "A")
+        s["Credibility"] = 2; self.assertEqual(ba.grade(s)[1], "B")   # veto: cannot be A
+        s["Credibility"] = 1; self.assertEqual(ba.grade(s)[1], "D")   # hard exclusion
+        s = {c: 3 for c in ba.CRIT}; self.assertEqual(ba.grade(s)[1], "C")
+    def test_audit_covers_all_backlog(self):
+        import backlog_audit as ba
+        self.assertEqual(len(ba.score_rows()), 90)
+    def test_experiment_report_no_verdict_from_few_posts(self):
+        p = tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False, encoding="utf8")
+        p.write("topic_id,platform,hook_variant,reach,views,three_s_views,avg_watch_s,duration_s,comments,shares,saves,follows\nN10-001,SYNTH,A,900,800,500,9,25,1,30,40,3\n"); p.close()
+        out = run("experiment_report.py", p.name).stdout
+        self.assertIn("NOT ENOUGH DATA", out); self.assertNotIn("CANDIDATE TĂNG", out)
 if __name__ == "__main__": unittest.main()

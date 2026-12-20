@@ -1,0 +1,91 @@
+topic_id,niche,pillar,format,topic,hook,source_status,Relevance,Pain,Curiosity,Differentiation,Shareability,Saveability,Retention,Series,Feasibility,Credibility,mean,grade
+N03-001,N03,Chọn mua đồ bếp,text,Nồi chiên không dầu: 4 câu hỏi,Sắp mua nồi chiên không dầu?,DONE_FACT_CHECKED,4,4,3,2,3,4,2,3,5,3,3.3,B
+N03-002,N03,Chọn mua đồ bếp,text,Hỏi người bán 5 câu,Trước khi bấm Mua ngay,DONE_FACT_CHECKED,4,4,4,3,3,4,3,3,5,3,3.6,B
+N03-003,N03,Chọn mua đồ bếp,text,Chọn dao bếp,4 câu hỏi khi chọn dao bếp,EDITORIAL,3,3,2,2,2,3,2,2,5,3,2.7,C
+N03-004,N03,Chọn mua đồ bếp,album,Chọn chảo theo loại bếp,Chảo của bạn có dùng được trên bếp nhà mình?,TO_VERIFY,4,4,4,3,3,5,3,3,4,3,3.6,B
+N03-005,N03,Chọn mua đồ bếp,text,Nồi cơm điện theo số người,Nấu cho mấy người thì cần mấy lít?,TO_VERIFY,4,4,3,2,3,4,3,3,5,3,3.4,B
+N03-006,N03,Chọn mua đồ bếp,album,Máy xay: công suất và dung tích,Đọc thông số máy xay,TO_VERIFY,3,3,2,2,2,3,2,2,4,3,2.6,C
+N03-007,N03,Chọn mua đồ bếp,text,Hộp đựng thực phẩm,Nhãn trên hộp nói gì?,TO_VERIFY,3,3,2,2,2,3,2,2,5,3,2.7,C
+N03-008,N03,Dùng đúng và vệ sinh,text,Vệ sinh khay nồi chiên,Đọc hướng dẫn trước khi chà khay,TO_VERIFY,4,3,2,2,2,3,2,2,5,3,2.8,C
+N03-009,N03,Dùng đúng và vệ sinh,album,Chảo chống dính: dùng và bảo quản,Chảo chống dính bền hơn nếu...,TO_VERIFY,4,4,3,3,3,4,3,3,4,3,3.4,B
+N03-010,N03,Dùng đúng và vệ sinh,text,Bảo quản dao,Cách cất dao an toàn,EDITORIAL,3,2,2,1,2,2,2,2,5,3,2.4,D
+N03-011,N03,Dùng đúng và vệ sinh,album,Thớt gỗ và thớt nhựa,Thớt gỗ hay nhựa? Nguồn an toàn thực phẩm,TO_VERIFY,4,4,4,3,4,4,3,3,4,4,3.7,B
+N03-012,N03,Dùng đúng và vệ sinh,reel,Dọn tủ lạnh 15 phút,15 phút dọn tủ lạnh,EDITORIAL,4,3,3,2,3,3,3,3,2,3,2.9,C
+N03-013,N03,Dùng đúng và vệ sinh,text,Bảo dưỡng nồi cơm điện,Đọc hướng dẫn vệ sinh,TO_VERIFY,3,3,2,2,2,3,2,2,5,3,2.7,C
+N03-014,N03,Đọc thông số và so sánh,album,"Đọc nhãn: W, V, L, kg","W, V, L trên nhãn nghĩa là gì?",TO_VERIFY,4,4,3,3,3,5,3,4,4,4,3.7,B
+N03-015,N03,Đọc thông số và so sánh,text,So sánh bảo hành,Bảo hành: hỏi 3 điều,TO_VERIFY,4,3,3,3,3,4,2,3,5,3,3.3,B
+N03-016,N03,Đọc thông số và so sánh,album,Đọc đánh giá sản phẩm,"Lọc đánh giá: nhìn gì, bỏ gì",TO_VERIFY,4,4,4,3,4,4,3,3,4,3,3.6,B
+N03-017,N03,Đọc thông số và so sánh,text,Đo bếp trước khi mua,Cầm thước đo bếp trước khi đặt mua,EDITORIAL,4,3,3,2,3,4,2,2,5,3,3.1,C
+N03-018,N03,Đọc thông số và so sánh,reel,Ước tính tiền điện = kW x giờ x giá,Tính tiền điện của nồi chiên trong 1 phút,TO_VERIFY,5,4,4,5,4,5,4,4,4,5,4.4,A
+N03-019,N03,Đọc thông số và so sánh,album,So sánh chi phí dùng 1 năm,Giá mua + điện + thay phụ tùng,EDITORIAL,4,4,3,3,3,4,3,3,4,4,3.5,B
+N03-020,N03,Tổ chức bếp,album,Sắp xếp ngăn kéo bếp,Chia ngăn theo tần suất dùng,EDITORIAL,4,3,2,2,3,3,2,2,4,3,2.8,C
+N03-021,N03,Tổ chức bếp,text,Vào trước ra trước trong tủ lạnh,Món cũ để phía trước,TO_VERIFY,4,3,2,2,2,3,2,2,5,3,2.8,C
+N03-022,N03,Tổ chức bếp,reel,Góc nấu: đồ hay dùng để gần tay,Sắp góc nấu trong 5 phút,EDITORIAL,3,2,2,2,2,3,2,2,2,3,2.3,D
+N03-023,N03,Tổ chức bếp,album,Thực đơn tuần và danh sách đi chợ,Lên thực đơn 7 ngày trong 10 phút,EDITORIAL,5,5,4,3,4,5,4,4,4,3,4.1,A
+N03-024,N03,Tổ chức bếp,text,Chuẩn bị nguyên liệu cuối tuần,"Nên chuẩn bị gì, bảo quản bao lâu?",TO_VERIFY,4,4,3,2,3,4,3,3,5,3,3.4,B
+N03-025,N03,Tổ chức bếp,reel,Dọn bếp 10 phút mỗi tối,10 phút trước khi tắt đèn bếp,EDITORIAL,4,3,2,2,2,2,2,2,2,3,2.4,D
+N03-026,N03,An toàn thực phẩm,album,5 chìa khóa thực phẩm an toàn (WHO),5 điều cơ bản về thực phẩm an toàn,TO_VERIFY,5,4,3,3,3,4,3,3,4,5,3.7,B
+N03-027,N03,An toàn thực phẩm,text,Rã đông an toàn,Đừng để thịt rã đông ngoài bàn cả đêm?,TO_VERIFY,5,4,5,3,4,4,4,3,5,4,4.1,A
+N03-028,N03,An toàn thực phẩm,text,Nhiệt độ tủ lạnh,Tủ lạnh nên để mấy độ?,TO_VERIFY,5,4,4,3,3,5,3,3,5,4,3.9,A
+N03-029,N03,An toàn thực phẩm,reel,Tách thớt thịt sống,"Hai thớt, hai việc",TO_VERIFY,4,4,3,3,3,4,3,3,3,4,3.4,B
+N03-030,N03,An toàn thực phẩm,text,Rửa tay trước khi nấu,20 giây rửa tay đúng cách,TO_VERIFY,4,3,2,1,2,3,2,2,5,4,2.8,C
+N05-001,N05,Đau lưng và tư thế ngủ,reel,"Nằm nghiêng, gối giữa hai đầu gối",Sáng nào thức dậy cũng thấy lưng dưới khó chịu?,DONE_FACT_CHECKED,5,5,4,3,4,4,4,4,3,5,4.1,A
+N05-002,N05,Đau cổ và gối,album,Đau cổ: nằm ngửa và gối thấp/có rãnh,Cổ hay mỏi khi ngủ dậy? Xem lại tư thế và gối,DONE_FACT_CHECKED,5,5,4,3,4,4,4,4,4,5,4.2,A
+N05-003,N05,Các tư thế ngủ,text,Ngủ sấp: ưu nhược,Bạn có hay ngủ sấp?,DONE_FACT_CHECKED,4,3,4,3,4,3,3,3,5,5,3.7,B
+N05-004,N05,Đau lưng và tư thế ngủ,album,Chọn gối cho người nằm nghiêng,Gối nên cao bằng khoảng cách cổ-vai,VERIFIED_PAGE,4,4,4,3,3,5,3,4,4,4,3.8,A
+N05-005,N05,Đau lưng và tư thế ngủ,text,Nằm nghiêng bên trái hay phải,Nằm nghiêng bên nào? Nguồn nói gì về trào ngược,VERIFIED_PAGE,4,4,5,4,4,4,3,3,5,3,3.9,A
+N05-006,N05,Đau lưng và tư thế ngủ,album,Đệm cứng hay mềm cho đau lưng,Đệm cứng hay mềm? Xem bằng chứng,TO_VERIFY,5,4,4,3,4,4,3,3,4,3,3.7,B
+N05-007,N05,Đau lưng và tư thế ngủ,reel,Đứng dậy khỏi giường khi lưng đau,Cách xoay người trước khi ngồi dậy,TO_VERIFY,3,3,3,2,3,3,3,2,1,1,2.4,D
+N05-008,N05,Đau lưng và tư thế ngủ,text,Kê gối dưới đầu gối khi nằm ngửa,Có nên kê gối dưới đầu gối khi nằm ngửa?,TO_VERIFY,4,4,4,3,3,4,3,3,5,3,3.6,B
+N05-009,N05,Đau cổ và gối,reel,Gối có rãnh (divot) là gì,Gối có rãnh giữ cổ như thế nào?,VERIFIED_PAGE,3,3,3,3,3,3,3,3,3,3,3.0,C
+N05-010,N05,Đau cổ và gối,text,Tay đặt thế nào khi nằm ngửa,Hai tay nên đặt giống nhau,VERIFIED_PAGE,3,2,2,2,2,2,2,2,5,3,2.5,D
+N05-011,N05,Đau cổ và gối,album,Nằm nghiêng có hại cho cổ không,Nằm nghiêng vẫn ổn nếu có gối đỡ,VERIFIED_PAGE,4,4,5,3,4,4,4,3,4,3,3.8,A
+N05-012,N05,Đau cổ và gối,text,Khi nào nên thay gối,Gối của bạn bao lâu rồi?,TO_VERIFY,4,4,4,3,4,4,3,3,5,3,3.7,B
+N05-013,N05,Đau cổ và gối,reel,Đo khoảng cách cổ-vai để chọn gối,Tự đo trong 30 giây,VERIFIED_PAGE,4,4,4,4,4,5,4,4,3,3,3.9,A
+N05-014,N05,Các tư thế ngủ,album,Nằm ngửa: ưu và nhược,Nằm ngửa tốt cho ai?,VERIFIED_PAGE,4,3,3,2,3,3,3,3,4,3,3.1,C
+N05-015,N05,Các tư thế ngủ,album,Nằm nghiêng: ưu và nhược,Nằm nghiêng: lợi và hại,VERIFIED_PAGE,4,3,3,1,3,3,3,3,4,3,3.0,C
+N05-016,N05,Các tư thế ngủ,text,Tư thế ngủ và ngáy/ngưng thở khi ngủ,Ngủ nghiêng hay nằm ngửa khi hay ngáy? Lưu ý y tế,VERIFIED_PAGE,4,4,4,3,4,3,3,3,5,2,3.5,B
+N05-017,N05,Các tư thế ngủ,reel,Đau hông/đầu gối: gối giữa hai đầu gối,Gối giữa hai đầu gối cho hông và gối,VERIFIED_PAGE,3,3,3,2,3,3,3,3,3,3,2.9,C
+N05-018,N05,Các tư thế ngủ,album,Ngủ khi mang thai (chỉ tham khảo),Tư thế ngủ khi mang thai theo nguồn y khoa,TO_VERIFY,5,4,4,2,4,3,3,3,4,1,3.3,D
+N05-019,N05,Phòng ngủ,album,Nhiệt độ phòng ngủ,Phòng ngủ nên mát đến mức nào?,TO_VERIFY,5,4,4,3,4,4,3,3,4,3,3.7,B
+N05-020,N05,Phòng ngủ,text,Ánh sáng ban đêm,Đèn nhỏ cũng ảnh hưởng giấc ngủ?,TO_VERIFY,4,3,4,3,3,3,3,3,5,3,3.4,B
+N05-021,N05,Phòng ngủ,reel,Tiếng ồn khi ngủ,Tiếng ồn và cách giảm,TO_VERIFY,4,3,2,2,3,3,2,2,3,2,2.6,C
+N05-022,N05,Phòng ngủ,text,Giường chỉ để ngủ,"Giường để ngủ, bàn để làm việc",TO_VERIFY,4,3,3,3,3,3,3,3,5,3,3.3,B
+N05-023,N05,Phòng ngủ,album,Checklist phòng ngủ 5 mục,5 thứ kiểm tra trong phòng ngủ,TO_VERIFY,4,4,3,3,3,5,3,4,4,3,3.6,B
+N05-024,N05,Phòng ngủ,reel,Gối ôm cho người nằm nghiêng,Gối ôm giúp gì khi nằm nghiêng?,TO_VERIFY,3,3,3,3,3,3,3,3,3,2,2.9,C
+N05-025,N05,Thói quen ngủ,text,Giờ đi ngủ đều đặn,Cùng giờ ngủ mỗi ngày,TO_VERIFY,5,4,2,1,3,3,2,3,5,3,3.1,C
+N05-026,N05,Thói quen ngủ,text,Cà phê buổi chiều,Ly cà phê chiều và giấc ngủ,TO_VERIFY,5,4,4,3,4,4,3,3,5,3,3.8,A
+N05-027,N05,Thói quen ngủ,reel,Màn hình trước khi ngủ,Ngừng màn hình trước giờ ngủ?,TO_VERIFY,5,4,4,2,4,3,3,3,3,3,3.4,B
+N05-028,N05,Thói quen ngủ,album,Thức giữa đêm thì làm gì,Tỉnh giấc giữa đêm: 4 việc nên thử,TO_VERIFY,5,5,4,3,4,5,4,4,4,3,4.1,A
+N05-029,N05,Thói quen ngủ,text,Ngủ trưa ngắn,Ngủ trưa bao lâu là hợp lý?,TO_VERIFY,4,3,3,2,3,3,3,3,5,3,3.2,B
+N05-030,N05,Thói quen ngủ,album,Nhật ký giấc ngủ 7 ngày,Ghi 4 dòng mỗi sáng trong 7 ngày,TO_VERIFY,4,4,4,3,4,5,4,5,4,3,4.0,A
+N10-001,N10,Cặp từ dễ nhầm,album,borrow vs lend,Bạn có hay nhầm borrow và lend?,DONE_FACT_CHECKED,4,4,4,3,4,4,3,4,4,4,3.8,A
+N10-002,N10,Cặp từ dễ nhầm,reel,say vs tell,Bạn có hay nhầm giữa say và tell?,DONE_FACT_CHECKED,4,4,4,3,4,4,3,4,3,4,3.7,B
+N10-003,N10,Cặp từ dễ nhầm,album,affect vs effect,Affect hay effect? Một mẹo nhìn từ loại,TO_VERIFY,4,4,3,2,4,4,3,4,4,5,3.7,B
+N10-004,N10,Cặp từ dễ nhầm,text,its vs it's,Một dấu nháy đơn làm đổi nghĩa cả câu,TO_VERIFY,4,4,4,2,4,4,3,4,5,5,3.9,B
+N10-005,N10,Cặp từ dễ nhầm,reel,make vs do,'Làm' bài tập là make hay do?,TO_VERIFY,5,5,4,4,4,5,4,4,3,5,4.3,A
+N10-006,N10,Cặp từ dễ nhầm,album,hear vs listen,Hear và listen khác nhau thế nào?,TO_VERIFY,4,4,3,3,3,4,3,4,4,5,3.7,B
+N10-007,N10,Phát âm cho người Việt,reel,Đuôi -s/-es đọc 3 cách,Vì sao 'books' và 'dogs' đọc khác nhau?,TO_VERIFY,4,4,4,4,4,4,4,4,3,4,3.9,A
+N10-008,N10,Phát âm cho người Việt,reel,Đuôi -ed đọc 3 cách,"'Worked' và 'wanted' có cùng đuôi -ed, nhưng đọc khác",TO_VERIFY,4,4,4,4,4,4,4,4,3,4,3.9,A
+N10-009,N10,Phát âm cho người Việt,reel,Âm th (/θ/ và /ð/),Đặt lưỡi ở đâu để đọc 'think'?,TO_VERIFY,4,5,4,4,4,4,4,4,3,4,4.0,A
+N10-010,N10,Phát âm cho người Việt,album,ship vs sheep,Một âm dài làm bạn nói nhầm cả từ,TO_VERIFY,3,4,3,3,4,3,3,4,4,4,3.5,B
+N10-011,N10,Phát âm cho người Việt,reel,Trọng âm: record danh từ vs động từ,'Record' nhấn khác nhau khi là danh từ và động từ,TO_VERIFY,3,3,3,3,3,3,3,4,3,4,3.2,B
+N10-012,N10,Phát âm cho người Việt,album,"Chữ câm: knife, Wednesday",Có những chữ viết ra nhưng không đọc,TO_VERIFY,3,3,4,3,4,3,3,3,4,4,3.4,B
+N10-013,N10,Tiếng Anh công sở,text,Nhờ vả lịch sự: Could you...,Một chữ đổi giọng điệu email,TO_VERIFY,4,5,4,4,4,5,3,4,5,4,4.2,A
+N10-014,N10,Tiếng Anh công sở,album,Mở email: I'm writing to...,3 cách mở đầu email thông dụng,TO_VERIFY,4,4,3,2,3,5,3,3,4,4,3.5,B
+N10-015,N10,Tiếng Anh công sở,text,Xin lùi hạn chót lịch sự,Mẫu câu xin lùi hạn chót,TO_VERIFY,4,5,4,3,4,5,3,4,5,4,4.1,A
+N10-016,N10,Tiếng Anh công sở,text,Từ chối lịch sự,3 cách từ chối mà vẫn lịch sự,TO_VERIFY,4,5,4,3,4,5,3,4,5,4,4.1,A
+N10-017,N10,Tiếng Anh công sở,reel,Đề xuất đổi lịch họp,Câu đổi lịch họp bằng tiếng Anh,TO_VERIFY,3,4,3,2,3,5,3,3,3,4,3.3,B
+N10-018,N10,Tiếng Anh công sở,album,Cảm ơn và phản hồi email,5 câu trả lời email ngắn nhưng đủ lịch sự,TO_VERIFY,3,3,3,2,3,4,2,3,4,4,3.1,C
+N10-019,N10,Lỗi ngữ pháp thường gặp,album,since vs for,Since hay for? Nhìn vào mốc hay khoảng,TO_VERIFY,4,4,3,2,3,4,3,3,4,5,3.5,B
+N10-020,N10,Lỗi ngữ pháp thường gặp,text,a vs an,"A hay an? Nghe âm đầu, đừng nhìn chữ",TO_VERIFY,4,4,4,3,4,4,3,3,5,5,3.9,A
+N10-021,N10,Lỗi ngữ pháp thường gặp,album,much vs many,Much hay many? Hỏi một câu,TO_VERIFY,4,4,3,2,3,4,3,3,4,5,3.5,B
+N10-022,N10,Lỗi ngữ pháp thường gặp,reel,less vs fewer,Less hay fewer? Một quy tắc và ngoại lệ,TO_VERIFY,3,3,3,2,3,3,3,3,3,5,3.1,C
+N10-023,N10,Lỗi ngữ pháp thường gặp,album,Hiện tại hoàn thành vs quá khứ đơn,"Khi nào nói 'I have seen', khi nào 'I saw'?",TO_VERIFY,5,4,3,2,3,4,3,4,4,5,3.7,B
+N10-024,N10,Lỗi ngữ pháp thường gặp,text,enjoy + V-ing,"Sau enjoy là V-ing, không phải to V",TO_VERIFY,3,4,3,3,3,4,3,4,5,5,3.7,B
+N10-025,N10,Cách học hiệu quả,album,"Ôn lại sau 1 ngày, 1 tuần",Lịch ôn lại đơn giản cho từ vựng,TO_VERIFY,5,5,4,3,4,5,3,4,4,4,4.1,A
+N10-026,N10,Cách học hiệu quả,reel,Tự kiểm tra thay vì đọc lại,Che đáp án và tự hỏi: hiệu quả hơn đọc lại,TO_VERIFY,5,5,4,4,4,4,4,4,3,4,4.1,A
+N10-027,N10,Cách học hiệu quả,album,"Học cụm từ, không học từ lẻ","Học 'make a decision', đừng chỉ học 'decision'",TO_VERIFY,4,5,4,3,4,5,3,5,4,3,4.0,A
+N10-028,N10,Cách học hiệu quả,reel,Shadowing 3 phút mỗi ngày,Nhại theo người bản ngữ 3 phút,TO_VERIFY,3,4,3,3,3,4,4,4,3,3,3.4,B
+N10-029,N10,Cách học hiệu quả,text,Sổ lỗi sai,"Ghi 3 lỗi mỗi ngày, xem lại mỗi tuần",EDITORIAL,4,4,3,3,3,4,3,4,5,2,3.5,B
+N10-030,N10,Cách học hiệu quả,album,Kế hoạch 15 phút/ngày,Chia 15 phút thành 3 việc,EDITORIAL,4,4,3,2,3,4,3,4,4,2,3.3,B
