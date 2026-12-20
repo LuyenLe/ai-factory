@@ -10,3 +10,13 @@
 | Chưa kết luận | Hook dạng câu hỏi có hiệu quả hay không | Chưa đăng |
 ## Quy tắc rút ra
 1. Chỉ ghi `verified` khi đã mở trang gốc. 2. Xem một khung hình mỗi bài trước khi đưa duyệt. 3. Chuẩn hóa văn bản trước khi đưa cho engine TTS yếu (số, ngày, viết tắt). 4. Đa dạng khuôn bài để tránh bị coi là nội dung lặp.
+
+## Bổ sung 20/12/2026 (phòng thí nghiệm sức hút)
+| Trạng thái | Bài học | Chi tiết |
+|---|---|---|
+| Đã xác nhận | Giọng Piper Lessac chỉ cho nghiên cứu | Thẻ mô hình loại trừ thương mại → dùng ljspeech (phạm vi công cộng) |
+| Đã xác nhận | VieNeu không tất định giữa các lần chạy | Cùng giọng, cùng câu: WER 0,083 rồi 0,0; chênh nhỏ là nhiễu |
+| Đã xác nhận | Tách giọng Việt/Anh khắc phục việc đọc "say/tell" theo âm Việt | CEO chọn phương án này |
+| Đã xác nhận | Số liệu bảng phải lấy từ kết quả đo, không điền ước chừng | Đã bắt được một bảng điền sai |
+| Đã xác nhận | Độ khác biệt là tiêu chí yếu nhất cả ba ngách | Audit 90 ý: 2,47–2,87 trên 5 |
+| Chưa kết luận | Tiếng Anh do TTS đọc có đúng không | ASR không đo được, cần người nghe |

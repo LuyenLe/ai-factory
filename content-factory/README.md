@@ -20,5 +20,6 @@ Trạng thái: CEO đã chọn **top 3 ngách (N10, N05, N03)**. 7 nội dung đ
 | `05_pipeline.md` | Pipeline, cổng phê duyệt, vòng học sau xuất bản |
 | `backlog_template.csv` | Khung Content Backlog (trống, chưa có chủ đề) |
 | `tts/` | Bộ câu thử, mã benchmark, kết quả, mẫu âm thanh để nghe |
+| `intelligence/` | **Phòng thí nghiệm sức hút**: bắt đầu từ `CEO_DECISION_BRIEF.md`, rồi `CONTENT_INTELLIGENCE_REPORT.md` (11 tài liệu + brief 10 bài + ma trận 30 bài + nhật ký) |
 
 Quy ước nhãn: **FACT** (có nguồn mở được), **UNVERIFIED** (nguồn blog/vendor, chưa kiểm chứng), **JUDGEMENT** (đánh giá của Claude, không phải số liệu), **UNKNOWN**.

@@ -1,0 +1,32 @@
+# EXECUTION_LOG — Nhật ký thực thi (20/12/2026)
+
+Ghi cái đã làm, cái lỗi, cái bỏ lại. Liên kết: [Báo cáo tổng](CONTENT_INTELLIGENCE_REPORT.md).
+
+| Bước | Việc | Kết quả |
+|---|---|---|
+| 1 | Chấm 90 ý × 10 tiêu chí (`tools/backlog_audit.py`, luật hạng đặt trước) | A25 / B40 / C19 / D6 |
+| 2 | Viết lại 65 ý B/C/D (`data/rewrites.json`) | xong, mỗi ý có góc/hook/định dạng/nguồn cần |
+| 3 | Ma trận 30 bài + lịch (`tools/plan_build.py`, kiểm tự động) | hợp lệ; 10/ngách; 6 video + 3 album + 1 bài chữ |
+| 4 | Công cụ báo cáo thí nghiệm (`tools/experiment_report.py`) | từ chối kết luận khi thiếu mẫu; test bằng dữ liệu giả |
+| 5 | Thư viện hook (18 công thức), tâm lý khán giả | viết xong; lý thuyết gắn nhãn LÝ THUYẾT |
+| 6 | Thông tin đối thủ | **không mở được Facebook/YouTube/Instagram**; không có số theo dõi; không bịa |
+| 7 | Thông số nền tảng | chỉ đọc đoạn trích chính thức qua tìm kiếm; ngày kiểm 20/12/2026 |
+| 8 | Định dạng sáng tạo, 3 nguyên mẫu hình (`tools/visual_lab.py`) | xong |
+| 9 | Benchmark TTS v2 (`tts/bench_v2.py`, 16 câu) | VieNeu 0,136; Piper vi 0,197; ghép 0,122 (14 câu, 1 lần chạy, nhiễu) |
+| 10 | iVoice | **không tìm thấy sản phẩm tên đó**; adapter báo SKIPPED |
+| 11 | Brief 10 bài đầu | 6 bài có sẵn bản dựng; 4 bài mới ở mức brief |
+| 12 | Rà soát dây chuyền và 10 skill | xong |
+
+## Lỗi và cách xử lý
+- Giấy phép giọng Lessac: chỉ cho nghiên cứu → loại; dựng lại video N10-002 bằng ljspeech.
+- Ghi số benchmark phỏng đoán lúc đầu → phát hiện, sửa theo số đo.
+- Link kênh đối thủ chưa kiểm → xóa.
+- Pitch-shift sai tần số lấy mẫu → dựng lại bằng rubberband.
+- Edge-TTS câu dài bị ngắt kết nối → bỏ mẫu đó.
+- Bash chặn tạm thời → lặp một lần theo hướng dẫn.
+
+## Chưa giải quyết (cần người hoặc quyền)
+Số liệu đối thủ thật; iVoice; nghe thử giọng; viXTTS/F5 (cần GPU); điều khoản Shopee; chưa có bài nào được duyệt; chưa có số liệu kênh thật.
+
+## Không làm (theo ràng buộc)
+Không đăng, không affiliate, không trả phí, không đổi ngách, không merge PR, không xóa dữ liệu, không nhân bản giọng.
