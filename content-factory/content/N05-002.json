@@ -1,0 +1,67 @@
+{
+ "id": "N05-002",
+ "niche": "N05",
+ "pillar": "Đau cổ và gối",
+ "format": "album",
+ "language": "vi",
+ "status": "fact_checked",
+ "audience": "Người hay mỏi cổ khi ngủ dậy",
+ "pain_point": "Cổ mỏi sau khi ngủ, không biết nên nằm tư thế nào và chọn gối ra sao",
+ "hook": "Cổ hay mỏi khi ngủ dậy? Xem lại tư thế và gối.",
+ "brief": "Tóm tắt khuyến nghị của Sleep Foundation cho đau cổ: nằm ngửa, gối thấp hoặc có rãnh; nằm nghiêng cần gối đỡ; gối không làm cổ nghiêng quá mức.",
+ "slides": [
+  {
+   "title": "Cổ hay mỏi khi ngủ dậy?",
+   "lines": [
+    "Tư thế ngủ và chiếc gối có thể liên quan.",
+    "Vuốt xem 4 điểm có nguồn từ Sleep Foundation."
+   ]
+  },
+  {
+   "title": "1. Nằm ngửa",
+   "lines": [
+    "Với nhiều người, nằm ngửa là tư thế ngủ tốt nhất cho đau cổ.",
+    "Lý do nêu trong nguồn: giảm hoạt động quá mức của các cơ quanh cổ."
+   ]
+  },
+  {
+   "title": "2. Gối khi nằm ngửa",
+   "lines": [
+    "Dùng gối khá thấp, hoặc gối có rãnh giữ cổ ở vị trí trung tính."
+   ]
+  },
+  {
+   "title": "3. Nằm nghiêng",
+   "lines": [
+    "Nằm nghiêng cũng có thể giúp hạn chế đau cổ, miễn là có gối đỡ tốt."
+   ]
+  },
+  {
+   "title": "4. Ở mọi tư thế",
+   "lines": [
+    "Gối nên đỡ lấy cổ, không làm cổ bị nghiêng lên hoặc xuống quá mức."
+   ]
+  },
+  {
+   "title": "Lưu ý",
+   "lines": [
+    "Bài mang tính tham khảo, không thay lời khuyên y tế.",
+    "Đau kéo dài hoặc lan xuống tay: hãy hỏi bác sĩ.",
+    "Lưu bài để xem lại khi chọn gối."
+   ]
+  }
+ ],
+ "cta": "Lưu bài; bình luận bạn thường nằm tư thế nào",
+ "visual_direction": "Album 1080x1350, nền navy, mỗi slide một ý, số thứ tự lớn; cân nhắc sơ đồ minh họa tư thế sau",
+ "sources": [
+  {
+   "ref": "Sleep Foundation - Best Sleeping Positions",
+   "url": "https://www.sleepfoundation.org/sleep-topics/sleep-positions/",
+   "verified": "2026-12-20",
+   "note": "'For many people, back sleeping is the best sleep position for neck pain because it reduces overactivity of the muscles around your neck'; 'Use a relatively low-loft pillow or a pillow with a divot that holds your neck in a neutral position'; 'Sleeping on your side can also help limit neck pain, as long as you have a supportive pillow'; 'make sure your pillow cradles your neck without an exaggerated angle tilting up or down'"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: album danh sách có nguồn được lưu nhiều hơn reel cùng chủ đề (so sánh định dạng trong thử nghiệm sau). Chưa có số nền.",
+ "affiliate": null,
+ "approved_by": null
+}

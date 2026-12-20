@@ -34,3 +34,30 @@ Piper, VieNeu: 0 đồng bản quyền phần mềm, chạy CPU. Edge-TTS: miễ
 - **Không dùng làm chính:** Edge-TTS (cloud, điều khoản chưa rõ). F5-TTS-Vietnamese, viXTTS: loại cho đến khi có GPU và giấy phép rõ.
 - Môi trường: đã mở thêm host `huggingface.co` và CDN, `speech.platform.bing.com` cho môi trường Default của anh/chị theo thẻ phê duyệt; có thể thu hồi trong cài đặt.
 - Gotcha đã gặp: `tokenizers 1.0.0` làm vieneu lỗi; cần ghim `tokenizers<0.23`. Cần `HF_HUB_DISABLE_XET=1` vì host Xet bị chặn.
+
+---
+## Cập nhật 20/12/2026 — hoàn thiện benchmark
+
+### Vòng kiểm ASR ngược (khách quan, không thay thế tai người)
+Sinh giọng cho 8 câu thử → nhận dạng bằng faster-whisper (CPU, int8, ép ngôn ngữ `vi`) → tỉ lệ lỗi từ (WER) so với văn bản gốc sau khi bỏ dấu câu và chữ hoa. Mỗi câu một mẫu, không có phương sai.
+| Engine | WER small | WER medium | Câu khó |
+|---|---|---|---|
+| Piper vais1000 | 0,199 | 0,128 | Câu 7 (Wi-Fi, USB, AI) bị đọc sai: WER câu 7 = 0,42 ở cả hai mô hình ASR; câu 3 (số tiền, ngày) lỗi nặng ở Whisper small (0,36), không lỗi ở medium |
+| VieNeu v3 Turbo | 0,087 | **0,057** | Đọc đúng "Wi-Fi, USB và AI", "20 tháng 12 năm 2026" |
+| Edge-TTS | 0,080 | **0,057** | Tương đương VieNeu |
+Giới hạn: ASR có lỗi riêng; 8 câu là mẫu nhỏ; WER thấp không chứng minh giọng nghe tự nhiên. Tệp: `tts/asr_*.json` (nếu cần tái lập: `tts/asr.py`).
+
+### Giấy phép (đã mở thẻ model, 20/12/2026)
+- VieNeu-TTS v3 Turbo (Hugging Face `pnnbao-ump/VieNeu-TTS-v3-Turbo`): thẻ model ghi **apache-2.0**. Codec MOSS-Audio-Tokenizer-Nano: **apache-2.0**. Mã nguồn Apache-2.0. → Cho phép dùng thương mại theo giấy phép Apache-2.0 (giữ thông báo bản quyền). Dữ liệu huấn luyện (`VieNeu-TTS-10k-ENVI`) chưa mở: UNVERIFIED về quyền với giọng cụ thể; **giọng preset và giọng nhân bản của người thật cần quyền riêng**. Bản v4 là độc quyền, qua API trả phí: không dùng.
+- Piper `vi_VN-vais1000-medium`: CC BY 4.0 (ghi nguồn). Mã Piper mới: GPL-3.0.
+- Edge-TTS: điều khoản Microsoft cho dịch vụ này **chưa đọc**; phụ thuộc dịch vụ cloud → chỉ dùng thử/ dự phòng ngắn hạn, không làm nền móng.
+
+### Chưa chạy được và lý do
+viXTTS (README: GPU NVIDIA ≥ 4 GB VRAM) và F5-TTS-Vietnamese (cần GPU; model gốc F5-TTS là CC-BY-NC) không chạy được trên máy CPU này. Quyết định: **không đưa vào quyết định chọn engine** cho đến khi có GPU và giấy phép rõ. Đây là giới hạn của benchmark, không phải kết luận chúng kém.
+
+### Quyết định kỹ thuật (PROPOSAL, CEO duyệt)
+- **Engine chính: VieNeu-TTS v3 Turbo** (CPU, ONNX): WER thấp nhất cùng Edge, chạy local, Apache-2.0, đọc đúng số/ngày/viết tắt, hỗ trợ trộn Anh-Việt. Nhược: RTF 0,73 trên máy này (video 22 s mất ~38 s với dựng), cần nghe thử giọng. Tài nguyên: ~581 MB model, vài GB RAM, không GPU.
+- **Dự phòng: Piper `vais1000`** (RTF 0,034, CC BY 4.0). Chỉ dùng cho nội dung không có số/viết tắt, hoặc khi cần nhanh; cần chuẩn hóa văn bản trước (viết số/ngày thành chữ).
+- **Edge-TTS:** không dùng thương mại cho đến khi đọc điều khoản.
+- **Tích hợp pipeline:** `tools/render_reel.py --engine vieneu|piper` đã chạy thật với 2 video. Cần `HF_HUB_DISABLE_XET=1` nếu host Xet bị chặn và ghim `tokenizers<0.23`.
+- **TTS không chặn Text Post và Album:** hai định dạng này không dùng TTS; chỉ cần `tools/render_album.py` (chạy không cần mạng, không cần model).

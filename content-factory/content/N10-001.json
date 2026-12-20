@@ -1,0 +1,80 @@
+{
+ "id": "N10-001",
+ "niche": "N10",
+ "pillar": "Cặp từ dễ nhầm",
+ "format": "album",
+ "language": "vi+en",
+ "status": "fact_checked",
+ "audience": "Người Việt đi làm/ học tiếng Anh trình độ cơ bản đến trung cấp",
+ "pain_point": "Nhầm borrow và lend vì tiếng Việt chỉ có 'mượn / cho mượn'",
+ "hook": "Bạn có hay nhầm borrow và lend?",
+ "brief": "Phân biệt hai động từ theo hướng của hành động; 1 mẹo nhớ, 2 câu tự kiểm tra, đáp án.",
+ "slides": [
+  {
+   "title": "Bạn có hay nhầm borrow và lend?",
+   "lines": [
+    "Cả hai đều liên quan đến mượn/cho mượn, nhưng hướng khác nhau.",
+    "Vuốt để xem cách nhớ."
+   ]
+  },
+  {
+   "title": "BORROW = nhận mượn",
+   "lines": [
+    "Bạn lấy đồ của người khác dùng tạm.",
+    "Could I borrow your bike until next week?",
+    "(Tôi mượn xe đạp của bạn đến tuần sau được không?)"
+   ]
+  },
+  {
+   "title": "LEND = cho mượn",
+   "lines": [
+    "Bạn đưa đồ của mình cho người khác dùng tạm.",
+    "Can you lend me a few dollars till payday?",
+    "(Bạn cho tôi mượn ít tiền đến ngày lĩnh lương được không?)"
+   ]
+  },
+  {
+   "title": "Mẹo nhớ",
+   "lines": [
+    "Nhìn xem ai là người ĐƯA đồ.",
+    "Người đưa đồ dùng LEND.",
+    "Người nhận đồ dùng BORROW."
+   ]
+  },
+  {
+   "title": "Tự kiểm tra",
+   "lines": [
+    "Điền từ: Can you ___ me some money?",
+    "Điền từ: I need to ___ a book from the library.",
+    "Đáp án ở slide sau."
+   ]
+  },
+  {
+   "title": "Đáp án",
+   "lines": [
+    "1) lend",
+    "2) borrow",
+    "Lưu bài để ôn lại, và gửi cho người bạn hay nhầm hai từ này."
+   ]
+  }
+ ],
+ "cta": "Lưu bài và bình luận đáp án",
+ "visual_direction": "Album 1080x1350, nền xanh đậm, chữ trắng, 1 ý mỗi slide, ví dụ tiếng Anh tách dòng riêng",
+ "sources": [
+  {
+   "ref": "Cambridge Dictionary - borrow",
+   "url": "https://dictionary.cambridge.org/dictionary/english/borrow",
+   "verified": "2026-12-20",
+   "note": "to take something from someone with the intention of giving it back after using it: Could I borrow your bike until next week?"
+  },
+  {
+   "ref": "Cambridge Dictionary - lend",
+   "url": "https://dictionary.cambridge.org/dictionary/english/lend",
+   "verified": "2026-12-20",
+   "note": "to give something to someone for a short period of time, expecting it to be given back: Can you lend me a few dollars till payday?"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: định dạng 'một cặp từ - một mẹo - tự kiểm tra' tạo bình luận đáp án và lưu. Chưa có số nền nên chưa đặt ngưỡng.",
+ "affiliate": null,
+ "approved_by": null
+}

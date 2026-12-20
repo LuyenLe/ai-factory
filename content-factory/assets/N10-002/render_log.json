@@ -1,0 +1,33 @@
+{
+ "engine": "vieneu",
+ "scenes": [
+  {
+   "i": 1,
+   "words": 8,
+   "tts_s": 1.23
+  },
+  {
+   "i": 2,
+   "words": 14,
+   "tts_s": 2.35
+  },
+  {
+   "i": 3,
+   "words": 25,
+   "tts_s": 3.58
+  },
+  {
+   "i": 4,
+   "words": 30,
+   "tts_s": 5.79
+  },
+  {
+   "i": 5,
+   "words": 14,
+   "tts_s": 2.0
+  }
+ ],
+ "video_s": 21.54,
+ "wall_s": 23.7,
+ "rtf_total": 1.1
+}

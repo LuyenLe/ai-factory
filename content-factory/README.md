@@ -1,12 +1,21 @@
 # Content Factory — trạng thái (19/12/2026)
 
-Hướng đi hiện tại: **nghiên cứu ngách, chưa chọn ngách, chưa sản xuất bài.** CEO chưa phê duyệt ngách hay danh sách chủ đề nào. Agentic OS là hệ vận hành phía sau, không phải chủ đề kênh.
+Trạng thái: CEO đã chọn **top 3 ngách (N10, N05, N03)**. 7 nội dung đầu tiên đã soạn và kiểm nguồn, **chưa bài nào được duyệt hay đăng**. Agentic OS là hệ vận hành phía sau, không phải chủ đề kênh. Bắt đầu đọc từ `09_status_report.md`.
 
 | Tệp | Nội dung |
 |---|---|
 | `01_skills_audit.md` | Audit 10 Skills: dùng được gì, thiếu gì, giới hạn |
 | `02_tts_benchmark.md` | Benchmark TTS tiếng Việt (Piper, VieNeu-TTS v3 Turbo, Edge-TTS chạy thật; viXTTS, F5-TTS-Vietnamese chưa chạy, có lý do) |
 | `03_niche_research.md` | 10 ngách, chấm điểm, 5 đối thủ mỗi ngách, doanh thu, xếp hạng top 3 |
+| `06_batch1_evaluation.md` | Đánh giá Batch 1 |
+| `07_niche_playbooks.md` | Chân dung, pillar, rủi ro cho 3 ngách |
+| `08_learning_loop.md` | Vòng học sau xuất bản |
+| `09_status_report.md` | **Báo cáo A–D và kế hoạch 7 ngày** |
+| `content/` | 7 nội dung (`*.json`), `backlog.csv` (90 ý), `schedule_30d.md`, `SPEC.md` |
+| `assets/` | Ảnh album, video đã dựng |
+| `tools/` | Công cụ dùng lại và test |
+| `knowledge/` | Kho tri thức |
+| `batch1/` | Bản nháp lịch sử, đã được thay bởi `content/` + `assets/` |
 | `04_experiment_proposals.md` | Đề xuất thử nghiệm nhỏ cho 3 ngách đứng đầu (chờ CEO duyệt) |
 | `05_pipeline.md` | Pipeline, cổng phê duyệt, vòng học sau xuất bản |
 | `backlog_template.csv` | Khung Content Backlog (trống, chưa có chủ đề) |

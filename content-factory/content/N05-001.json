@@ -1,0 +1,47 @@
+{
+ "id": "N05-001",
+ "niche": "N05",
+ "pillar": "Đau lưng và tư thế ngủ",
+ "format": "reel",
+ "language": "vi",
+ "status": "fact_checked",
+ "audience": "Người đi làm văn phòng, hay thấy lưng dưới khó chịu khi ngủ dậy",
+ "pain_point": "Sáng thức dậy lưng dưới khó chịu",
+ "hook": "Sáng nào thức dậy cũng thấy lưng dưới khó chịu? Thử một thay đổi nhỏ khi ngủ.",
+ "brief": "Một mẹo có nguồn: nằm nghiêng, co nhẹ đầu gối, gối nhỏ giữa hai đầu gối; kèm giới hạn và lời khuyên hỏi chuyên gia.",
+ "scenes": [
+  {
+   "title": "Tư thế ngủ và lưng dưới",
+   "say": "Sáng nào thức dậy cũng thấy lưng dưới khó chịu? Thử một thay đổi nhỏ khi ngủ."
+  },
+  {
+   "title": "Nằm nghiêng, co nhẹ đầu gối",
+   "say": "Theo Sleep Foundation, với đau lưng dưới, nằm nghiêng và co nhẹ đầu gối là tư thế tốt nhất."
+  },
+  {
+   "title": "Gối nhỏ giữa hai đầu gối",
+   "say": "Đặt một chiếc gối nhỏ giữa hai đầu gối có thể giúp giảm bớt áp lực lên thắt lưng."
+  },
+  {
+   "title": "Tùy nguyên nhân",
+   "say": "Tư thế phù hợp còn tùy vào nguyên nhân gây đau. Nếu đau kéo dài, hãy hỏi bác sĩ."
+  },
+  {
+   "title": "Lưu để thử tối nay",
+   "say": "Lưu video này để thử tối nay, và cho mình biết bạn thấy thế nào sau vài đêm."
+  }
+ ],
+ "cta": "Lưu video và chia sẻ cảm nhận sau vài đêm",
+ "visual_direction": "Reels 1080x1920, nền navy, tiêu đề + lời thoại phụ đề, chân trang ghi nguồn; chưa có hình minh họa (cân nhắc sơ đồ tư thế vẽ đơn giản)",
+ "sources": [
+  {
+   "ref": "Sleep Foundation - Best Sleeping Positions",
+   "url": "https://www.sleepfoundation.org/sleep-topics/sleep-positions/",
+   "verified": "2026-12-20",
+   "note": "'The best sleeping position for lower back pain is on your side with your knees slightly bent'; 'Putting a small pillow between your knees may take additional strain off of your lower back'; 'the ideal sleep position can depend on the underlying problem'"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: mẹo một bước có nguồn được lưu/chia sẻ. Không tuyên bố hiệu quả. Chưa có số nền.",
+ "affiliate": null,
+ "approved_by": null
+}

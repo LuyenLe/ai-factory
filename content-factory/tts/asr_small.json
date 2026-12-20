@@ -1,0 +1,71 @@
+{
+ "piper": {
+  "wer_per_sentence": [
+   0.05,
+   0.29,
+   0.36,
+   0.11,
+   0.11,
+   0.15,
+   0.42,
+   0.09
+  ],
+  "mean": 0.199,
+  "hyp": [
+   " Xin chào các bạn, hôm nay mình chia sẻ một mẹu nhỏ giúp tiết kiệm thời gian mỗi ngày.",
+   " Bạn có biết rằng 80% người dùng bỏ ngủ quân báo thước vì datster không?",
+   " Sá sản phẩm là 1 triệu 250.000 đồng, giảm 15% còn 1 triệu 0.602.500 đồng, áp dụng từ ngày 20.12.000 0.226.",
+   " nhưng người sang một bên cây gối giữa hai đầu gối để giảm áp lực lên thắt lưng.",
+   " Thơ nghiệm này chỉ là ví dụ minh họa, không phải kết quả thực tế của bất kì ai.",
+   " Hãy lưu vì yêu này lại và thử ngay tối nay nhé nếu thấy yếu ích, đừng quên theo dõi kênh.",
+   " Khoai sạch, quế tê và ai là những từ viết tác tiếm anh thường gặp trong tiếm Việt thằng Ngày.",
+   " Trường hợp nào cũng cần kiểm tra thí trước khi mua vì thông số có thể khác nhau giữa các viên bản."
+  ]
+ },
+ "vieneu": {
+  "wer_per_sentence": [
+   0.11,
+   0.0,
+   0.27,
+   0.11,
+   0.16,
+   0.05,
+   0.0,
+   0.0
+  ],
+  "mean": 0.087,
+  "hyp": [
+   " Xin chào các bạn, hôm nay mình chia sẻ một mẹo nhỏ, giúp tích kiệu thời gian mỗi ngày.",
+   " bạn có biết rằng 80% người dùng bỏ ngủ quên báo thức vì đặt sai giờ không?",
+   " Giá sản phẩm là 1 triệu 250.000 đồng, giảm 15% còn 1 triệu 0.162.500 đồng,  áp dụng từ ngày 20 tháng 12 năm 2026.",
+   " nhưng người xa một bên kê gối giữa hai đầu gối để giảm áp lực lên thắt lưng.",
+   " Thương nhiệm này chỉ là ví dụ minh họa, không phải kết quả thực tế của bất kì ai.",
+   " Hãy lưu video này lại và thử ngay tối nay nhé!  Nếu thấy hiệu ích, đừng quên theo dõi kênh!",
+   " Wi-Fi, USB và AI là những từ viết tắt tiếng Anh, thường gặp trong tiếng Việt Hằng Ngày.",
+   " Trường hợp nào cũng cần kiểm tra kỹ trước khi mua vì thông số có thể khác nhau giữa các phiên bản."
+  ]
+ },
+ "edge": {
+  "wer_per_sentence": [
+   0.0,
+   0.0,
+   0.23,
+   0.06,
+   0.11,
+   0.05,
+   0.16,
+   0.05
+  ],
+  "mean": 0.08,
+  "hyp": [
+   " Xin chào các bạn, hôm nay mình chia sẻ một mẹo nhỏ giúp tiết kiệm thời gian mỗi ngày.",
+   " Bạn có biết rằng 80% người dùng bỏ ngủ quên báo thức vì đặt sai giờ không?",
+   " Giá sản phẩm là 1 triệu 250.000 đồng, giả 15% còn 1 triệu 062.500 đồng, áp dụng từ ngày 20 tháng 12 năm 2026.",
+   " Như người sang một bên, kê gối giữa hai đầu gối để giảm áp lực lên thắt lưng.",
+   " Thử nghiệm này chỉ là ví dụ minh hoa, không phải kết quả thực tế của bất kì ai.",
+   " Hãy lưu video này lại và thử ngay tối nay nha. Nếu thấy hữu ích, đừng quên theo dõi kênh.",
+   " Wi-Fi, USB và AI là những tử viết tắc tiếng Anh thường gặp trong tiếng Việt hàng ngày.",
+   " Trường hợp nào cũng cần kiểm tra kỷ trước khi mua vì thông số có thể khác nhau giữa các phiên bản."
+  ]
+ }
+}
