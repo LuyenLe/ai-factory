@@ -12,23 +12,23 @@
  "scenes": [
   {
    "title": "Say hay Tell?",
-   "say": "Bạn có hay nhầm giữa say và tell?"
+   "say": "Bạn có hay nhầm giữa [[say]] và [[tell]]?"
   },
   {
    "title": "SAY",
-   "say": "Say là nói ra lời. Ví dụ: She said goodbye to all her friends."
+   "say": "[[Say]] là nói ra lời. Ví dụ: [[She said goodbye to all her friends.]]"
   },
   {
    "title": "TELL",
-   "say": "Tell là nói cho ai đó biết thông tin hoặc hướng dẫn. Ví dụ: Can you tell me how to get to the bus station?"
+   "say": "[[Tell]] là nói cho ai đó biết thông tin hoặc hướng dẫn. Ví dụ: [[Can you tell me how to get to the bus station?]]"
   },
   {
    "title": "Mẹo nhớ",
-   "say": "Trong câu hỏi đường kia, tell đi liền với me, người nghe. Hãy để ý có người nghe hay không. Đây là mẹo học, không phải quy tắc tuyệt đối."
+   "say": "Trong câu hỏi đường kia, [[tell]] đi liền với [[me]], người nghe. Hãy để ý có người nghe hay không. Đây là mẹo học, không phải quy tắc tuyệt đối."
   },
   {
    "title": "Thử ngay",
-   "say": "Lưu video để ôn, và đặt một câu với tell ở phần bình luận."
+   "say": "Lưu video để ôn, và đặt một câu với [[tell]] ở phần bình luận."
   }
  ],
  "cta": "Lưu video và đặt một câu với tell trong bình luận",

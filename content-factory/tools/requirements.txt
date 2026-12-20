@@ -3,3 +3,4 @@ vieneu
 tokenizers<0.23
 piper-tts
 faster-whisper
+# English voice for [[...]] runs (not committed, 63 MB): rhasspy/piper-voices en/en_US/lessac/medium/en_US-lessac-medium.onnx(+.json) -- licence of the Lessac dataset NOT yet read
