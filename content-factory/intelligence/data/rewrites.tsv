@@ -1,0 +1,65 @@
+N03-001|Mẫu "N câu hỏi" phổ biến; hook chung chung|Biến thành 1 câu hỏi quyết định: nhà bạn có chỗ đặt không, có dùng đủ 3 lần/tuần không|Trước khi mua nồi chiên, trả lời 1 câu: tuần này bạn sẽ dùng mấy lần?|giữ text|Không gắn sản phẩm; nguồn biên tập
+N03-002|Hook tốt nhưng 5 câu hỏi là danh sách chung|Chọn 1 câu hỏi người bán hay né nhất làm trung tâm, 4 câu còn lại là phụ|Câu hỏi người bán ngại trả lời nhất trước khi bạn bấm Mua ngay|giữ text|Cần xác nhận câu hỏi bằng điều khoản đổi trả của sàn
+N03-003|Hook lặp mẫu "N câu hỏi", ít nỗi đau thật|Gắn với lỗi cụ thể: dao nhanh cùn do cách mài/thớt, không do giá|Dao mới mua 2 tháng đã cùn: lỗi thường nằm ở cái thớt|đổi album|Cần nguồn về cách giữ lưỡi dao
+N03-004|Đã mạnh; thiếu cảnh so sánh trực quan|Ảnh đáy chảo + biểu tượng bếp từ; test nam châm là ý để kiểm chứng|Chảo ở nhà có dùng được trên bếp từ không? Thử bằng 1 cục nam châm|giữ album, thêm sơ đồ|Kiểm nguồn nhà sản xuất/ nhãn bếp
+N03-005|Số liệu dung tích dễ sai nếu không có nguồn|Bảng "mấy người ăn → khoảng mấy lít" kèm lưu ý quy ước của hãng|Nồi 1,8 lít nấu cho mấy người? Đọc nhãn thế nào cho đúng|giữ text -> album|Cần nguồn quy ước dung tích hãng
+N03-006|Thông số khô, hook là mô tả|Chuyển sang lỗi: máy "to công suất" vẫn xay không nhuyễn vì...|Công suất lớn chưa chắc xay mịn: đọc 3 chỉ số này trước|giữ album|Cần nguồn kỹ thuật
+N03-007|Nhãn hộp: nhiều khái niệm, ít hấp dẫn|Một ký hiệu mỗi bài (lò vi sóng, rửa chén) làm chuỗi|Biểu tượng này trên đáy hộp cho phép bỏ vào lò vi sóng không?|đổi album|Cần nguồn ký hiệu vật liệu
+N03-008|Hook là lời khuyên chung|Lỗi phổ biến làm hỏng khay chống dính|Chà khay nồi chiên bằng cái này là hỏng lớp chống dính|đổi text -> album before/after|Cần hướng dẫn nhà sản xuất
+N03-009|Hook bỏ lửng "nếu...", chưa rõ lợi ích|Nêu 3 thói quen làm chảo mau hỏng|3 thói quen làm chảo chống dính hỏng trong vài tháng|giữ album|Cần nguồn vật liệu/ khuyến cáo hãng
+N03-010|Chủ đề nhỏ, trùng 003|Gộp vào N03-003 thành 1 bài dao; bỏ bài riêng|—|bỏ/gộp|—
+N03-011|Chủ đề tranh luận, hấp dẫn; chưa có nguồn mở|Hai bên đều "tuỳ cách vệ sinh", dẫn nguồn an toàn thực phẩm|Thớt gỗ hay nhựa? Nguồn an toàn thực phẩm nói gì|giữ album|Cần nguồn USDA/FDA hoặc tương đương (chưa mở)
+N03-012|Cần cảnh thật; AI cartoon kém thuyết phục|Làm dạng checklist 5 vùng tủ lạnh|Tủ lạnh nhà bạn lộn xộn? Dọn theo 5 vùng này trong 15 phút|đổi album|—
+N03-013|Chung chung, gần như đọc hướng dẫn|Gộp với 008 thành "vệ sinh thiết bị đúng cách"|Cơm khét ở đáy nồi: nguyên nhân thường gặp|đổi text|Cần hướng dẫn hãng
+N03-014|Giá trị cao nhưng hơi khô|Ví dụ 1 nhãn thật (ẩn hãng) và đọc từng dòng|Nhãn máy có 4 ký hiệu: W, V, L, kg. Mỗi ký hiệu trả lời 1 câu hỏi|giữ album|Đơn vị SI, dễ kiểm
+N03-015|Hook mờ|Nêu 1 tình huống hỏng sau bảo hành|Máy hỏng đúng tháng thứ 13: 3 câu cần hỏi khi đọc phiếu bảo hành|giữ text|Cần điều khoản bảo hành mẫu
+N03-016|Mạnh; nguồn là thực hành, dễ bị coi lời khuyên chủ quan|Dựa dấu hiệu đánh giá ảo có nguồn (FTC/ nền tảng)|Đánh giá 5 sao toàn câu giống nhau? Cách nhận ra đánh giá ảo|giữ album|Cần nguồn chính sách/ nghiên cứu về review ảo
+N03-017|Hook hướng dẫn, không có tình huống|Kể lỗi: mua về không lọt hộc bếp|Mua nồi về mới biết không lọt hộc bếp: đo 3 số này trước|giữ text|—
+N03-019|Hay nhưng cần số minh họa giả định ghi rõ|Ví dụ tính 2 thiết bị cùng giá, khác điện|Hai nồi cùng giá, năm sau tiền điện khác nhau bao nhiêu?|giữ album|Công thức; giả định ghi rõ
+N03-020|Hook không có nỗi đau|Nhắm vào "tìm đồ mất 5 phút mỗi lần nấu"|Mỗi lần nấu mất 5 phút tìm cái muỗng? Chia ngăn theo 3 vùng|giữ album|—
+N03-021|Chung chung, kiến thức phổ biến|Nối vào chủ đề an toàn thực phẩm|Đồ trong tủ lạnh hết hạn mà bạn chưa biết: cách xếp để không quên|đổi text|Cần nguồn bảo quản
+N03-022|Nhỏ, ít khác biệt|Gộp vào 020 hoặc bỏ|—|bỏ/gộp|—
+N03-024|Cần số ngày bảo quản có nguồn|Chọn 3 món chuẩn bị cuối tuần, ghi hạn tối đa|Chuẩn bị đồ ăn cuối tuần: món nào để được mấy ngày?|đổi album|Cần nguồn USDA/ WHO về thời hạn
+N03-025|Cần cảnh thật; thói quen cũ|Bỏ hoặc gộp vào 012/020|—|bỏ/gộp|—
+N03-026|Nguồn WHO mạnh; hook mô tả|Biến mỗi "chìa khóa" thành 1 hiểu lầm|5 thói quen nấu ăn tưởng vô hại nhưng WHO khuyên đổi|giữ album|Cần mở bản WHO
+N03-029|Hay; reel cần cảnh|Dạng so sánh hai thớt (sơ đồ)|Cùng 1 con dao, 2 loại thực phẩm: lỗi nhiễm chéo thường gặp|đổi album|Cần nguồn USDA
+N03-030|Rất phổ biến, ít khác biệt|Chuyển sang quiz đúng/sai: bạn rửa tay bao nhiêu giây?|Bạn rửa tay trước khi nấu bao nhiêu giây? Đúng là 20|đổi text quiz|Cần nguồn WHO/CDC
+N05-003|Hook nhàn nhạt; thông tin ưu nhược quen thuộc|Đặt câu hỏi lựa chọn cho người đọc: ngủ sấp có hợp mình không|Ngủ sấp thoải mái nhưng cổ phải trả giá: kiểm tra nhanh bạn có hợp không|giữ text quiz|Nguồn Sleep Foundation đã có
+N05-006|Hấp dẫn; cần nguồn bằng chứng|Nêu bằng chứng về độ cứng trung bình, không khẳng định "tốt nhất"|Đệm cứng hay mềm cho đau lưng? Bằng chứng nói gì|giữ album|Cần mở tổng quan nghiên cứu
+N05-007|Tư vấn vận động khi đau; rủi ro y tế|Loại khỏi lịch; chỉ làm khi có chuyên gia duyệt|—|bỏ|Cần chuyên gia
+N05-008|Hay; ranh giới y tế|Nêu theo nguồn, kèm "nếu đau kéo dài hãy hỏi bác sĩ"|Nằm ngửa mà vẫn mỏi lưng: thử kê gối ở đây trước|giữ text|Cần Sleep Foundation (đã có trang)
+N05-009|Thuật ngữ gối|Dạng so sánh hình gối thường vs gối rãnh|Gối có rãnh ở giữa có thật sự giữ cổ hơn gối thường?|đổi album|Cần nguồn gốc kỹ thuật
+N05-010|Quá nhỏ, ít nỗi đau|Gộp vào bài tư thế tay/vai tê|Sáng dậy tê tay một bên: tư thế tay có liên quan?|đổi gộp|Rủi ro y tế; cần nguồn
+N05-012|Hay; nên có tiêu chí kiểm tra|Phép thử gối: gấp đôi còn bật lại không (nếu có nguồn)|Gối của bạn bao lâu rồi? 3 dấu hiệu nên thay|giữ text -> album|Cần nguồn
+N05-014|Trùng 003/015; ưu-nhược là khuôn chung|Đổi sang "ai hợp, ai không"|Nằm ngửa tốt cho ai và không hợp với ai?|đổi quiz|Sleep Foundation đã có
+N05-015|Trùng 011; lợi-hại là khuôn chung|Gộp vào 011 hoặc đổi thành quiz|Ngủ nghiêng bên trái hay phải? Cùng tư thế, khác ảnh hưởng|đổi quiz|Đã có nguồn
+N05-016|Liên quan ngưng thở khi ngủ: rủi ro y tế|Chỉ dẫn nguồn, không gợi ý chẩn đoán|Ngáy to mỗi đêm: tư thế chưa phải câu trả lời duy nhất|đổi text|Cần chuyên gia
+N05-017|Trùng 001 (gối giữa hai đầu gối)|Gộp vào 001 hoặc thành phần phụ|—|bỏ/gộp|—
+N05-018|Mang thai: rủi ro y tế cao, đã loại|Giữ ngoài lịch tới khi có chuyên gia|—|bỏ|Cần chuyên gia
+N05-019|Mạnh; số nhiệt độ cần nguồn|Trích khoảng nhiệt độ từ nguồn, nói rõ "tham khảo"|Phòng ngủ nóng thì khó ngủ: mát đến mức nào là vừa?|giữ album|Cần Sleep Foundation (đã có trang chủ đề)
+N05-020|Hay nhưng nguồn chưa mở|Kèm 3 cách giảm ánh sáng không tốn tiền|Đèn ngủ nhỏ xíu cũng làm giấc ngủ nông hơn?|giữ text|Cần nguồn
+N05-021|Nội dung chung|Gộp vào checklist phòng ngủ|Tiếng ồn giữa đêm: 3 cách giảm không cần đổi phòng|đổi album|Cần nguồn
+N05-022|Quen thuộc|Đổi sang quiz hành vi: bạn làm việc trên giường không?|Bạn có làm việc trên giường? Não có thể "hiểu nhầm" giường là nơi làm việc|giữ text|Cần nguồn
+N05-023|Mạnh, save cao; cần tiêu chí có nguồn|Mỗi mục kèm lý do ngắn|5 thứ kiểm tra phòng ngủ trong 2 phút trước khi mua gối mới|giữ album|Cần nguồn từng mục
+N05-024|Đổi thành so sánh kiểu gối|Chỉ nói gối ôm cho người nằm nghiêng tay tê|Nằm nghiêng bị tê tay: gối ôm có thể giúp?|đổi album|Cần nguồn
+N05-025|Lời khuyên ai cũng biết|Gắn với "thử 7 ngày" thành chuỗi|Thử cùng giờ ngủ trong 7 ngày: ghi lại điều gì thay đổi|đổi album series|Cần nguồn về giờ ngủ đều
+N05-027|Chủ đề bão hòa|Góc riêng: "30 phút trước ngủ" gợi ý thay thế|30 phút trước khi ngủ: thay lướt điện thoại bằng gì?|giữ reel|Cần nguồn
+N05-029|Lời khuyên chung|Đổi sang quiz: ngủ trưa 20 hay 60 phút?|Ngủ trưa 20 hay 60 phút? Một khác biệt nhỏ ảnh hưởng đêm|giữ text|Cần nguồn
+N10-002|Hook chung; ví dụ chỉ có trong từ điển|Thêm 1 lỗi cụ thể người Việt hay mắc ("tell me" vs "say me")|Người Việt hay nói "say me"; nên nói gì?|giữ video|Cambridge đã có
+N10-003|Chủ đề bão hòa trên mạng|Góc người Việt: nhìn "a/the + từ" để chọn affect/effect|Affect hay effect? Một dấu hiệu nhìn từ trước nó|giữ album|Cần Cambridge
+N10-004|Bão hòa|Dạng quiz "1 dấu nháy làm đổi nghĩa" kèm 3 câu|Câu nào đúng: its hay it's? Thử 3 câu|đổi quiz|Cần Cambridge
+N10-006|Chung chung|So sánh theo tình huống họp/phim|Họp xong "nghe" mà không nghe được gì: hear hay listen?|giữ album|Cần Cambridge
+N10-010|Cần âm thanh tốt cho minimal pair|Dạng nghe-đoán nghe 2 từ|Nghe 2 từ này: bạn nghe được khác nhau không? ship / sheep|đổi video quiz|Cần âm thanh người thật hoặc TTS đã nghe
+N10-011|Ít nỗi đau|Gắn với câu thường gặp ở công sở|Nói "record" sai trọng âm: đồng nghiệp hiểu nhầm danh từ hay động từ?|giữ reel|Cần từ điển phát âm
+N10-012|Hay nhưng đọc chữ cái trực quan|Mini-quiz đoán chữ câm|Từ này có chữ không đọc: đoán thử|giữ album|Cần từ điển
+N10-014|Bão hòa trong blog tiếng Việt|Chỉ 1 tình huống: gửi sếp vs đồng nghiệp|Mở đầu email cho sếp khác đồng nghiệp ở 1 chỗ này|giữ album|Cần nguồn mẫu thư
+N10-017|Rời rạc|Gộp vào chuỗi "câu hay dùng trong họp"|Muốn dời cuộc họp mà không nghe bất lịch sự: 1 câu|giữ reel|—
+N10-018|Khuôn chung|Đổi thành before/after: cụt vs lịch sự|Trả lời email "OK." nghe cộc: sửa thành câu này|đổi album|—
+N10-019|Bão hòa|Dạng 1 câu hỏi quyết định|Since hay for? Trả lời 1 câu: có mốc thời gian hay khoảng thời gian?|giữ album|Cần Cambridge
+N10-021|Bão hòa|Quiz đếm được/không đếm được|Much hay many? Thử với 5 danh từ|đổi quiz|Cần Cambridge
+N10-022|Ít khác biệt, nhiều ngoại lệ|Gộp vào chuỗi lỗi ngữ pháp|Less hay fewer? Người bản xứ cũng nhầm|giữ reel|Cần nguồn
+N10-023|Bão hòa; khái niệm khó|Chỉ 1 dấu hiệu: có mốc thời gian quá khứ không|I have seen hay I saw? Một từ trong câu quyết định|giữ album|Cần nguồn ngữ pháp
+N10-024|Hay; thiếu nỗi đau mạnh|Mẹo nhóm động từ đi với V-ing|Nói "enjoy to read" nghe sai ở chỗ nào?|giữ text|Cần Cambridge
+N10-028|Chưa có bằng chứng ngắn gọn|Nêu cách làm 3 bước cụ thể|Shadowing 3 phút: làm theo đúng 3 bước này|đổi album|Cần nguồn học thuật
+N10-029|Chưa có nguồn|Nối với bài ôn tập (025)|Ghi 3 lỗi mỗi ngày: mẫu sổ lỗi sai dùng ngay|đổi album|Cần nguồn
+N10-030|Khuôn chung|Làm thành "lịch" có thể lưu|15 phút mỗi ngày: chia thế nào để nhớ lâu|đổi album|Cần nguồn

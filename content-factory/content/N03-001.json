@@ -1,0 +1,26 @@
+{
+ "id": "N03-001",
+ "niche": "N03",
+ "pillar": "Chọn mua đồ bếp",
+ "format": "text",
+ "language": "vi",
+ "status": "fact_checked",
+ "audience": "Người chuẩn bị mua nồi chiên không dầu",
+ "pain_point": "Mua theo giá hoặc quảng cáo rồi ít dùng",
+ "hook": "Sắp mua nồi chiên không dầu? Hỏi 4 câu này trước khi nhìn giá.",
+ "brief": "Bốn câu hỏi tự đánh giá (dung tích, công suất/điện, vệ sinh khay, bảo hành/đổi trả) và cách lập bảng so sánh. Chưa gắn sản phẩm.",
+ "body": "Sắp mua nồi chiên không dầu? Hỏi 4 câu này trước khi nhìn giá:\n\n1. Nhà mình mấy người ăn? Dung tích (lít) ghi trên trang sản phẩm có đủ không?\n2. Công suất (W) và điện áp ghi trên trang sản phẩm là bao nhiêu? Ổ cắm nhà mình dùng được không?\n3. Khay hoặc giỏ có tháo ra rửa dễ không? Chất liệu có ghi rõ không?\n4. Chính sách bảo hành và đổi trả của người bán ghi thế nào?\n\nMẹo: ghi 4 thông số này của 2-3 mẫu bạn đang cân nhắc vào một bảng rồi so sánh.\n\nLưu bài để dùng khi đi mua. Bạn đang cân nhắc mẫu nào?",
+ "cta": "Lưu bài; bình luận mẫu đang cân nhắc",
+ "visual_direction": "Text post kèm 1 ảnh checklist 4 dòng (nền sáng, chữ đậm)",
+ "sources": [
+  {
+   "ref": "Tiêu chí biên tập (ý kiến của kênh, không phải khẳng định thực tế)",
+   "url": null,
+   "verified": "2026-12-20",
+   "type": "editorial"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: checklist được lưu để dùng khi mua. Chưa có số nền. Chưa gắn sản phẩm/affiliate.",
+ "affiliate": null,
+ "approved_by": null
+}

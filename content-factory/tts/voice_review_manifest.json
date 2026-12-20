@@ -1,0 +1,152 @@
+{
+ "vi_text": "Sáng nào thức dậy cũng thấy lưng dưới khó chịu? Thử một thay đổi nhỏ khi ngủ: nằm nghiêng và co nhẹ đầu gối.",
+ "en_text": "Tell means to give someone information or instructions. For example, can you tell me how to get to the bus station? She said goodbye to all her friends.",
+ "engines": {
+  "vieneu": "vieneu 3.8.7, chế độ mặc định (bộ nhớ đệm có pnnbao-ump/VieNeu-TTS-v3-Turbo), giọng preset theo tên, không chỉnh tham số",
+  "piper": "piper-tts 1.9.2, mô hình medium, mặc định"
+ },
+ "vi": [
+  {
+   "id": "V1",
+   "name": "Trúc Ly",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Trúc_Ly.wav",
+   "asr_small_wer_this_run": 0.167
+  },
+  {
+   "id": "V2",
+   "name": "Ngọc Huyền",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Ngọc_Huyền.wav",
+   "asr_small_wer_this_run": 0.0
+  },
+  {
+   "id": "V3",
+   "name": "Đoan Trang",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Đoan_Trang.wav",
+   "asr_small_wer_this_run": 0.0
+  },
+  {
+   "id": "V4",
+   "name": "Ngọc Linh",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Ngọc_Linh.wav",
+   "asr_small_wer_this_run": 0.208
+  },
+  {
+   "id": "V5",
+   "name": "Quỳnh Anh",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Quỳnh_Anh.wav",
+   "asr_small_wer_this_run": 0.125
+  },
+  {
+   "id": "V6",
+   "name": "Thùy Dung",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Thùy_Dung.wav",
+   "asr_small_wer_this_run": 0.25
+  },
+  {
+   "id": "V7",
+   "name": "Hải Đăng",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Hải_Đăng.wav",
+   "asr_small_wer_this_run": 0.125
+  },
+  {
+   "id": "V8",
+   "name": "Phạm Tuyên",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Phạm_Tuyên.wav",
+   "asr_small_wer_this_run": 0.125
+  },
+  {
+   "id": "V9",
+   "name": "Quốc Tuấn",
+   "engine": "vieneu",
+   "file": "tts/voices_vi/Quốc_Tuấn.wav",
+   "asr_small_wer_this_run": 0.042
+  }
+ ],
+ "en": [
+  {
+   "id": "E1",
+   "name": "ljspeech",
+   "engine": "piper",
+   "model": "en_US-ljspeech-medium",
+   "license": "phạm vi công cộng",
+   "file": "tts/voices_en/en_US-ljspeech-medium.wav"
+  },
+  {
+   "id": "E2",
+   "name": "kristin",
+   "engine": "piper",
+   "model": "en_US-kristin-medium",
+   "license": "phạm vi công cộng (LibriVox)",
+   "file": "tts/voices_en/en_US-kristin-medium.wav"
+  },
+  {
+   "id": "E3",
+   "name": "alba",
+   "engine": "piper",
+   "model": "en_GB-alba-medium",
+   "license": "CC BY 4.0 (phải ghi nguồn)",
+   "file": "tts/voices_en/en_GB-alba-medium.wav"
+  },
+  {
+   "id": "E4",
+   "name": "libritts_r",
+   "engine": "piper",
+   "model": "en_US-libritts_r-medium",
+   "license": "CC BY 4.0 (phải ghi nguồn)",
+   "file": "tts/voices_en/en_US-libritts_r-medium.wav"
+  }
+ ],
+ "variants": [
+  {
+   "id": "T0",
+   "name": "Gốc (= V1)",
+   "method": "không chỉnh",
+   "file": "tts/variants/t0.mp3"
+  },
+  {
+   "id": "T1",
+   "name": "Chậm hơn",
+   "method": "ffmpeg atempo=0,9",
+   "file": "tts/variants/t1.mp3"
+  },
+  {
+   "id": "T2",
+   "name": "Nhanh hơn",
+   "method": "ffmpeg atempo=1,12",
+   "file": "tts/variants/t2.mp3"
+  },
+  {
+   "id": "T3",
+   "name": "Trầm hơn",
+   "method": "rubberband hạ 2 nửa cung",
+   "file": "tts/variants/t3.mp3"
+  },
+  {
+   "id": "T4",
+   "name": "Cao hơn",
+   "method": "rubberband nâng 2 nửa cung",
+   "file": "tts/variants/t4.mp3"
+  },
+  {
+   "id": "T5",
+   "name": "Ấm hơn",
+   "method": "ffmpeg equalizer: tăng 150 Hz +4 dB, giảm 4,5 kHz −5 dB (theo lịch sử lệnh)",
+   "file": "tts/variants/t5.mp3"
+  },
+  {
+   "id": "T6",
+   "name": "Kể chuyện",
+   "method": "hơi trầm, chậm, ấm (atempo 0,92 + equalizer 150 Hz +3; chi tiết trong lịch sử lệnh, không lưu thành script)",
+   "file": "tts/variants/t6.mp3"
+  }
+ ],
+ "note": "WER do faster-whisper small, một lần chạy, chỉ mang tính chỉ báo; VieNeu không tất định giữa các lần chạy."
+}

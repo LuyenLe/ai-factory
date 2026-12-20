@@ -1,0 +1,19 @@
+{"_doc": "Shared test scripts for ALL engines (VieNeu, Piper, Edge-TTS, iVoice, viXTTS, F5-TTS-Vietnamese). English inside Vietnamese is marked [[...]]; engines that cannot switch language read the text with markers removed. Written 2026-12-20. Do not edit after the first benchmark run (add v3 instead).",
+"items": [
+{"id":"S01","cat":"natural_vi","text":"Sáng nào thức dậy cũng thấy lưng dưới khó chịu? Thử một thay đổi nhỏ khi ngủ: nằm nghiêng và co nhẹ đầu gối."},
+{"id":"S02","cat":"natural_vi","text":"Trước khi bấm mua, hãy kiểm tra ba điều: kích thước, công suất và chính sách đổi trả của người bán."},
+{"id":"S03","cat":"mixed_en_vi","text":"[[Tell]] là nói cho ai đó biết thông tin hoặc hướng dẫn. Ví dụ: [[Can you tell me how to get to the bus station?]]"},
+{"id":"S04","cat":"mixed_en_vi","text":"Bạn có hay nhầm giữa [[say]] và [[tell]]? Người Việt hay nói [[borrow]] thay cho [[lend]]."},
+{"id":"S05","cat":"proper_names","text":"Chúng tôi ở Thành phố Hồ Chí Minh, đường Nguyễn Thị Minh Khai, gần Hồ Gươm không xa đường Lê Lợi."},
+{"id":"S06","cat":"abbreviations","text":"Máy ghi 1500 W, 220 V, dung tích 5 L, nặng 4 kg; kết nối Wi-Fi, cổng USB, theo hướng dẫn của WHO."},
+{"id":"S07","cat":"numbers_dates","text":"Ngày 20 tháng 12 năm 2026, giá là một triệu hai trăm năm mươi nghìn đồng, tương đương 1.250.000 đồng; tiền điện khoảng 3,5 nghìn đồng một lần."},
+{"id":"S08","cat":"numbers_dates","text":"Phiên bản 2.0 ra mắt lúc 7 giờ 30 sáng, giảm 15% so với năm 2025, tức là còn 85%."},
+{"id":"S09","cat":"emotion_excited","text":"Bạn sẽ bất ngờ đấy! Chỉ một động tác nhỏ thôi mà thay đổi cả buổi sáng của bạn!"},
+{"id":"S10","cat":"emotion_calm","text":"Hãy hít vào thật chậm, thả lỏng vai, và để cơ thể nằm yên trong vài phút."},
+{"id":"S11","cat":"pauses","text":"Nếu bạn ngủ nghiêng, hãy kê một chiếc gối nhỏ giữa hai đầu gối, giữ cho lưng thẳng, vai thả lỏng, và đừng quên kiểm tra độ cao của gối đầu."},
+{"id":"S12","cat":"question_intonation","text":"Bạn đã bao giờ tự hỏi vì sao đồ ăn trong tủ lạnh nhanh hỏng chưa?"},
+{"id":"S13","cat":"stability_long","text":"Tủ lạnh nhà bạn lộn xộn? Hãy dọn theo năm vùng. Vùng một là ngăn trên cùng cho đồ ăn sẵn. Vùng hai là ngăn giữa cho trứng và sữa. Vùng ba là ngăn dưới cho thịt cá, để riêng cho sạch. Vùng bốn là ngăn rau củ. Vùng năm là cánh cửa cho đồ uống và gia vị. Mỗi tuần dọn một lần, bỏ đồ hết hạn, và lau sạch kệ."},
+{"id":"S14","cat":"stability_long","text":"Học từ vựng mà quên rất nhanh? Hãy thử tự kiểm tra. Che đáp án, tự hỏi nghĩa của từ, rồi mới lật lại xem đúng hay sai. Sau một ngày, ôn lại. Sau một tuần, ôn lại lần nữa. Cách này tốn ít thời gian hơn đọc lại cả danh sách, và bạn sẽ biết chính xác từ nào mình còn yếu."},
+{"id":"S15","cat":"av_sync","text":"Cảnh một. Cảnh hai. Cảnh ba. Mỗi cảnh một câu ngắn để đo độ lệch giữa âm thanh và hình."},
+{"id":"S16","cat":"speed","text":"Câu này đọc ở tốc độ bình thường, sau đó cùng câu này ở tốc độ chậm hơn một chút cho người mới học."}
+]}

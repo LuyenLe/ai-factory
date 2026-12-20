@@ -1,0 +1,36 @@
+{
+ "engine": "vieneu",
+ "scenes": [
+  {
+   "i": 1,
+   "words": 8,
+   "tts_s": 3.0
+  },
+  {
+   "i": 2,
+   "words": 14,
+   "tts_s": 1.38
+  },
+  {
+   "i": 3,
+   "words": 25,
+   "tts_s": 2.4
+  },
+  {
+   "i": 4,
+   "words": 30,
+   "tts_s": 4.77
+  },
+  {
+   "i": 5,
+   "words": 14,
+   "tts_s": 2.34
+  }
+ ],
+ "en_voice": "en_US-ljspeech-medium.onnx",
+ "public_render": true,
+ "status_in_spec": "fact_checked",
+ "video_s": 26.97,
+ "wall_s": 26.4,
+ "rtf_total": 0.98
+}

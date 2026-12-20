@@ -1,0 +1,53 @@
+{
+ "id": "N10-002",
+ "niche": "N10",
+ "pillar": "Cặp từ dễ nhầm",
+ "format": "reel",
+ "language": "vi+en",
+ "status": "fact_checked",
+ "audience": "Người Việt học tiếng Anh trình độ cơ bản đến trung cấp",
+ "pain_point": "Không biết khi nào dùng say, khi nào dùng tell",
+ "hook": "Bạn có hay nhầm giữa say và tell?",
+ "brief": "Hai ví dụ lấy từ từ điển, một mẹo nhớ có nêu giới hạn, một lời mời đặt câu.",
+ "scenes": [
+  {
+   "title": "Say hay Tell?",
+   "say": "Bạn có hay nhầm giữa [[say]] và [[tell]]?"
+  },
+  {
+   "title": "SAY",
+   "say": "[[Say]] là nói ra lời. Ví dụ: [[She said goodbye to all her friends.]]"
+  },
+  {
+   "title": "TELL",
+   "say": "[[Tell]] là nói cho ai đó biết thông tin hoặc hướng dẫn. Ví dụ: [[Can you tell me how to get to the bus station?]]"
+  },
+  {
+   "title": "Mẹo nhớ",
+   "say": "Trong câu hỏi đường kia, [[tell]] đi liền với [[me]], người nghe. Hãy để ý có người nghe hay không. Đây là mẹo học, không phải quy tắc tuyệt đối."
+  },
+  {
+   "title": "Thử ngay",
+   "say": "Lưu video để ôn, và đặt một câu với [[tell]] ở phần bình luận."
+  }
+ ],
+ "cta": "Lưu video và đặt một câu với tell trong bình luận",
+ "visual_direction": "Reels 1080x1920, nền xanh đậm, tiêu đề lớn + lời thoại làm phụ đề, không cần cảnh thật; giọng VieNeu song ngữ",
+ "sources": [
+  {
+   "ref": "Cambridge Dictionary - say",
+   "url": "https://dictionary.cambridge.org/dictionary/english/say",
+   "verified": "2026-12-20",
+   "note": "to express a thought, opinion, or suggestion, or to state a fact or instruction: She said goodbye to all her friends and left."
+  },
+  {
+   "ref": "Cambridge Dictionary - tell",
+   "url": "https://dictionary.cambridge.org/dictionary/english/tell",
+   "verified": "2026-12-20",
+   "note": "to give instructions or information: Can you tell me how to get to the bus station?"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: video ngắn có ví dụ lấy từ từ điển giữ người xem tới cuối. Chưa có số nền.",
+ "affiliate": null,
+ "approved_by": null
+}

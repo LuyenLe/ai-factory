@@ -1,0 +1,34 @@
+{
+ "engine": "vieneu",
+ "scenes": [
+  {
+   "i": 1,
+   "words": 8,
+   "tts_s": 2.54
+  },
+  {
+   "i": 2,
+   "words": 14,
+   "tts_s": 1.23
+  },
+  {
+   "i": 3,
+   "words": 25,
+   "tts_s": 2.49
+  },
+  {
+   "i": 4,
+   "words": 30,
+   "tts_s": 5.27
+  },
+  {
+   "i": 5,
+   "words": 14,
+   "tts_s": 2.23
+  }
+ ],
+ "en_voice": "en_US-ljspeech-medium.onnx",
+ "video_s": 27.36,
+ "wall_s": 25.3,
+ "rtf_total": 0.93
+}

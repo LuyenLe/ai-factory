@@ -1,0 +1,26 @@
+{
+ "id": "N05-003",
+ "niche": "N05",
+ "pillar": "Tư thế ngủ phổ biến",
+ "format": "text",
+ "language": "vi",
+ "status": "fact_checked",
+ "audience": "Người có thói quen ngủ sấp",
+ "pain_point": "Không biết ngủ sấp có vấn đề gì",
+ "hook": "Bạn có hay ngủ sấp?",
+ "brief": "Nêu điều nguồn nói về ngủ sấp (ít phổ biến nhất; có thể giảm ngáy nhưng có thể căng cổ và lưng dưới; nằm nghiêng hoặc ngửa được xem là có lợi hơn), kèm lưu ý.",
+ "body": "Bạn có hay ngủ sấp?\n\nTheo Sleep Foundation, ngủ sấp là tư thế ít phổ biến nhất. Nó có thể giúp ngăn ngáy, nhưng có thể làm căng cổ và lưng dưới.\n\nCũng theo nguồn này, nằm nghiêng hoặc nằm ngửa được xem là có lợi hơn nằm sấp, vì dễ giữ cột sống được nâng đỡ và cân bằng.\n\nĐây là thông tin tham khảo, không phải lời khuyên y tế. Nếu bạn hay đau cổ hoặc lưng khi ngủ dậy, hãy hỏi bác sĩ.\n\nBạn thường ngủ tư thế nào? Bình luận cho mình biết nhé.\n\nNguồn: Sleep Foundation, 'Best Sleeping Positions' (cập nhật 25/07/2025).",
+ "cta": "Bình luận tư thế ngủ thường ngày",
+ "visual_direction": "Facebook text post, có thể kèm 1 ảnh tiêu đề đơn giản (nền navy, chữ trắng)",
+ "sources": [
+  {
+   "ref": "Sleep Foundation - Best Sleeping Positions",
+   "url": "https://www.sleepfoundation.org/sleep-topics/sleep-positions/",
+   "verified": "2026-12-20",
+   "note": "'Stomach sleeping is the least common position. It may help prevent snoring, but can strain your neck and lower back'; 'sleeping on the side or back is considered more beneficial than sleeping on the stomach... easier to keep your spine supported and balanced'"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: câu hỏi cuối bài tạo bình luận. Chưa có số nền.",
+ "affiliate": null,
+ "approved_by": null
+}

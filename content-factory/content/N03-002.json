@@ -1,0 +1,26 @@
+{
+ "id": "N03-002",
+ "niche": "N03",
+ "pillar": "Chọn mua đồ bếp",
+ "format": "text",
+ "language": "vi",
+ "status": "fact_checked",
+ "audience": "Người mua đồ bếp trên sàn thương mại điện tử",
+ "pain_point": "Không biết cần hỏi người bán gì trước khi đặt",
+ "hook": "Trước khi bấm 'Mua ngay' đồ bếp: hỏi người bán 5 câu này.",
+ "brief": "Năm câu hỏi chung để hỏi người bán qua tin nhắn (chất liệu, kích thước đo cụ thể, phụ tùng thay thế, bảo hành, đổi trả).",
+ "body": "Trước khi bấm 'Mua ngay' đồ bếp, nhắn hỏi người bán 5 câu này:\n\n1. Chất liệu chính xác là gì (ghi trên bao bì hay chỉ quảng cáo)?\n2. Kích thước đo thực tế bao nhiêu (rộng x sâu x cao)?\n3. Nếu hỏng một bộ phận (nắp, khay, gioăng), có mua lẻ được không?\n4. Bảo hành bao lâu, đến đâu bảo hành?\n5. Đổi trả trong trường hợp nào?\n\nTrả lời rõ ràng là một tín hiệu để cân nhắc, không phải bảo chứng chất lượng.\n\nLưu bài để dùng lần sau. Bạn thường hỏi người bán điều gì nữa?",
+ "cta": "Lưu bài; bình luận câu hỏi bạn hay hỏi",
+ "visual_direction": "Text post kèm ảnh checklist 5 dòng",
+ "sources": [
+  {
+   "ref": "Tiêu chí biên tập (ý kiến của kênh, không phải khẳng định thực tế)",
+   "url": null,
+   "verified": "2026-12-20",
+   "type": "editorial"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: bài checklist thứ hai củng cố nhóm người lưu bài chọn mua. Chưa có số nền.",
+ "affiliate": null,
+ "approved_by": null
+}

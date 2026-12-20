@@ -1,0 +1,457 @@
+{
+ "N03-001": {
+  "why": "Mẫu \"N câu hỏi\" phổ biến; hook chung chung",
+  "angle": "Biến thành 1 câu hỏi quyết định: nhà bạn có chỗ đặt không, có dùng đủ 3 lần/tuần không",
+  "hook": "Trước khi mua nồi chiên, trả lời 1 câu: tuần này bạn sẽ dùng mấy lần?",
+  "format": "giữ text",
+  "source": "Không gắn sản phẩm; nguồn biên tập"
+ },
+ "N03-002": {
+  "why": "Hook tốt nhưng 5 câu hỏi là danh sách chung",
+  "angle": "Chọn 1 câu hỏi người bán hay né nhất làm trung tâm, 4 câu còn lại là phụ",
+  "hook": "Câu hỏi người bán ngại trả lời nhất trước khi bạn bấm Mua ngay",
+  "format": "giữ text",
+  "source": "Cần xác nhận câu hỏi bằng điều khoản đổi trả của sàn"
+ },
+ "N03-003": {
+  "why": "Hook lặp mẫu \"N câu hỏi\", ít nỗi đau thật",
+  "angle": "Gắn với lỗi cụ thể: dao nhanh cùn do cách mài/thớt, không do giá",
+  "hook": "Dao mới mua 2 tháng đã cùn: lỗi thường nằm ở cái thớt",
+  "format": "đổi album",
+  "source": "Cần nguồn về cách giữ lưỡi dao"
+ },
+ "N03-004": {
+  "why": "Đã mạnh; thiếu cảnh so sánh trực quan",
+  "angle": "Ảnh đáy chảo + biểu tượng bếp từ; test nam châm là ý để kiểm chứng",
+  "hook": "Chảo ở nhà có dùng được trên bếp từ không? Thử bằng 1 cục nam châm",
+  "format": "giữ album, thêm sơ đồ",
+  "source": "Kiểm nguồn nhà sản xuất/ nhãn bếp"
+ },
+ "N03-005": {
+  "why": "Số liệu dung tích dễ sai nếu không có nguồn",
+  "angle": "Bảng \"mấy người ăn → khoảng mấy lít\" kèm lưu ý quy ước của hãng",
+  "hook": "Nồi 1,8 lít nấu cho mấy người? Đọc nhãn thế nào cho đúng",
+  "format": "giữ text -> album",
+  "source": "Cần nguồn quy ước dung tích hãng"
+ },
+ "N03-006": {
+  "why": "Thông số khô, hook là mô tả",
+  "angle": "Chuyển sang lỗi: máy \"to công suất\" vẫn xay không nhuyễn vì...",
+  "hook": "Công suất lớn chưa chắc xay mịn: đọc 3 chỉ số này trước",
+  "format": "giữ album",
+  "source": "Cần nguồn kỹ thuật"
+ },
+ "N03-007": {
+  "why": "Nhãn hộp: nhiều khái niệm, ít hấp dẫn",
+  "angle": "Một ký hiệu mỗi bài (lò vi sóng, rửa chén) làm chuỗi",
+  "hook": "Biểu tượng này trên đáy hộp cho phép bỏ vào lò vi sóng không?",
+  "format": "đổi album",
+  "source": "Cần nguồn ký hiệu vật liệu"
+ },
+ "N03-008": {
+  "why": "Hook là lời khuyên chung",
+  "angle": "Lỗi phổ biến làm hỏng khay chống dính",
+  "hook": "Chà khay nồi chiên bằng cái này là hỏng lớp chống dính",
+  "format": "đổi text -> album before/after",
+  "source": "Cần hướng dẫn nhà sản xuất"
+ },
+ "N03-009": {
+  "why": "Hook bỏ lửng \"nếu...\", chưa rõ lợi ích",
+  "angle": "Nêu 3 thói quen làm chảo mau hỏng",
+  "hook": "3 thói quen làm chảo chống dính hỏng trong vài tháng",
+  "format": "giữ album",
+  "source": "Cần nguồn vật liệu/ khuyến cáo hãng"
+ },
+ "N03-010": {
+  "why": "Chủ đề nhỏ, trùng 003",
+  "angle": "Gộp vào N03-003 thành 1 bài dao; bỏ bài riêng",
+  "hook": "—",
+  "format": "bỏ/gộp",
+  "source": "—"
+ },
+ "N03-011": {
+  "why": "Chủ đề tranh luận, hấp dẫn; chưa có nguồn mở",
+  "angle": "Hai bên đều \"tuỳ cách vệ sinh\", dẫn nguồn an toàn thực phẩm",
+  "hook": "Thớt gỗ hay nhựa? Nguồn an toàn thực phẩm nói gì",
+  "format": "giữ album",
+  "source": "Cần nguồn USDA/FDA hoặc tương đương (chưa mở)"
+ },
+ "N03-012": {
+  "why": "Cần cảnh thật; AI cartoon kém thuyết phục",
+  "angle": "Làm dạng checklist 5 vùng tủ lạnh",
+  "hook": "Tủ lạnh nhà bạn lộn xộn? Dọn theo 5 vùng này trong 15 phút",
+  "format": "đổi album",
+  "source": "—"
+ },
+ "N03-013": {
+  "why": "Chung chung, gần như đọc hướng dẫn",
+  "angle": "Gộp với 008 thành \"vệ sinh thiết bị đúng cách\"",
+  "hook": "Cơm khét ở đáy nồi: nguyên nhân thường gặp",
+  "format": "đổi text",
+  "source": "Cần hướng dẫn hãng"
+ },
+ "N03-014": {
+  "why": "Giá trị cao nhưng hơi khô",
+  "angle": "Ví dụ 1 nhãn thật (ẩn hãng) và đọc từng dòng",
+  "hook": "Nhãn máy có 4 ký hiệu: W, V, L, kg. Mỗi ký hiệu trả lời 1 câu hỏi",
+  "format": "giữ album",
+  "source": "Đơn vị SI, dễ kiểm"
+ },
+ "N03-015": {
+  "why": "Hook mờ",
+  "angle": "Nêu 1 tình huống hỏng sau bảo hành",
+  "hook": "Máy hỏng đúng tháng thứ 13: 3 câu cần hỏi khi đọc phiếu bảo hành",
+  "format": "giữ text",
+  "source": "Cần điều khoản bảo hành mẫu"
+ },
+ "N03-016": {
+  "why": "Mạnh; nguồn là thực hành, dễ bị coi lời khuyên chủ quan",
+  "angle": "Dựa dấu hiệu đánh giá ảo có nguồn (FTC/ nền tảng)",
+  "hook": "Đánh giá 5 sao toàn câu giống nhau? Cách nhận ra đánh giá ảo",
+  "format": "giữ album",
+  "source": "Cần nguồn chính sách/ nghiên cứu về review ảo"
+ },
+ "N03-017": {
+  "why": "Hook hướng dẫn, không có tình huống",
+  "angle": "Kể lỗi: mua về không lọt hộc bếp",
+  "hook": "Mua nồi về mới biết không lọt hộc bếp: đo 3 số này trước",
+  "format": "giữ text",
+  "source": "—"
+ },
+ "N03-019": {
+  "why": "Hay nhưng cần số minh họa giả định ghi rõ",
+  "angle": "Ví dụ tính 2 thiết bị cùng giá, khác điện",
+  "hook": "Hai nồi cùng giá, năm sau tiền điện khác nhau bao nhiêu?",
+  "format": "giữ album",
+  "source": "Công thức; giả định ghi rõ"
+ },
+ "N03-020": {
+  "why": "Hook không có nỗi đau",
+  "angle": "Nhắm vào \"tìm đồ mất 5 phút mỗi lần nấu\"",
+  "hook": "Mỗi lần nấu mất 5 phút tìm cái muỗng? Chia ngăn theo 3 vùng",
+  "format": "giữ album",
+  "source": "—"
+ },
+ "N03-021": {
+  "why": "Chung chung, kiến thức phổ biến",
+  "angle": "Nối vào chủ đề an toàn thực phẩm",
+  "hook": "Đồ trong tủ lạnh hết hạn mà bạn chưa biết: cách xếp để không quên",
+  "format": "đổi text",
+  "source": "Cần nguồn bảo quản"
+ },
+ "N03-022": {
+  "why": "Nhỏ, ít khác biệt",
+  "angle": "Gộp vào 020 hoặc bỏ",
+  "hook": "—",
+  "format": "bỏ/gộp",
+  "source": "—"
+ },
+ "N03-024": {
+  "why": "Cần số ngày bảo quản có nguồn",
+  "angle": "Chọn 3 món chuẩn bị cuối tuần, ghi hạn tối đa",
+  "hook": "Chuẩn bị đồ ăn cuối tuần: món nào để được mấy ngày?",
+  "format": "đổi album",
+  "source": "Cần nguồn USDA/ WHO về thời hạn"
+ },
+ "N03-025": {
+  "why": "Cần cảnh thật; thói quen cũ",
+  "angle": "Bỏ hoặc gộp vào 012/020",
+  "hook": "—",
+  "format": "bỏ/gộp",
+  "source": "—"
+ },
+ "N03-026": {
+  "why": "Nguồn WHO mạnh; hook mô tả",
+  "angle": "Biến mỗi \"chìa khóa\" thành 1 hiểu lầm",
+  "hook": "5 thói quen nấu ăn tưởng vô hại nhưng WHO khuyên đổi",
+  "format": "giữ album",
+  "source": "Cần mở bản WHO"
+ },
+ "N03-029": {
+  "why": "Hay; reel cần cảnh",
+  "angle": "Dạng so sánh hai thớt (sơ đồ)",
+  "hook": "Cùng 1 con dao, 2 loại thực phẩm: lỗi nhiễm chéo thường gặp",
+  "format": "đổi album",
+  "source": "Cần nguồn USDA"
+ },
+ "N03-030": {
+  "why": "Rất phổ biến, ít khác biệt",
+  "angle": "Chuyển sang quiz đúng/sai: bạn rửa tay bao nhiêu giây?",
+  "hook": "Bạn rửa tay trước khi nấu bao nhiêu giây? Đúng là 20",
+  "format": "đổi text quiz",
+  "source": "Cần nguồn WHO/CDC"
+ },
+ "N05-003": {
+  "why": "Hook nhàn nhạt; thông tin ưu nhược quen thuộc",
+  "angle": "Đặt câu hỏi lựa chọn cho người đọc: ngủ sấp có hợp mình không",
+  "hook": "Ngủ sấp thoải mái nhưng cổ phải trả giá: kiểm tra nhanh bạn có hợp không",
+  "format": "giữ text quiz",
+  "source": "Nguồn Sleep Foundation đã có"
+ },
+ "N05-006": {
+  "why": "Hấp dẫn; cần nguồn bằng chứng",
+  "angle": "Nêu bằng chứng về độ cứng trung bình, không khẳng định \"tốt nhất\"",
+  "hook": "Đệm cứng hay mềm cho đau lưng? Bằng chứng nói gì",
+  "format": "giữ album",
+  "source": "Cần mở tổng quan nghiên cứu"
+ },
+ "N05-007": {
+  "why": "Tư vấn vận động khi đau; rủi ro y tế",
+  "angle": "Loại khỏi lịch; chỉ làm khi có chuyên gia duyệt",
+  "hook": "—",
+  "format": "bỏ",
+  "source": "Cần chuyên gia"
+ },
+ "N05-008": {
+  "why": "Hay; ranh giới y tế",
+  "angle": "Nêu theo nguồn, kèm \"nếu đau kéo dài hãy hỏi bác sĩ\"",
+  "hook": "Nằm ngửa mà vẫn mỏi lưng: thử kê gối ở đây trước",
+  "format": "giữ text",
+  "source": "Cần Sleep Foundation (đã có trang)"
+ },
+ "N05-009": {
+  "why": "Thuật ngữ gối",
+  "angle": "Dạng so sánh hình gối thường vs gối rãnh",
+  "hook": "Gối có rãnh ở giữa có thật sự giữ cổ hơn gối thường?",
+  "format": "đổi album",
+  "source": "Cần nguồn gốc kỹ thuật"
+ },
+ "N05-010": {
+  "why": "Quá nhỏ, ít nỗi đau",
+  "angle": "Gộp vào bài tư thế tay/vai tê",
+  "hook": "Sáng dậy tê tay một bên: tư thế tay có liên quan?",
+  "format": "đổi gộp",
+  "source": "Rủi ro y tế; cần nguồn"
+ },
+ "N05-012": {
+  "why": "Hay; nên có tiêu chí kiểm tra",
+  "angle": "Phép thử gối: gấp đôi còn bật lại không (nếu có nguồn)",
+  "hook": "Gối của bạn bao lâu rồi? 3 dấu hiệu nên thay",
+  "format": "giữ text -> album",
+  "source": "Cần nguồn"
+ },
+ "N05-014": {
+  "why": "Trùng 003/015; ưu-nhược là khuôn chung",
+  "angle": "Đổi sang \"ai hợp, ai không\"",
+  "hook": "Nằm ngửa tốt cho ai và không hợp với ai?",
+  "format": "đổi quiz",
+  "source": "Sleep Foundation đã có"
+ },
+ "N05-015": {
+  "why": "Trùng 011; lợi-hại là khuôn chung",
+  "angle": "Gộp vào 011 hoặc đổi thành quiz",
+  "hook": "Ngủ nghiêng bên trái hay phải? Cùng tư thế, khác ảnh hưởng",
+  "format": "đổi quiz",
+  "source": "Đã có nguồn"
+ },
+ "N05-016": {
+  "why": "Liên quan ngưng thở khi ngủ: rủi ro y tế",
+  "angle": "Chỉ dẫn nguồn, không gợi ý chẩn đoán",
+  "hook": "Ngáy to mỗi đêm: tư thế chưa phải câu trả lời duy nhất",
+  "format": "đổi text",
+  "source": "Cần chuyên gia"
+ },
+ "N05-017": {
+  "why": "Trùng 001 (gối giữa hai đầu gối)",
+  "angle": "Gộp vào 001 hoặc thành phần phụ",
+  "hook": "—",
+  "format": "bỏ/gộp",
+  "source": "—"
+ },
+ "N05-018": {
+  "why": "Mang thai: rủi ro y tế cao, đã loại",
+  "angle": "Giữ ngoài lịch tới khi có chuyên gia",
+  "hook": "—",
+  "format": "bỏ",
+  "source": "Cần chuyên gia"
+ },
+ "N05-019": {
+  "why": "Mạnh; số nhiệt độ cần nguồn",
+  "angle": "Trích khoảng nhiệt độ từ nguồn, nói rõ \"tham khảo\"",
+  "hook": "Phòng ngủ nóng thì khó ngủ: mát đến mức nào là vừa?",
+  "format": "giữ album",
+  "source": "Cần Sleep Foundation (đã có trang chủ đề)"
+ },
+ "N05-020": {
+  "why": "Hay nhưng nguồn chưa mở",
+  "angle": "Kèm 3 cách giảm ánh sáng không tốn tiền",
+  "hook": "Đèn ngủ nhỏ xíu cũng làm giấc ngủ nông hơn?",
+  "format": "giữ text",
+  "source": "Cần nguồn"
+ },
+ "N05-021": {
+  "why": "Nội dung chung",
+  "angle": "Gộp vào checklist phòng ngủ",
+  "hook": "Tiếng ồn giữa đêm: 3 cách giảm không cần đổi phòng",
+  "format": "đổi album",
+  "source": "Cần nguồn"
+ },
+ "N05-022": {
+  "why": "Quen thuộc",
+  "angle": "Đổi sang quiz hành vi: bạn làm việc trên giường không?",
+  "hook": "Bạn có làm việc trên giường? Não có thể \"hiểu nhầm\" giường là nơi làm việc",
+  "format": "giữ text",
+  "source": "Cần nguồn"
+ },
+ "N05-023": {
+  "why": "Mạnh, save cao; cần tiêu chí có nguồn",
+  "angle": "Mỗi mục kèm lý do ngắn",
+  "hook": "5 thứ kiểm tra phòng ngủ trong 2 phút trước khi mua gối mới",
+  "format": "giữ album",
+  "source": "Cần nguồn từng mục"
+ },
+ "N05-024": {
+  "why": "Đổi thành so sánh kiểu gối",
+  "angle": "Chỉ nói gối ôm cho người nằm nghiêng tay tê",
+  "hook": "Nằm nghiêng bị tê tay: gối ôm có thể giúp?",
+  "format": "đổi album",
+  "source": "Cần nguồn"
+ },
+ "N05-025": {
+  "why": "Lời khuyên ai cũng biết",
+  "angle": "Gắn với \"thử 7 ngày\" thành chuỗi",
+  "hook": "Thử cùng giờ ngủ trong 7 ngày: ghi lại điều gì thay đổi",
+  "format": "đổi album series",
+  "source": "Cần nguồn về giờ ngủ đều"
+ },
+ "N05-027": {
+  "why": "Chủ đề bão hòa",
+  "angle": "Góc riêng: \"30 phút trước ngủ\" gợi ý thay thế",
+  "hook": "30 phút trước khi ngủ: thay lướt điện thoại bằng gì?",
+  "format": "giữ reel",
+  "source": "Cần nguồn"
+ },
+ "N05-029": {
+  "why": "Lời khuyên chung",
+  "angle": "Đổi sang quiz: ngủ trưa 20 hay 60 phút?",
+  "hook": "Ngủ trưa 20 hay 60 phút? Một khác biệt nhỏ ảnh hưởng đêm",
+  "format": "giữ text",
+  "source": "Cần nguồn"
+ },
+ "N10-002": {
+  "why": "Hook chung; ví dụ chỉ có trong từ điển",
+  "angle": "Thêm 1 lỗi cụ thể người Việt hay mắc (\"tell me\" vs \"say me\")",
+  "hook": "Người Việt hay nói \"say me\"; nên nói gì?",
+  "format": "giữ video",
+  "source": "Cambridge đã có"
+ },
+ "N10-003": {
+  "why": "Chủ đề bão hòa trên mạng",
+  "angle": "Góc người Việt: nhìn \"a/the + từ\" để chọn affect/effect",
+  "hook": "Affect hay effect? Một dấu hiệu nhìn từ trước nó",
+  "format": "giữ album",
+  "source": "Cần Cambridge"
+ },
+ "N10-004": {
+  "why": "Bão hòa",
+  "angle": "Dạng quiz \"1 dấu nháy làm đổi nghĩa\" kèm 3 câu",
+  "hook": "Câu nào đúng: its hay it's? Thử 3 câu",
+  "format": "đổi quiz",
+  "source": "Cần Cambridge"
+ },
+ "N10-006": {
+  "why": "Chung chung",
+  "angle": "So sánh theo tình huống họp/phim",
+  "hook": "Họp xong \"nghe\" mà không nghe được gì: hear hay listen?",
+  "format": "giữ album",
+  "source": "Cần Cambridge"
+ },
+ "N10-010": {
+  "why": "Cần âm thanh tốt cho minimal pair",
+  "angle": "Dạng nghe-đoán nghe 2 từ",
+  "hook": "Nghe 2 từ này: bạn nghe được khác nhau không? ship / sheep",
+  "format": "đổi video quiz",
+  "source": "Cần âm thanh người thật hoặc TTS đã nghe"
+ },
+ "N10-011": {
+  "why": "Ít nỗi đau",
+  "angle": "Gắn với câu thường gặp ở công sở",
+  "hook": "Nói \"record\" sai trọng âm: đồng nghiệp hiểu nhầm danh từ hay động từ?",
+  "format": "giữ reel",
+  "source": "Cần từ điển phát âm"
+ },
+ "N10-012": {
+  "why": "Hay nhưng đọc chữ cái trực quan",
+  "angle": "Mini-quiz đoán chữ câm",
+  "hook": "Từ này có chữ không đọc: đoán thử",
+  "format": "giữ album",
+  "source": "Cần từ điển"
+ },
+ "N10-014": {
+  "why": "Bão hòa trong blog tiếng Việt",
+  "angle": "Chỉ 1 tình huống: gửi sếp vs đồng nghiệp",
+  "hook": "Mở đầu email cho sếp khác đồng nghiệp ở 1 chỗ này",
+  "format": "giữ album",
+  "source": "Cần nguồn mẫu thư"
+ },
+ "N10-017": {
+  "why": "Rời rạc",
+  "angle": "Gộp vào chuỗi \"câu hay dùng trong họp\"",
+  "hook": "Muốn dời cuộc họp mà không nghe bất lịch sự: 1 câu",
+  "format": "giữ reel",
+  "source": "—"
+ },
+ "N10-018": {
+  "why": "Khuôn chung",
+  "angle": "Đổi thành before/after: cụt vs lịch sự",
+  "hook": "Trả lời email \"OK.\" nghe cộc: sửa thành câu này",
+  "format": "đổi album",
+  "source": "—"
+ },
+ "N10-019": {
+  "why": "Bão hòa",
+  "angle": "Dạng 1 câu hỏi quyết định",
+  "hook": "Since hay for? Trả lời 1 câu: có mốc thời gian hay khoảng thời gian?",
+  "format": "giữ album",
+  "source": "Cần Cambridge"
+ },
+ "N10-021": {
+  "why": "Bão hòa",
+  "angle": "Quiz đếm được/không đếm được",
+  "hook": "Much hay many? Thử với 5 danh từ",
+  "format": "đổi quiz",
+  "source": "Cần Cambridge"
+ },
+ "N10-022": {
+  "why": "Ít khác biệt, nhiều ngoại lệ",
+  "angle": "Gộp vào chuỗi lỗi ngữ pháp",
+  "hook": "Less hay fewer? Người bản xứ cũng nhầm",
+  "format": "giữ reel",
+  "source": "Cần nguồn"
+ },
+ "N10-023": {
+  "why": "Bão hòa; khái niệm khó",
+  "angle": "Chỉ 1 dấu hiệu: có mốc thời gian quá khứ không",
+  "hook": "I have seen hay I saw? Một từ trong câu quyết định",
+  "format": "giữ album",
+  "source": "Cần nguồn ngữ pháp"
+ },
+ "N10-024": {
+  "why": "Hay; thiếu nỗi đau mạnh",
+  "angle": "Mẹo nhóm động từ đi với V-ing",
+  "hook": "Nói \"enjoy to read\" nghe sai ở chỗ nào?",
+  "format": "giữ text",
+  "source": "Cần Cambridge"
+ },
+ "N10-028": {
+  "why": "Chưa có bằng chứng ngắn gọn",
+  "angle": "Nêu cách làm 3 bước cụ thể",
+  "hook": "Shadowing 3 phút: làm theo đúng 3 bước này",
+  "format": "đổi album",
+  "source": "Cần nguồn học thuật"
+ },
+ "N10-029": {
+  "why": "Chưa có nguồn",
+  "angle": "Nối với bài ôn tập (025)",
+  "hook": "Ghi 3 lỗi mỗi ngày: mẫu sổ lỗi sai dùng ngay",
+  "format": "đổi album",
+  "source": "Cần nguồn"
+ },
+ "N10-030": {
+  "why": "Khuôn chung",
+  "angle": "Làm thành \"lịch\" có thể lưu",
+  "hook": "15 phút mỗi ngày: chia thế nào để nhớ lâu",
+  "format": "đổi album",
+  "source": "Cần nguồn"
+ }
+}

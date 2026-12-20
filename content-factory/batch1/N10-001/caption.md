@@ -1,0 +1,4 @@
+# N10-001 — Album 6 slide — DRAFT, chờ CEO duyệt
+**Chủ đề:** phân biệt *borrow* và *lend*. **Caption:** "Bạn hay nhầm borrow và lend? Nhớ 1 điều: ai ĐƯA đồ thì dùng lend, ai NHẬN đồ thì dùng borrow. Làm thử 2 câu cuối rồi comment đáp án nhé."
+**Sản phẩm/CTA:** chưa gắn sản phẩm (CEO quyết sách/khóa nào, có affiliate không). CTA hiện tại: lưu bài + comment đáp án.
+**Kiểm chứng nội dung:** nghĩa borrow/lend và câu mẫu là kiến thức ngữ pháp cơ bản; **ĐÃ ĐỐI CHIẾU 19/12/2026 với Cambridge Dictionary:** borrow = "to take something from someone with the intention of giving it back after using it" (vd. "Could I borrow your bike until next week?"); lend = "to give something to someone for a short period of time, expecting it to be given back" (vd. "Can you lend me a few dollars till payday?"). Khớp với slide. Nên có người đọc tiếng Anh xem văn phong lần cuối.

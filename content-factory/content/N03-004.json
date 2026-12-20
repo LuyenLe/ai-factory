@@ -1,0 +1,84 @@
+{
+ "id": "N03-004",
+ "niche": "N03",
+ "pillar": "Chọn mua đồ bếp",
+ "format": "album",
+ "language": "vi",
+ "status": "fact_checked",
+ "audience": "Người nội trợ/ người mua đồ bếp online",
+ "pain_point": "Mua chảo/nồi về mới biết không dùng được trên bếp mới",
+ "hook": "Chảo cũ ở nhà có lên được bếp từ không?",
+ "brief": "Thử nam châm ở đáy (và thành) chảo, rồi đối chiếu nhãn của hãng.",
+ "slides": [
+  {
+   "title": "Chảo cũ ở nhà có lên được bếp từ không?",
+   "lines": [
+    "Thử nhanh bằng một cục nam châm.",
+    "Vuốt để xem cách làm."
+   ]
+  },
+  {
+   "title": "Bước 1: Đưa nam châm vào đáy chảo",
+   "lines": [
+    "Đặt nam châm vào đáy chảo.",
+    "Nam châm dính chắc: nhiều khả năng dùng được trên bếp từ."
+   ]
+  },
+  {
+   "title": "Bước 2: Thử cả thành chảo",
+   "lines": [
+    "Nam châm nên dính suốt đáy, tốt nhất là cả thành chảo."
+   ]
+  },
+  {
+   "title": "Dính yếu hoặc không dính",
+   "lines": [
+    "Có thể không dùng được trên bếp từ.",
+    "Một số chảo chỉ có một phần đáy là vật liệu có từ tính.",
+    "Một số chảo chống dính bằng nhôm không dùng được."
+   ]
+  },
+  {
+   "title": "Bước 3: Đối chiếu nhãn của hãng",
+   "lines": [
+    "Tìm ký hiệu dùng cho bếp từ trên đáy hoặc trên nhãn.",
+    "Đối chiếu hướng dẫn của nhà sản xuất."
+   ]
+  },
+  {
+   "title": "Tóm tắt",
+   "lines": [
+    "1. Nam châm dính chắc ở đáy.",
+    "2. Thử cả thành chảo.",
+    "3. Đối chiếu nhãn của hãng.",
+    "Bài mang tính tham khảo, không thay hướng dẫn của hãng.",
+    "Lưu bài khi đi mua chảo."
+   ]
+  }
+ ],
+ "cta": "Lưu bài khi đi mua chảo",
+ "visual_direction": "Album 1080x1350; bản v2 sơ đồ chảo + nam châm (intelligence/visual_lab/compare_v2.png) là mẫu bố cục; chưa có hình thật",
+ "sources": [
+  {
+   "ref": "CHOICE - How to buy the right pots and pans for induction cooking",
+   "url": "https://www.choice.com.au/home-and-living/kitchen/cookware/buying-guides/induction-cookware",
+   "verified": "2026-12-20",
+   "note": "“If the magnet sticks well, you’re good to go.” / “the magnet should stick along the whole base of the cookware and ideally the sides as well.” / “look for the induction-compatible symbol or try the magnet test.”"
+  },
+  {
+   "ref": "Consumer Reports - How to tell if a pot or pan is induction compatible",
+   "url": "https://www.consumerreports.org/home-garden/cookware/how-to-tell-if-a-pot-or-pan-is-induction-compatible-a3637108643/",
+   "verified": "2026-12-20",
+   "note": "“If the magnet sticks, the pan will work on an induction appliance.” / “Exceptions include a few nonstick pieces that are made of aluminum, a material that won’t work with induction stovetops.”"
+  },
+  {
+   "ref": "KitchenAid - Induction Compatible Cookware: How to Tell",
+   "url": "https://producthelp.kitchenaid.com/FAQ/Induction_Compatible_Cookware:_How_to_Tell",
+   "verified": "2026-12-20",
+   "note": "“Hold a magnet against the bottom of your cookware.” / “Some pots and pans have only a part of the bottom in a ferromagnetic material, with parts in another material unsuitable for induction cooking.”"
+  }
+ ],
+ "expected_outcome": "Giả thuyết: album checklist nhận nhiều lượt lưu; chưa có số nền",
+ "affiliate": null,
+ "approved_by": null
+}

@@ -1,0 +1,435 @@
+{
+ "vieneu": [
+  {
+   "id": "S01",
+   "cat": "natural_vi",
+   "audio_s": 5.28,
+   "gen_s": 5.91,
+   "rtf": 1.119,
+   "words_per_s": 4.55,
+   "wer_whisper_small": 0.083
+  },
+  {
+   "id": "S02",
+   "cat": "natural_vi",
+   "audio_s": 4.48,
+   "gen_s": 3.12,
+   "rtf": 0.697,
+   "words_per_s": 4.69,
+   "wer_whisper_small": 0.048
+  },
+  {
+   "id": "S03",
+   "cat": "mixed_en_vi",
+   "audio_s": 5.68,
+   "gen_s": 3.55,
+   "rtf": 0.625,
+   "words_per_s": 4.4
+  },
+  {
+   "id": "S04",
+   "cat": "mixed_en_vi",
+   "audio_s": 3.68,
+   "gen_s": 2.3,
+   "rtf": 0.625,
+   "words_per_s": 4.35
+  },
+  {
+   "id": "S05",
+   "cat": "proper_names",
+   "audio_s": 4.48,
+   "gen_s": 2.7,
+   "rtf": 0.603,
+   "words_per_s": 4.69,
+   "wer_whisper_small": 0.048
+  },
+  {
+   "id": "S06",
+   "cat": "abbreviations",
+   "audio_s": 7.52,
+   "gen_s": 5.5,
+   "rtf": 0.731,
+   "words_per_s": 3.06,
+   "wer_whisper_small": 0.458
+  },
+  {
+   "id": "S07",
+   "cat": "numbers_dates",
+   "audio_s": 8.48,
+   "gen_s": 6.19,
+   "rtf": 0.73,
+   "words_per_s": 3.3,
+   "wer_whisper_small": 0.258
+  },
+  {
+   "id": "S08",
+   "cat": "numbers_dates",
+   "audio_s": 7.12,
+   "gen_s": 5.27,
+   "rtf": 0.74,
+   "words_per_s": 2.81,
+   "wer_whisper_small": 0.048
+  },
+  {
+   "id": "S09",
+   "cat": "emotion_excited",
+   "audio_s": 4.08,
+   "gen_s": 3.07,
+   "rtf": 0.754,
+   "words_per_s": 4.66,
+   "wer_whisper_small": 0.053
+  },
+  {
+   "id": "S10",
+   "cat": "emotion_calm",
+   "audio_s": 3.68,
+   "gen_s": 2.63,
+   "rtf": 0.714,
+   "words_per_s": 4.62,
+   "wer_whisper_small": 0.235
+  },
+  {
+   "id": "S11",
+   "cat": "pauses",
+   "audio_s": 6.8,
+   "gen_s": 4.88,
+   "rtf": 0.718,
+   "words_per_s": 4.56,
+   "wer_whisper_small": 0.0
+  },
+  {
+   "id": "S12",
+   "cat": "question_intonation",
+   "audio_s": 3.04,
+   "gen_s": 2.16,
+   "rtf": 0.709,
+   "words_per_s": 5.26,
+   "wer_whisper_small": 0.125
+  },
+  {
+   "id": "S13",
+   "cat": "stability_long",
+   "audio_s": 16.25,
+   "gen_s": 11.46,
+   "rtf": 0.705,
+   "words_per_s": 4.43,
+   "wer_whisper_small": 0.167
+  },
+  {
+   "id": "S14",
+   "cat": "stability_long",
+   "audio_s": 13.89,
+   "gen_s": 8.67,
+   "rtf": 0.625,
+   "words_per_s": 4.54,
+   "wer_whisper_small": 0.032
+  },
+  {
+   "id": "S15",
+   "cat": "av_sync",
+   "audio_s": 4.32,
+   "gen_s": 3.11,
+   "rtf": 0.721,
+   "words_per_s": 4.63,
+   "wer_whisper_small": 0.35
+  },
+  {
+   "id": "S16",
+   "cat": "speed",
+   "audio_s": 4.64,
+   "gen_s": 3.32,
+   "rtf": 0.716,
+   "words_per_s": 5.17,
+   "wer_whisper_small": 0.0
+  }
+ ],
+ "piper": [
+  {
+   "id": "S01",
+   "cat": "natural_vi",
+   "audio_s": 5.07,
+   "gen_s": 0.56,
+   "rtf": 0.11,
+   "words_per_s": 4.73,
+   "wer_whisper_small": 0.083
+  },
+  {
+   "id": "S02",
+   "cat": "natural_vi",
+   "audio_s": 4.53,
+   "gen_s": 0.15,
+   "rtf": 0.033,
+   "words_per_s": 4.64,
+   "wer_whisper_small": 0.143
+  },
+  {
+   "id": "S03",
+   "cat": "mixed_en_vi",
+   "audio_s": 4.69,
+   "gen_s": 0.34,
+   "rtf": 0.072,
+   "words_per_s": 5.33
+  },
+  {
+   "id": "S04",
+   "cat": "mixed_en_vi",
+   "audio_s": 3.2,
+   "gen_s": 0.14,
+   "rtf": 0.043,
+   "words_per_s": 4.99
+  },
+  {
+   "id": "S05",
+   "cat": "proper_names",
+   "audio_s": 4.71,
+   "gen_s": 0.14,
+   "rtf": 0.029,
+   "words_per_s": 4.46,
+   "wer_whisper_small": 0.095
+  },
+  {
+   "id": "S06",
+   "cat": "abbreviations",
+   "audio_s": 7.78,
+   "gen_s": 0.22,
+   "rtf": 0.029,
+   "words_per_s": 2.96,
+   "wer_whisper_small": 0.542
+  },
+  {
+   "id": "S07",
+   "cat": "numbers_dates",
+   "audio_s": 9.65,
+   "gen_s": 0.3,
+   "rtf": 0.032,
+   "words_per_s": 2.9,
+   "wer_whisper_small": 0.387
+  },
+  {
+   "id": "S08",
+   "cat": "numbers_dates",
+   "audio_s": 7.87,
+   "gen_s": 0.23,
+   "rtf": 0.029,
+   "words_per_s": 2.54,
+   "wer_whisper_small": 0.095
+  },
+  {
+   "id": "S09",
+   "cat": "emotion_excited",
+   "audio_s": 3.88,
+   "gen_s": 0.14,
+   "rtf": 0.035,
+   "words_per_s": 4.9,
+   "wer_whisper_small": 0.0
+  },
+  {
+   "id": "S10",
+   "cat": "emotion_calm",
+   "audio_s": 4.06,
+   "gen_s": 0.13,
+   "rtf": 0.032,
+   "words_per_s": 4.18,
+   "wer_whisper_small": 0.176
+  },
+  {
+   "id": "S11",
+   "cat": "pauses",
+   "audio_s": 7.3,
+   "gen_s": 0.28,
+   "rtf": 0.038,
+   "words_per_s": 4.25,
+   "wer_whisper_small": 0.161
+  },
+  {
+   "id": "S12",
+   "cat": "question_intonation",
+   "audio_s": 3.45,
+   "gen_s": 0.11,
+   "rtf": 0.033,
+   "words_per_s": 4.64,
+   "wer_whisper_small": 0.062
+  },
+  {
+   "id": "S13",
+   "cat": "stability_long",
+   "audio_s": 15.14,
+   "gen_s": 0.47,
+   "rtf": 0.031,
+   "words_per_s": 4.76,
+   "wer_whisper_small": 0.264
+  },
+  {
+   "id": "S14",
+   "cat": "stability_long",
+   "audio_s": 13.92,
+   "gen_s": 0.48,
+   "rtf": 0.034,
+   "words_per_s": 4.53,
+   "wer_whisper_small": 0.095
+  },
+  {
+   "id": "S15",
+   "cat": "av_sync",
+   "audio_s": 3.83,
+   "gen_s": 0.14,
+   "rtf": 0.036,
+   "words_per_s": 5.22,
+   "wer_whisper_small": 0.65
+  },
+  {
+   "id": "S16",
+   "cat": "speed",
+   "audio_s": 4.91,
+   "gen_s": 0.16,
+   "rtf": 0.033,
+   "words_per_s": 4.89,
+   "wer_whisper_small": 0.0
+  }
+ ],
+ "mixed": [
+  {
+   "id": "S01",
+   "cat": "natural_vi",
+   "audio_s": 5.24,
+   "gen_s": 3.76,
+   "rtf": 0.718,
+   "words_per_s": 4.58,
+   "wer_whisper_small": 0.0
+  },
+  {
+   "id": "S02",
+   "cat": "natural_vi",
+   "audio_s": 4.44,
+   "gen_s": 3.34,
+   "rtf": 0.752,
+   "words_per_s": 4.73,
+   "wer_whisper_small": 0.048
+  },
+  {
+   "id": "S03",
+   "cat": "mixed_en_vi",
+   "audio_s": 5.9,
+   "gen_s": 2.42,
+   "rtf": 0.41,
+   "words_per_s": 4.24
+  },
+  {
+   "id": "S04",
+   "cat": "mixed_en_vi",
+   "audio_s": 7.77,
+   "gen_s": 4.05,
+   "rtf": 0.522,
+   "words_per_s": 2.06
+  },
+  {
+   "id": "S05",
+   "cat": "proper_names",
+   "audio_s": 4.68,
+   "gen_s": 3.42,
+   "rtf": 0.732,
+   "words_per_s": 4.49,
+   "wer_whisper_small": 0.143
+  },
+  {
+   "id": "S06",
+   "cat": "abbreviations",
+   "audio_s": 7.8,
+   "gen_s": 5.57,
+   "rtf": 0.714,
+   "words_per_s": 2.95,
+   "wer_whisper_small": 0.458
+  },
+  {
+   "id": "S07",
+   "cat": "numbers_dates",
+   "audio_s": 9.0,
+   "gen_s": 6.3,
+   "rtf": 0.701,
+   "words_per_s": 3.11,
+   "wer_whisper_small": 0.29
+  },
+  {
+   "id": "S08",
+   "cat": "numbers_dates",
+   "audio_s": 7.24,
+   "gen_s": 5.48,
+   "rtf": 0.758,
+   "words_per_s": 2.76,
+   "wer_whisper_small": 0.048
+  },
+  {
+   "id": "S09",
+   "cat": "emotion_excited",
+   "audio_s": 3.96,
+   "gen_s": 3.07,
+   "rtf": 0.776,
+   "words_per_s": 4.8,
+   "wer_whisper_small": 0.0
+  },
+  {
+   "id": "S10",
+   "cat": "emotion_calm",
+   "audio_s": 3.72,
+   "gen_s": 2.37,
+   "rtf": 0.638,
+   "words_per_s": 4.57,
+   "wer_whisper_small": 0.118
+  },
+  {
+   "id": "S11",
+   "cat": "pauses",
+   "audio_s": 7.08,
+   "gen_s": 4.93,
+   "rtf": 0.696,
+   "words_per_s": 4.38,
+   "wer_whisper_small": 0.032
+  },
+  {
+   "id": "S12",
+   "cat": "question_intonation",
+   "audio_s": 3.24,
+   "gen_s": 2.25,
+   "rtf": 0.694,
+   "words_per_s": 4.94,
+   "wer_whisper_small": 0.062
+  },
+  {
+   "id": "S13",
+   "cat": "stability_long",
+   "audio_s": 15.9,
+   "gen_s": 11.87,
+   "rtf": 0.746,
+   "words_per_s": 4.53,
+   "wer_whisper_small": 0.167
+  },
+  {
+   "id": "S14",
+   "cat": "stability_long",
+   "audio_s": 13.55,
+   "gen_s": 9.63,
+   "rtf": 0.71,
+   "words_per_s": 4.65,
+   "wer_whisper_small": 0.048
+  },
+  {
+   "id": "S15",
+   "cat": "av_sync",
+   "audio_s": 4.2,
+   "gen_s": 3.11,
+   "rtf": 0.741,
+   "words_per_s": 4.76,
+   "wer_whisper_small": 0.3
+  },
+  {
+   "id": "S16",
+   "cat": "speed",
+   "audio_s": 4.68,
+   "gen_s": 3.09,
+   "rtf": 0.661,
+   "words_per_s": 5.13,
+   "wer_whisper_small": 0.0
+  }
+ ],
+ "ivoice": "SKIPPED: adapter missing (no assumption made about this engine)"
+}

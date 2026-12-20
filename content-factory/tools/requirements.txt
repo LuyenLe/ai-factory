@@ -1,0 +1,6 @@
+pillow
+vieneu
+tokenizers<0.23
+piper-tts
+faster-whisper
+# English voice for [[...]] runs (not committed, 63 MB): rhasspy/piper-voices en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx(+.json); model card says public domain (Lessac voice rejected: research-only licence)
