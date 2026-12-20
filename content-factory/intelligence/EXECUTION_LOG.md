@@ -42,3 +42,18 @@ Không đăng, không affiliate, không trả phí, không đổi ngách, không
 | Hình ảnh (`VISUAL_REVIEW.md`, `tools/visual_lab_v2.py`) | 3 mẫu v2; sửa 2 lỗi chữ tràn |
 | Gói duyệt (`CEO_REVIEW_PACKAGE.md`) + cập nhật trang artifact (riêng tư) | xong |
 | Đính chính | "6 video đã dựng" thực tế = 2 video + 2 album + 2 bài chữ |
+
+---
+## Đợt 3 — Keyword Intelligence & Content Demand Research (20/12/2026)
+| Việc | Kết quả |
+|---|---|
+| Truy cập dữ liệu từ khóa | Google Trends, gợi ý tìm kiếm Google/YouTube, Reddit: máy chủ bị chặn; yêu cầu mở quyền **không được duyệt** (không hỏi lại). Chuyển sang WebSearch (16 truy vấn, tiếng Việt) |
+| Dữ liệu thu được | tín hiệu phía cung + câu hỏi diễn đàn + báo cáo Google 2025 qua báo; **không có lượt tìm kiếm, độ khó, % xu hướng** |
+| Cụm từ khóa | 60 cụm (20/ngách), 13 bậc A, 23 bậc B, 21 bậc C, 3 bậc X |
+| Audit backlog | VALIDATED 27, PROMISING 22, WEAK 41 (phần lớn là chưa tìm); 13 cụm GAP |
+| Top 15 + 1 dự phòng | 3 hook, hình mở đầu, outline, CTA mỗi bài |
+| Tài liệu | 12 tệp theo yêu cầu (xem README) |
+| Công cụ | `tools/keyword_build.py`, `tools/keyword_docs.py`, test mới (11 test đạt) |
+| Kiểm trực tiếp | phiên âm cap/cat/can lấy từ Cambridge (đã mở); USDA/British Council vẫn không mở được |
+| Chưa làm | đọc bình luận video, số liệu đối thủ, Google Trends, mở toàn trang các nguồn tìm kiếm |
+| Gói duyệt trước đó | Creative validation (đợt 2) đã commit `602e930`; trang artifact đã cập nhật (riêng tư) |

@@ -29,4 +29,16 @@ class T(unittest.TestCase):
         p.write("topic_id,platform,hook_variant,reach,views,three_s_views,avg_watch_s,duration_s,comments,shares,saves,follows\nN10-001,SYNTH,A,900,800,500,9,25,1,30,40,3\n"); p.close()
         out = run("experiment_report.py", p.name).stdout
         self.assertIn("NOT ENOUGH DATA", out); self.assertNotIn("CANDIDATE TĂNG", out)
+
+class KeywordData(unittest.TestCase):
+    def test_clusters_complete(self):
+        import keyword_build as K, csv, os
+        R = K.rows(); self.assertEqual(len(R), 60)
+        self.assertEqual(round(sum(K.W.values()), 6), 1.0)
+        ids = {b for r in R for b in r["bl"]}
+        bl = {r["topic_id"] for r in csv.DictReader(open(os.path.join(K.ROOT, "content/backlog.csv"), encoding="utf8"))}
+        self.assertEqual(ids, bl)
+        for r in R:
+            self.assertLessEqual(r["D"], 4); self.assertLessEqual(r["T"], 3)
+            if r["tier"] in "CX": self.assertFalse(r["worth"])
 if __name__ == "__main__": unittest.main()
