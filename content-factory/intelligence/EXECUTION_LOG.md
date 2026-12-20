@@ -30,3 +30,15 @@ Số liệu đối thủ thật; iVoice; nghe thử giọng; viXTTS/F5 (cần GP
 
 ## Không làm (theo ràng buộc)
 Không đăng, không affiliate, không trả phí, không đổi ngách, không merge PR, không xóa dữ liệu, không nhân bản giọng.
+
+---
+## Đợt 2 — Creative Validation & CEO Review Package (20/12/2026)
+| Việc | Kết quả |
+|---|---|
+| Gói giọng (`VOICE_REVIEW_PACKAGE.md`, `tts/voice_review_manifest.json`) | V1–V9 cùng câu, E1–E4 cùng câu (kiểm bằng nhận dạng giọng nói), T0–T6; 20 tệp, không phải 18 |
+| Kiểm nguồn trực tiếp | mở được Consumer Reports, KitchenAid, CHOICE (N03-004 ✓); USDA 403 (N03-027 ✗); British Council/EnglishClub không mở được (N10-007 ✗) |
+| Đã xin thêm quyền mạng (CEO duyệt trên thẻ) | www.fsis.usda.gov, www.consumerreports.org, producthelp.kitchenaid.com, www.choice.com.au, learnenglish.britishcouncil.org |
+| Rà soát 10 bài, đề xuất hook (`FIRST10_REVIEW.md`, `FIRST10_DIFFERENTIATION.md`) | bản gốc giữ nguyên; phát hiện nhãn nội bộ in trên ảnh album |
+| Hình ảnh (`VISUAL_REVIEW.md`, `tools/visual_lab_v2.py`) | 3 mẫu v2; sửa 2 lỗi chữ tràn |
+| Gói duyệt (`CEO_REVIEW_PACKAGE.md`) + cập nhật trang artifact (riêng tư) | xong |
+| Đính chính | "6 video đã dựng" thực tế = 2 video + 2 album + 2 bài chữ |
