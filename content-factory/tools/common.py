@@ -18,16 +18,23 @@ def draw_card(size, title, body_lines, footer, bg="#14304a", accent="#f2b84b"):
     from PIL import Image, ImageDraw, ImageFont
     w, h = size; fb, fr = font_paths(); im = Image.new("RGB", size, bg); d = ImageDraw.Draw(im)
     tf = ImageFont.truetype(fb, 78); bf = ImageFont.truetype(fr, 54); ff = ImageFont.truetype(fr, 28)
-    tl = textwrap.wrap(title, 20); bl = [textwrap.wrap(x, 30) or [""] for x in body_lines]
+    # Wrap the title by measured pixel width: a character count lets wide Vietnamese titles run past the edge.
+    maxw = w - 160; tl = []
+    for word in title.split():
+        if tl and tf.getlength(tl[-1] + " " + word) <= maxw: tl[-1] += " " + word
+        else: tl.append(word)
+    bl = [textwrap.wrap(x, 30) or [""] for x in body_lines]
     th = len(tl)*100; bh = sum(len(x)*72+30 for x in bl); total = th + (40 if bl else 0) + bh
     top, bottom = 140, h-170; y = top + max(0, (bottom-top-total)//2)
-    over = y + total > bottom
+    fl = textwrap.wrap(footer, 62)
+    over = (y + total > bottom or len(fl) > 5 or any(tf.getlength(l) > maxw for l in tl)
+            or any(bf.getlength(l) > maxw for x in bl for l in x))
     d.rectangle([80, y-36, 80+120, y-26], fill=accent)
     for l in tl: d.text((80, y), l, font=tf, fill="#ffffff"); y += 100
     y += 40 if bl else 0
     for x in bl:
         for l in x: d.text((80, y), l, font=bf, fill="#ffffff"); y += 72
         y += 30
-    fy = h-130
-    for l in textwrap.wrap(footer, 62)[:3]: d.text((80, fy), l, font=ff, fill="#c9d3dd"); fy += 36
+    fy = h-130 - 36*max(0, len(fl)-3)  # a longer footer grows upward; nothing is cut silently
+    for l in fl[:5]: d.text((80, fy), l, font=ff, fill="#c9d3dd"); fy += 36
     return im, over
