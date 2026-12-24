@@ -89,7 +89,7 @@ Mặc định sẽ dùng nếu CEO không nói khác (đề xuất mới, không
 
 ## 8. Exact checkpoint for the next session
 
-- **Trạng thái:** trước bước Ingest, chờ dữ liệu nguồn.
+- **Trạng thái:** trước bước Ingest. Đã chọn 3 video ứng viên trên Bilibili (`SOURCE_CANDIDATES.md`), chưa tải; chờ tác giả cho phép và file gốc.
 - **Nhánh:** `claude/optimistic-mendel-p4udtb` của `ai-factory`; file `ai-remix-factory/RECOVERY_REPORT.md`.
 - **Không cần tìm lại** các nguồn ở bảng "Đã kiểm". Chỉ kiểm tiếp bảng "Chưa kiểm tra được" nếu có quyền.
 - **Việc đầu tiên khi có 3 video:** chạy `ffprobe` từng file, ghi độ dài, kích thước, tiếng; rồi tìm điểm cắt và lập danh sách kiểu tóc có mốc thời gian.
