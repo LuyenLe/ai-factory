@@ -1,0 +1,29 @@
+{
+ "sources": {
+  "A": {"file": "MuchAdoA1950.mp4", "title": "Much Ado About Hair-Dos (thập niên 1950)", "author": "Universal-International News", "license": "Public Domain", "url": "https://archive.org/details/MuchAdoA1950"},
+  "B": {"file": "HairDres1950.mp4", "title": "Hair Dress Through the Ages (khoảng 1950)", "author": "Almanac Films", "license": "Public Domain", "url": "https://archive.org/details/HairDres1950"},
+  "C": {"file": "Barbers1959.mp4", "title": "Barbers (1959-1960)", "author": "Norwood Studios, AFL-CIO", "license": "Public Domain", "url": "https://archive.org/details/Barbers1959"}
+ },
+ "styles": {
+  "A1": {"src": "A", "start": 4.5, "end": 9.0, "label": "Xoăn ngắn bồng", "crop": "400:480:180:0"},
+  "A2": {"src": "A", "start": 18.9, "end": 23.1, "label": "Kiểu Vẹt (Parakeet)", "crop": "400:480:130:0"},
+  "A3": {"src": "A", "start": 26.3, "end": 30.8, "label": "Kiểu Số 9 đính ngọc", "crop": "400:480:150:0"},
+  "A4": {"src": "A", "start": 39.0, "end": 43.5, "label": "Xoăn đốm da báo", "crop": "400:480:90:0"},
+  "A5": {"src": "A", "start": 50.3, "end": 54.8, "label": "Vuốt cánh (Swept-Wing)", "crop": "400:480:50:0"},
+  "B1": {"src": "B", "start": 140.0, "end": 144.5, "label": "Tóc dài Ai Cập", "crop": "386:464:100:8"},
+  "B2": {"src": "B", "start": 208.5, "end": 213.0, "label": "Búi Hy Lạp, băng đô", "crop": "386:464:130:8"},
+  "B3": {"src": "B", "start": 220.0, "end": 224.3, "label": "Búi Hy Lạp quấn khăn", "crop": "520:464:16:8"},
+  "B4": {"src": "B", "start": 263.3, "end": 267.8, "label": "Búi cao La Mã cài trâm", "crop": "480:464:90:8"},
+  "B5": {"src": "B", "start": 470.5, "end": 475.0, "label": "Búi thấp bọc lưới", "crop": "480:464:70:8"},
+  "C1": {"src": "C", "start": 263.5, "end": 268.0, "label": "Nam rẽ ngôi cổ điển", "crop": "400:480:150:0"},
+  "C2": {"src": "C", "start": 395.0, "end": 399.5, "label": "Bob ngắn uốn lọn", "crop": "400:480:110:0"},
+  "C3": {"src": "C", "start": 638.0, "end": 641.1, "label": "Pixie xoăn", "crop": "400:480:220:0"},
+  "C4": {"src": "C", "start": 697.0, "end": 701.5, "label": "Uốn sóng, lọn gáy", "crop": "400:480:190:0"},
+  "C5": {"src": "C", "start": 706.5, "end": 711.0, "label": "Phồng cao kẹp lọn", "crop": "480:480:110:0"}
+ },
+ "outputs": [
+  {"name": "remix_01", "title": "5 kiểu tóc cổ điển · Phần 1", "styles": ["A3", "B2", "C3", "A5", "B4"]},
+  {"name": "remix_02", "title": "5 kiểu tóc cổ điển · Phần 2", "styles": ["B1", "A2", "C5", "B5", "C2"]},
+  {"name": "remix_03", "title": "5 kiểu tóc cổ điển · Phần 3", "styles": ["A4", "C4", "B3", "A1", "C1"]}
+ ]
+}

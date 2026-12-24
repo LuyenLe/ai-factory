@@ -2,6 +2,8 @@
 
 Ngày kiểm tra: 24/12/2026. Nơi chạy: phiên cloud, không nối với máy tính của CEO.
 
+> **Cập nhật cuối ngày 24/12:** đã dựng 3 video thử từ 3 phim Public Domain, xem `data/projects/pilot_001/README.md`. Các mục 1–7 bên dưới là kết quả truy tìm trước khi dựng.
+
 **Kết luận:** không tìm thấy dữ liệu hay kết quả chạy nào của dự án ở những nơi đã kiểm. Chưa có video đầu ra. Chưa thể dựng vì thiếu 3 video nguồn. Một số nơi chưa kiểm tra được (mục 2), nên chưa thể kết luận dự án chưa từng tồn tại.
 
 ## 1. Project location
@@ -89,8 +91,8 @@ Mặc định sẽ dùng nếu CEO không nói khác (đề xuất mới, không
 
 ## 8. Exact checkpoint for the next session
 
-- **Trạng thái:** trước bước Ingest. Đã chọn 3 video ứng viên trên Bilibili (`SOURCE_CANDIDATES.md`), chưa tải; chờ tác giả cho phép và file gốc.
-- **Nhánh:** `claude/optimistic-mendel-p4udtb` của `ai-factory`; file `ai-remix-factory/RECOVERY_REPORT.md`.
-- **Không cần tìm lại** các nguồn ở bảng "Đã kiểm". Chỉ kiểm tiếp bảng "Chưa kiểm tra được" nếu có quyền.
-- **Việc đầu tiên khi có 3 video:** chạy `ffprobe` từng file, ghi độ dài, kích thước, tiếng; rồi tìm điểm cắt và lập danh sách kiểu tóc có mốc thời gian.
-- **Chỉ ghi DONE cho Render** khi có đủ 3 file `.mp4` mở được, kèm ảnh chụp khung hình.
+- **Trạng thái:** bản thử đã DONE đủ 5 bước với nguồn thay thế; `remix.py qa` PASS 3/3. Chờ CEO đánh giá.
+- **Bản video Trung Quốc:** chưa bắt đầu dựng. Ba ứng viên ở `SOURCE_CANDIDATES.md`, chưa tải; chờ tác giả cho phép và file gốc.
+- **Nhánh:** `claude/optimistic-mendel-p4udtb` của `ai-factory`.
+- **Khi có file mới:** `remix.py probe`, `sheet`, `cuts` để tìm mốc; viết `plan.json` mới; `render`; `qa`.
+- **Không cần tìm lại** các nguồn ở bảng "Đã kiểm".
