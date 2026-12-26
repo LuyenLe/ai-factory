@@ -77,6 +77,10 @@ Lộ trình:
    - Dự án chuyên sâu: đánh giá trọn vẹn một ứng dụng giả lập và nộp báo cáo; kèm hướng dẫn tự dựng OWASP Juice Shop/WebGoat trên máy để luyện tiếp
 8. Dự án cuối: một hệ thống có lỗi cài sẵn (cả lỗi chức năng và lỗi ATTT), người học tìm bằng API + UI + SQL rồi đưa test vào CI
 
+9. Luyện phỏng vấn QA: nội dung gốc ở `apps/qa-lab/content/phong-van-qa.md` (49 câu, có cách trả lời).
+   Trong app: lọc theo chủ đề và mức, tự trả lời trước rồi mới mở đáp án, tự chấm theo ý chính, ôn lại câu còn yếu, phỏng vấn thử có bấm giờ, chỗ lưu câu chuyện thật của người học. Mỗi câu kỹ thuật dẫn về bài học tương ứng.
+   Bổ sung khi còn thời gian: bản tiếng Anh cho các câu hay gặp; câu phỏng vấn QA bằng tiếng Trung đặt ở chủ đề 2 của app tiếng Trung.
+
 Mỗi bài: ví dụ mẫu có giải thích → bài có khung sẵn → bài tự làm, có chấm và gợi ý theo lỗi.
 Kèm bộ dự án mẫu tải về (`apps/qa-lab/starter/`) có test Playwright chạy thật và workflow CI mẫu.
 
@@ -85,14 +89,14 @@ Mỗi lỗi ATTT dạy đủ ba việc: nhận ra, chứng minh ở mức tối 
 
 Hai chặng hiển thị tách riêng trong app, có tiến độ riêng; 7B bị khóa thì vẫn xem được mục lục và điều kiện mở. Dự án cuối (phần 8) chỉ cần kiến thức 7A.
 
-Đủ để giao khi: cả 8 phần (gồm 7A và 7B) có bài học và bài tập chấm được; mọi đáp án mẫu được chạy và đạt;
+Đủ để giao khi: cả 9 phần (gồm 7A và 7B) có bài học và bài tập chấm được; mọi đáp án mẫu được chạy và đạt;
 đáp án sai điển hình bị bắt; dự án mẫu cài và chạy được từ đầu.
 
 ## Thứ tự làm
 
 1. Mỗi app một lát cắt trọn vẹn (một bài hoàn chỉnh chạy trên link), kiểm trên trình duyệt ở cỡ điện thoại và máy tính.
 2. Mở rộng nội dung, xen kẽ hai app để không app nào bị bỏ dở.
-   Với ATTT: xong 7A và các phần 1–6, 8 rồi mới làm 7B. Nếu thiếu thời gian thì 7B ghi rõ là chưa xong, không làm qua loa.
+   Với ATTT: xong 7A và các phần 1–6, 8, 9 rồi mới làm 7B. Nếu thiếu thời gian thì 7B ghi rõ là chưa xong, không làm qua loa.
 3. Kiểm nội dung, kiểm trên trình duyệt, sửa lỗi, hoàn thiện giao diện.
 4. Báo cáo cuối.
 
