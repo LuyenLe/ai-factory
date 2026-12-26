@@ -1,0 +1,80 @@
+#T 8 | Nhắn tin và email | Viết tin nhắn công việc ngắn, rõ, đúng phép
+## 8.1 | Nhắn tin trên WeChat và DingTalk | Gửi tin nhắn công việc rõ ràng
+~ Bạn nhắn tin cho đồng nghiệp Lâm qua WeChat.
+小阮: 小林，在吗？想请你帮个忙。 = Lâm ơi, có đó không? Mình muốn nhờ bạn một việc.
+小林: 在的，你说。 = Mình đây, bạn nói đi.
+小阮: 麻烦把上周的会议记录发我一下。 = Phiền bạn gửi mình biên bản họp tuần trước.
+小林: 稍等，我找一下。 = Đợi chút, mình tìm đã.
+小林: 已发送，请查收。 = Đã gửi, bạn kiểm tra nhé.
+小阮: 收到，谢谢！ = Nhận được rồi, cảm ơn!
++ 微信 ^ vi tín = WeChat
++ 钉钉 ^ đinh đinh = DingTalk ; phần mềm chấm công, nhắn tin công việc rất phổ biến
++ 稍等 ^ sảo đẳng = đợi một chút
++ 发送 ^ phát tống = gửi đi
++ 查收 ^ tra thu = kiểm tra và nhận
++ 收到 ^ thu đáo = đã nhận được
++ 文件 ^ văn kiện = tài liệu, tệp
++ 附件 ^ phụ kiện = tệp đính kèm
+* 收到: câu trả lời chuẩn khi nhận chỉ thị trong nhóm chat, nghĩa là "đã nhận được và đã hiểu". Không trả lời gì dễ bị hiểu là chưa đọc. || 收到，我马上处理。 = Đã nhận, tôi xử lý ngay.
+* Nói việc ngay trong tin đầu: chỉ nhắn 在吗？ rồi chờ sẽ làm mất thời gian của người bận. || 李姐，请问这份表格今天要交吗？ = Chị Lý ơi, cho em hỏi bảng này hôm nay phải nộp ạ?
+? Sếp nhắn trong nhóm: 明天九点开会，请大家准时参加. Bạn trả lời: :: *收到 = Đúng chuẩn. Ngắn gọn, mọi người đều làm vậy. :: 哈哈 = Không phù hợp với thông báo của sếp. :: Không trả lời, vì sếp không hỏi mình = Nên trả lời 收到 để sếp biết bạn đã đọc.
+? Bạn cần gửi tệp cho khách. Tin nhắn nào tốt nhất? :: *您好，报价单已发送，请查收。有问题请随时联系我。 = Tốt: chào, nói gửi gì, nhờ kiểm tra, để ngỏ liên hệ. :: 看文件。 = Cộc như ra lệnh. :: Chỉ gửi tệp, không viết gì = Khách không biết đó là tệp gì, có gấp không.
+! Biểu tượng mặt cười mỉm (微笑) trên WeChat thường bị hiểu là mỉa mai hoặc lạnh nhạt. Muốn thân thiện, dùng biểu tượng cười tươi, hoặc chữ 好的, 谢谢.
+## 8.2 | Gõ tiếng Trung bằng pinyin | Gõ đúng chữ mình muốn khi nhắn tin
+~ Bạn nhờ đồng nghiệp chỉ cách gõ chữ cho nhanh.
+小阮: 小林，你打字怎么这么快？ = Lâm ơi, sao bạn gõ chữ nhanh thế?
+小林: 我用拼音输入法，打词组比打单字快。 = Mình dùng bộ gõ pinyin, gõ cả cụm nhanh hơn gõ từng chữ.
+小阮: “女”字怎么打？我找不到。 = Chữ "nữ" gõ thế nào? Mình tìm không ra.
+小林: 用字母V代替，打“nv”就行。 = Dùng chữ V thay thế, gõ "nv" là được.
+小阮: 原来是这样！ = Hóa ra là thế!
+小林: 发出去以前再看一遍，别选错字。 = Trước khi gửi xem lại một lần, đừng chọn nhầm chữ.
++ 打字 ^ đả tự = gõ chữ
++ 拼音 ^ bính âm = pinyin
++ 输入法 ^ thâu nhập pháp = bộ gõ
++ 词组 ^ từ tổ = cụm từ
++ 字母 ^ tự mẫu = chữ cái
++ 代替 ^ đại thế = thay thế
++ 原来 ^ nguyên lai = hóa ra
++ 选 ^ tuyển = chọn
+* Gõ cả cụm: gõ liền "huiyi" để ra 会议, đừng gõ từng chữ. Bộ gõ đoán theo cụm nên chính xác hơn. || 会议 = cuộc họp || 回忆 = hồi ức
+* ü gõ bằng v: nv ra 女, lv ra 绿. Sau j, q, x, y thì gõ u bình thường: qu ra 去. || 绿色 = màu xanh lá || 旅行 = du lịch
+* A 比 B + tính từ: A hơn B. || 今天比昨天忙。 = Hôm nay bận hơn hôm qua.
+? Bạn gõ "shouji" và thấy 手机, 收集, 手记. Muốn nói "điện thoại" thì chọn: :: *手机 = Đúng: 手 (tay) cộng 机 (máy) là điện thoại di động. :: 收集 = Nghĩa là thu thập. :: 手记 = Nghĩa là ghi chép tay.
+? Muốn gõ chữ 旅 (lǚ) trong 旅行, bạn gõ: :: *lvxing = Đúng: v thay cho ü. :: luxing = Sẽ ra 履行 hoặc 路… tùy bộ gõ, vì lu và lü là hai âm khác nhau. :: lyxing = Bộ gõ không nhận cách này trên đa số máy.
+! Trên điện thoại, cài thêm bàn phím "Pinyin giản thể" có sẵn trong cài đặt của iPhone và Android, không cần tải ứng dụng khác.
+## 8.3 | Viết email ngắn | Viết một email công việc đủ phần, đúng giọng
+~ Bạn đọc to email mình viết cho chị Lý góp ý.
+小阮: 尊敬的张经理：您好！ = Kính gửi giám đốc Trương: Xin chào anh!
+小阮: 附件是我们的报价单，请您查看。 = Đính kèm là bảng báo giá của chúng tôi, mời anh xem.
+小阮: 如果有任何问题，请随时与我联系。 = Nếu có bất kỳ vấn đề gì, xin liên hệ với tôi bất cứ lúc nào.
+小阮: 期待您的回复。祝工作顺利！ = Mong nhận được hồi âm của anh. Chúc công việc thuận lợi!
+李静: 写得很好。主题要写清楚，比如“关于三月订单的报价”。 = Viết tốt lắm. Tiêu đề phải viết rõ, ví dụ "Về báo giá đơn hàng tháng ba".
+小阮: 好的，我加上主题再发。 = Vâng, em thêm tiêu đề rồi gửi.
++ 尊敬的 ^ tôn kính đích = kính gửi, kính thưa
++ 报价单 ^ báo giá đơn = bảng báo giá
++ 查看 ^ tra khán = xem, kiểm tra
++ 任何 ^ nhậm hà = bất kỳ
++ 与 ^ dữ = với, và (văn viết) ; khẩu ngữ dùng 跟, 和
++ 期待 ^ kỳ đãi = mong đợi
++ 回复 ^ hồi phục = trả lời, hồi âm
++ 顺利 ^ thuận lợi = thuận lợi
++ 主题 ^ chủ đề = tiêu đề, chủ đề
++ 订单 ^ đính đơn = đơn hàng
+* Khung email bốn phần: xưng hô → việc chính → đề nghị phản hồi → lời chúc. Phần việc chính chỉ nên hai đến ba câu. || 祝商祺！ = Chúc kinh doanh thuận lợi! (kết thư thương mại)
+* 关于…: "về việc…", dùng cho tiêu đề email và mở đầu chủ đề. || 关于明天的会议 = Về cuộc họp ngày mai
+? Kết email cho khách hàng, câu nào hợp nhất? :: *祝工作顺利！ = Đúng. An toàn trong mọi email công việc. :: 拜拜！ = Quá suồng sã. :: 我爱你们！ = Không dùng trong công việc.
+? Tiêu đề email nào tốt nhất? :: *关于五月订单交货时间的确认 = Tốt: đọc là biết việc gì, đơn nào. :: 你好 = Không nói được nội dung, dễ bị bỏ qua. :: 重要！！！ = Gây chú ý nhưng không cho biết việc gì.
+! Email và tin nhắn gửi khách nên nhờ đồng nghiệp người Trung xem giúp vài lần đầu. Hãy lưu lại các câu đã được sửa để dùng lại.
+$ Nhắn tin xử lý một yêu cầu | Trả lời khách qua WeChat nhanh và rõ
+> 客户: 您好，我们的订单什么时候发货？ = Chào bạn, đơn hàng của chúng tôi khi nào xuất?
+- * 您好，请告诉我订单号，我马上查。 = Chào anh, cho tôi xin mã đơn hàng, tôi kiểm tra ngay. -> Xin đúng thông tin cần để tra cứu.
+- ~ 稍等。 = Đợi chút. -> Được nhưng nên nói bạn đang làm gì, để khách không sốt ruột.
+- x 不知道。 = Không biết. -> Không bao giờ trả lời khách như vậy. Hãy nói 我帮您查一下.
+> 客户: 订单号是A203。 = Mã đơn là A203.
+- * 查到了，明天下午发货，预计三天到。 = Tra được rồi, chiều mai xuất hàng, dự kiến ba ngày đến. -> Đủ hai điều khách cần: ngày xuất và ngày đến.
+- ~ 明天。 = Ngày mai. -> Thiếu ngày đến, khách sẽ hỏi tiếp.
+- x 已经很快了。 = Thế là nhanh lắm rồi. -> Nghe như cãi lại khách.
+> 客户: 好的，谢谢！ = Vâng, cảm ơn!
+- * 不客气，发货以后我把物流单号发给您。 = Không có gì, xuất hàng xong tôi gửi mã vận đơn cho anh. -> Chủ động thêm một bước, khách rất hài lòng.
+- ~ 不客气。 = Không có gì. -> Lịch sự, đủ dùng.
+- x 嗯。 = Ừ. -> 嗯 một mình nghe lạnh nhạt, nhất là trong tin nhắn cho khách.

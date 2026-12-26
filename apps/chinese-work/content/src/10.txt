@@ -1,0 +1,88 @@
+#T 10 | Nhà xưởng, kho và chất lượng | Làm việc với hàng hóa, máy móc và nhà cung cấp
+## 10.1 | Trên dây chuyền sản xuất | Hiểu chỉ dẫn và nói về sản lượng
+~ Bạn đi cùng tổ trưởng trong ca sáng.
+张工: 进车间要穿工作服，戴安全帽。 = Vào xưởng phải mặc đồ bảo hộ, đội mũ an toàn.
+小阮: 好的，手套也要戴吗？ = Vâng, găng tay cũng phải đeo ạ?
+张工: 要。今天的产量目标是两千件。 = Phải. Mục tiêu sản lượng hôm nay là 2.000 chiếc.
+小阮: 现在做了多少？ = Bây giờ làm được bao nhiêu rồi?
+张工: 八百件，有点儿慢，二号线缺材料。 = 800 chiếc, hơi chậm, chuyền số hai thiếu nguyên liệu.
+小阮: 我去仓库催一下。 = Em ra kho giục một chút.
+张工: 好，让他们快点儿送过来。 = Được, bảo họ mang sang nhanh lên.
++ 车间 ^ xa gian = phân xưởng
++ 工作服 ^ công tác phục = quần áo lao động
++ 戴 ^ đái = đội, đeo ; 穿 dùng cho quần áo, giày
++ 安全帽 ^ an toàn mạo = mũ bảo hộ
++ 手套 ^ thủ sáo = găng tay
++ 产量 ^ sản lượng = sản lượng
++ 目标 ^ mục tiêu = mục tiêu
++ 材料 ^ tài liệu = nguyên vật liệu ; bẫy: đọc là "tài liệu" nhưng nghĩa chính là vật liệu
++ 仓库 ^ thương khố = nhà kho
++ 催 ^ thôi = giục
+* 穿 và 戴: 穿 cho quần áo, giày; 戴 cho mũ, găng, kính, khẩu trang. || 穿鞋 = đi giày || 戴口罩 = đeo khẩu trang
+* 让 + người + động từ: bảo, để ai làm gì. || 经理让我来拿文件。 = Giám đốc bảo tôi đến lấy tài liệu.
+? Biển ghi 必须戴安全帽. Bạn phải: :: *Đội mũ bảo hộ = Đúng. 必须 là bắt buộc. :: Không được đội mũ = Cấm là 禁止 hoặc 不许. :: Có thể đội mũ nếu muốn = 必须 là bắt buộc, không phải tùy ý.
+? Tổ trưởng nói 缺人. Nghĩa là: :: *Thiếu người = Đúng: 缺 là thiếu. :: Người có khuyết điểm = Khuyết điểm là 缺点. :: Thừa người = Ngược nghĩa.
+! 材料 đọc theo Hán Việt là "tài liệu" nhưng trong xưởng nghĩa là nguyên vật liệu. Tài liệu giấy tờ là 资料 hoặc 文件.
+## 10.2 | Kiểm tra chất lượng | Mô tả lỗi hàng và yêu cầu xử lý
+~ Bạn phát hiện lỗi trong lô hàng mới.
+小阮: 张工，这批货有质量问题。 = Anh Trương, lô hàng này có vấn đề chất lượng.
+张工: 什么问题？ = Vấn đề gì?
+小阮: 有的表面有划痕，有的尺寸不对。 = Cái thì bề mặt có vết xước, cái thì sai kích thước.
+张工: 不良率是多少？ = Tỷ lệ lỗi bao nhiêu?
+小阮: 抽查了一百件，有八件不合格。 = Kiểm ngẫu nhiên 100 chiếc, có 8 chiếc không đạt.
+张工: 太高了，标准是百分之二。先停下来，全部检查。 = Cao quá, tiêu chuẩn là 2%. Dừng lại đã, kiểm toàn bộ.
+小阮: 不合格的要返工还是报废？ = Hàng không đạt thì làm lại hay hủy ạ?
+张工: 划痕的返工，尺寸不对的报废。 = Xước thì làm lại, sai kích thước thì hủy.
++ 批 ^ phê = lô (hàng)
++ 质量 ^ chất lượng = chất lượng
++ 表面 ^ biểu diện = bề mặt
++ 划痕 ^ hoa ngân = vết xước
++ 尺寸 ^ xích thốn = kích thước
++ 不良率 ^ bất lương suất = tỷ lệ lỗi
++ 抽查 ^ trừu tra = kiểm ngẫu nhiên
++ 合格 ^ hợp cách = đạt chuẩn ; 不合格 là không đạt
++ 标准 ^ tiêu chuẩn = tiêu chuẩn
++ 返工 ^ phản công = làm lại
++ 报废 ^ báo phế = hủy, thanh lý
+* 有的…有的…: cái thì… cái thì…. || 有的大，有的小。 = Cái to, cái nhỏ.
+* Báo lỗi hàng đủ bốn ý: lô nào, lỗi gì, bao nhiêu trên tổng số, đề nghị gì. || 这批货抽查一百件，八件有划痕，建议返工。 = Lô này kiểm 100 chiếc, 8 chiếc bị xước, đề nghị làm lại.
+? Kiểm 200 chiếc, 6 chiếc lỗi. Tỷ lệ lỗi là: :: *百分之三 = Đúng: 6 chia 200 là 3%. :: 百分之六 = Đây là số chiếc lỗi, chưa chia cho tổng. :: 三分之一 = Đây là một phần ba.
+? Dây chuyền báo 不良率百分之五，标准是百分之二. Bạn nên: :: *停线检查，并通知负责人 = Đúng: dừng chuyền kiểm tra và báo người phụ trách. :: 继续生产 = Tiếp tục sẽ tạo thêm hàng lỗi. :: 改标准 = Tự sửa tiêu chuẩn để qua là vi phạm nghiêm trọng.
+! Chụp ảnh lỗi kèm thước đo và nhãn lô. Một bức ảnh giúp bạn vượt qua rào cản ngôn ngữ tốt hơn mười câu mô tả.
+## 10.3 | Kho hàng và giao hàng | Kiểm đếm, xuất nhập và xử lý giao thiếu
+~ Xe giao hàng của nhà cung cấp vừa đến.
+小阮: 你好，请把送货单给我看一下。 = Chào anh, cho tôi xem phiếu giao hàng.
+司机: 给你，一共六十箱。 = Đây, tổng cộng 60 thùng.
+小阮: 我们先点数再签字。 = Chúng tôi đếm trước rồi mới ký.
+小阮: 数量不对，只有五十八箱，少了两箱。 = Số lượng không đúng, chỉ có 58 thùng, thiếu hai thùng.
+司机: 可能是装车的时候漏了。 = Có thể lúc xếp lên xe bị sót.
+小阮: 请你在送货单上写明实际数量。 = Nhờ anh ghi rõ số lượng thực tế trên phiếu giao hàng.
+司机: 好的，剩下的明天补送。 = Được, phần còn lại mai giao bù.
++ 送货单 ^ tống hóa đơn = phiếu giao hàng
++ 点数 ^ điểm số = đếm, kiểm đếm
++ 数量 ^ số lượng = số lượng
++ 只有 ^ chỉ hữu = chỉ có
++ 少 ^ thiểu = thiếu, ít
++ 装车 ^ trang xa = xếp hàng lên xe
++ 实际 ^ thực tế = thực tế
++ 入库 ^ nhập khố = nhập kho
++ 出库 ^ xuất khố = xuất kho
++ 库存 ^ khố tồn = hàng tồn kho
+* 多了/少了 + số lượng: thừa hoặc thiếu bao nhiêu. || 多了一箱 = thừa một thùng || 少了五个 = thiếu năm cái
+* 在…上写明: ghi rõ trên giấy tờ. Dùng khi cần bằng chứng. || 请在单子上写明原因。 = Xin ghi rõ lý do trên phiếu.
+? Tài xế giục 快签字吧, bạn chưa đếm. Bạn nói: :: *不好意思，我们要先点数。 = Đúng: ký là xác nhận đã nhận đủ. :: 好的，签了。 = Nếu thiếu hàng, bạn đã ký nhận đủ rồi. :: 你急什么！ = Nóng nảy không cần thiết.
+? 库存不多了 nghĩa là: :: *Hàng tồn kho không còn nhiều = Đúng. Nên báo để đặt thêm hàng. :: Kho không nhiều = 库存 là hàng trong kho, không phải số nhà kho. :: Hàng về rất nhiều = Ngược nghĩa.
+! Ba việc theo đúng thứ tự khi nhận hàng: 点数 (đếm) → 检查外箱 (xem thùng ngoài) → 签字 (ký). Đảo thứ tự là tự nhận rủi ro.
+$ Lô hàng lỗi từ nhà cung cấp | Báo lỗi, đòi xử lý và chốt thời hạn
+> 供应商: 您好，听说这批货有问题？ = Chào anh, nghe nói lô hàng này có vấn đề?
+- * 对，抽查一百件，有十件不合格，照片已经发给您了。 = Đúng, kiểm 100 chiếc có 10 chiếc không đạt, ảnh tôi đã gửi anh rồi. -> Số liệu cộng ảnh, rất khó chối.
+- ~ 对，质量很差。 = Đúng, chất lượng rất kém. -> Cảm tính. Cần con số.
+- x 你们公司是骗子！ = Công ty các anh lừa đảo! -> Làm hỏng quan hệ và không giải quyết được gì.
+> 供应商: 可能是运输的时候碰坏的。 = Có thể bị va hỏng lúc vận chuyển.
+- * 外箱没有损坏，是尺寸不对，应该是生产的问题。 = Thùng ngoài không hỏng, mà là sai kích thước, chắc là vấn đề sản xuất. -> Dùng bằng chứng để bác bỏ một cách bình tĩnh.
+- ~ 我们一起看一下照片吧。 = Mình cùng xem ảnh nhé. -> Cách hạ nhiệt tốt, nhưng nên nêu luôn điểm then chốt.
+- x 我不听。 = Tôi không nghe. -> Đóng cửa trao đổi.
+> 供应商: 好的，那您希望怎么处理？ = Được, vậy anh muốn xử lý thế nào?
+- * 请在三天内换货，运费由贵公司承担。 = Xin đổi hàng trong ba ngày, phí vận chuyển do quý công ty chịu. -> Rõ việc, rõ hạn, rõ ai trả tiền.
+- ~ 尽快换货。 = Đổi hàng càng sớm càng tốt. -> 尽快 mơ hồ, hãy đưa ngày cụ thể.
+- x 随便你们。 = Tùy các anh. -> Bỏ lỡ lúc bạn có lợi thế nhất.

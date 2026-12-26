@@ -1,0 +1,85 @@
+#T 1 | Chào hỏi và giới thiệu | Bắt đầu nói chuyện với đồng nghiệp Trung Quốc
+## 1.1 | Chào người mới gặp | Chào hỏi và nói tên mình
+~ Buổi sáng, bạn gặp chị Lý ở phòng nhân sự.
+李静: 你好！你叫什么名字？ = Chào em! Em tên là gì?
+小阮: 您好！我姓阮，叫阮明。 = Chào chị! Em họ Nguyễn, tên là Nguyễn Minh.
+李静: 很高兴认识你。我是人事部的李静。 = Rất vui được biết em. Chị là Lý Tịnh ở phòng nhân sự.
+小阮: 我也很高兴认识您。 = Em cũng rất vui được biết chị.
+李静: 你是哪里人？ = Em là người ở đâu?
+小阮: 我是越南人，来自河内。 = Em là người Việt Nam, đến từ Hà Nội.
+李静: 欢迎你！ = Chào mừng em!
+小阮: 谢谢您！ = Em cảm ơn chị!
++ 您 ^ nâm = ngài, anh/chị (lịch sự) ; dùng với cấp trên, khách, người lớn tuổi
++ 姓 ^ tính = họ là ; hỏi lịch sự: 您贵姓？
++ 叫 ^ khiếu = tên là, gọi là
++ 名字 ^ danh tự = tên
++ 高兴 ^ cao hứng = vui
++ 认识 ^ nhận thức = quen, biết (ai đó)
++ 来自 ^ lai tự = đến từ
++ 越南 ^ Việt Nam = Việt Nam
++ 欢迎 ^ hoan nghênh = chào mừng
+* 你 và 您: 您 là cách gọi kính trọng. Khi chưa chắc thì dùng 您, không ai trách bạn quá lịch sự. || 您好，我是新来的。 = Chào anh/chị, tôi là người mới.
+* 我姓… 叫…: 姓 đi với họ, 叫 đi với tên hoặc họ tên đầy đủ. Không nói 我姓阮明. || 我姓陈，叫陈文安。 = Tôi họ Trần, tên là Trần Văn An.
+* Câu hỏi với 什么: đặt 什么 đúng chỗ của câu trả lời, không đảo lên đầu như tiếng Anh. || 你叫什么名字？ = Bạn tên là gì?
+? Bạn gặp một khách hàng lớn tuổi lần đầu. Bạn hỏi họ của khách thế nào? :: *您贵姓？ = Đúng. Đây là cách hỏi họ lịch sự nhất, dùng với khách và người mới gặp. :: 你叫什么？ = Đúng ngữ pháp nhưng hơi suồng sã với khách lớn tuổi. :: 你是谁？ = Nghe như chất vấn "Anh là ai?". Nên tránh.
+? Người kia nói 很高兴认识你. Bạn đáp lại thế nào? :: *我也很高兴认识您。 = Đúng. 也 nghĩa là "cũng", và đổi sang 您 cho lịch sự. :: 不客气。 = Câu này để đáp lại lời cảm ơn. :: 我很好。 = Câu này trả lời khi được hỏi thăm sức khỏe.
+! Họ Nguyễn đọc là 阮 (Ruǎn), Trần là 陈 (Chén), Lê là 黎 (Lí), Phạm là 范 (Fàn), Hoàng hoặc Huỳnh là 黄 (Huáng), Vũ hoặc Võ là 武 (Wǔ). Đồng nghiệp sẽ hay gọi bạn là 小 cộng với họ, ví dụ 小阮.
+## 1.2 | Gọi đúng chức danh | Gọi sếp và đồng nghiệp cho phải phép
+~ Đồng nghiệp Lâm giới thiệu bạn với mọi người trong văn phòng.
+小林: 小阮，这位是王经理，我们部门的领导。 = Tiểu Nguyễn, đây là giám đốc Vương, lãnh đạo bộ phận mình.
+小阮: 王经理好！请多关照。 = Chào giám đốc Vương! Mong anh giúp đỡ.
+王经理: 你好，小阮。欢迎加入我们团队。 = Chào Tiểu Nguyễn. Chào mừng em vào đội.
+小林: 那位是张工，他是工程师。 = Người kia là anh Trương kỹ sư.
+小阮: 张工好！ = Chào anh Trương!
+张工: 你好！有问题随时问我。 = Chào em! Có vấn đề gì cứ hỏi anh bất cứ lúc nào.
+小阮: 好的，谢谢张工。 = Vâng, cảm ơn anh Trương.
++ 这位 ^ giá vị = vị này, người này (lịch sự) ; 位 là lượng từ lịch sự cho người
++ 经理 ^ kinh lý = giám đốc bộ phận, quản lý
++ 部门 ^ bộ môn = bộ phận, phòng ban
++ 领导 ^ lãnh đạo = lãnh đạo, cấp trên
++ 关照 ^ quan chiếu = quan tâm, giúp đỡ
++ 加入 ^ gia nhập = gia nhập
++ 团队 ^ đoàn đội = đội, nhóm
++ 工程师 ^ công trình sư = kỹ sư
++ 随时 ^ tùy thời = bất cứ lúc nào
+* Họ + chức danh: người Trung Quốc gọi họ rồi đến chức danh, ngược với tiếng Việt. 王经理 là giám đốc Vương. Chức danh thường được rút gọn: 总经理 thành 总, 工程师 thành 工. || 陈总在开会。 = Tổng giám đốc Trần đang họp.
+* 请多关照: câu cửa miệng khi mới vào làm hoặc mới hợp tác, nghĩa là "mong được giúp đỡ". || 我是新来的，请多关照。 = Tôi là người mới, mong mọi người giúp đỡ.
+? Tổng giám đốc họ Trần (陈) bước vào. Bạn chào thế nào? :: *陈总好！ = Đúng. Họ cộng chức danh rút gọn, thêm 好 là lời chào chuẩn trong công ty. :: 小陈好！ = 小 chỉ dùng với người trẻ hơn hoặc ngang hàng. Gọi sếp như vậy là thất lễ. :: 陈，你好！ = Không gọi mỗi họ trong tiếng Trung.
+? Chị đồng nghiệp lớn tuổi hơn, họ Lý, rất thân thiện. Cách gọi nào hợp lý? :: *李姐 = Đúng. 姐 (chị) dùng với nữ đồng nghiệp lớn hơn, vừa thân vừa tôn trọng. :: 李小姐 = Dễ nghe xa cách. Ở một số vùng 小姐 còn có nghĩa không hay, nên tránh khi không chắc. :: 老李 = 老 dùng với người đã rất thân, thường là nam. Người mới không nên gọi vậy.
+! Nếu không biết chức danh, hỏi nhỏ đồng nghiệp: 请问怎么称呼他？ (Cho hỏi nên gọi anh ấy thế nào?). Hỏi trước tốt hơn gọi sai.
+## 1.3 | Hỏi thăm hằng ngày | Chào, hỏi thăm và tạm biệt tự nhiên
+~ Đầu giờ làm, bạn gặp đồng nghiệp Lâm ở cửa thang máy.
+小林: 早！吃早饭了吗？ = Chào buổi sáng! Ăn sáng chưa?
+小阮: 早！吃了，你呢？ = Chào! Mình ăn rồi, còn bạn?
+小林: 我也吃了。最近忙不忙？ = Mình cũng ăn rồi. Dạo này có bận không?
+小阮: 有点儿忙，不过还可以。 = Hơi bận, nhưng cũng ổn.
+小林: 慢慢来，别着急。 = Cứ từ từ, đừng sốt ruột.
+小阮: 谢谢你。我先去开会了，回头见！ = Cảm ơn bạn. Mình đi họp trước nhé, lát gặp lại!
+小林: 好的，回头见！ = Ừ, lát gặp lại!
++ 早饭 ^ tảo phạn = bữa sáng
++ 最近 ^ tối cận = dạo này, gần đây
++ 忙 ^ mang = bận
++ 有点儿 ^ hữu điểm nhi = hơi, có chút ; dùng với điều không như ý
++ 不过 ^ bất quá = nhưng
++ 还可以 ^ hoàn khả dĩ = cũng được, tạm ổn
++ 着急 ^ trước cấp = sốt ruột, lo lắng
++ 开会 ^ khai hội = họp
++ 回头见 ^ hồi đầu kiến = lát gặp lại
+* Tính từ + 不 + tính từ: cách hỏi có hay không, không cần 吗 ở cuối. || 你累不累？ = Bạn có mệt không? || 这个贵不贵？ = Cái này có đắt không?
+* 了 cuối câu: báo việc đã xảy ra hoặc tình hình đã đổi. || 我吃了。 = Tôi ăn rồi. || 下班了。 = Tan làm rồi.
+? Đồng nghiệp hỏi 吃了吗？ khi gặp bạn lúc 12 giờ rưỡi. Họ đang muốn gì? :: *吃了，你呢？ = Đúng. Đây chủ yếu là lời chào. Trả lời ngắn rồi hỏi lại là đủ. :: 我今天吃了米饭、鱼和汤。 = Quá chi tiết. Họ chỉ chào, không hỏi thực đơn. :: 你想请我吃饭吗？ = Hiểu nhầm thành lời mời, dễ làm cả hai ngượng.
+? Hết giờ, bạn về trước trong khi đồng nghiệp còn làm. Bạn nói gì? :: *我先走了，明天见！ = Đúng. "Tôi về trước nhé, mai gặp lại" là câu chuẩn khi về trước. :: 再见，我不工作了。 = Nghe như bạn nghỉ việc luôn. :: 你为什么不走？ = Nghe như trách móc.
+! 辛苦了 (vất vả rồi) là câu rất hữu ích: nói với người vừa làm xong việc, vừa giao hàng, hoặc cuối buổi họp dài.
+$ Ngày đầu gặp cả nhóm | Chào hỏi, giới thiệu và đáp lời lịch sự
+> 王经理: 大家好，这位是新同事小阮。小阮，你介绍一下自己吧。 = Chào mọi người, đây là đồng nghiệp mới Tiểu Nguyễn. Em giới thiệu về mình đi.
+- * 大家好！我姓阮，来自越南，请多关照。 = Chào mọi người! Tôi họ Nguyễn, đến từ Việt Nam, mong mọi người giúp đỡ. -> Ngắn, đủ ý, và kết bằng 请多关照 rất đúng phép.
+- ~ 我叫小阮。 = Tôi tên là Tiểu Nguyễn. -> Đúng nhưng cụt. 小阮 là cách người khác gọi bạn, khi tự giới thiệu nên nói họ tên thật.
+- x 我不知道说什么。 = Tôi không biết nói gì. -> Nên chuẩn bị sẵn một câu giới thiệu, vì chắc chắn bạn sẽ được mời.
+> 张工: 欢迎欢迎！你的中文说得很好啊！ = Chào mừng! Tiếng Trung của em nói tốt đấy!
+- * 哪里哪里，我还在学习。 = Đâu có ạ, em vẫn đang học. -> Khiêm tốn vừa phải, rất tự nhiên.
+- * 谢谢！我还要多学习。 = Cảm ơn anh! Em còn phải học nhiều. -> Cảm ơn rồi khiêm tốn, người trẻ hay nói như vậy.
+- x 对，我说得很好。 = Đúng, tôi nói rất tốt. -> Nghe tự cao trong văn hóa công sở Trung Quốc.
+> 张工: 中午一起吃饭吧？ = Trưa nay cùng đi ăn nhé?
+- * 好啊，谢谢张工！ = Vâng, cảm ơn anh Trương! -> Nhận lời là cách nhanh nhất để làm quen.
+- ~ 不好意思，今天我有事，下次吧。 = Xin lỗi anh, hôm nay em có việc, để lần sau ạ. -> Từ chối lịch sự, có hẹn lần sau. Nhưng ngày đầu thì nên đi nếu được.
+- x 不要。 = Không. -> Quá cộc. Từ chối cần có 不好意思 và lý do.

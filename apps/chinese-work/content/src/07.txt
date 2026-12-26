@@ -1,0 +1,82 @@
+#T 7 | Họp và nêu ý kiến | Theo kịp cuộc họp và nói lên suy nghĩ của mình
+## 7.1 | Bắt đầu và theo kịp cuộc họp | Hiểu các câu điều hành cuộc họp
+~ Cuộc họp nhóm sáng thứ hai.
+王经理: 人都到齐了，我们开始吧。 = Mọi người đến đủ rồi, chúng ta bắt đầu thôi.
+王经理: 今天主要讨论两件事。 = Hôm nay chủ yếu thảo luận hai việc.
+王经理: 第一，新产品的计划；第二，下个月的预算。 = Thứ nhất, kế hoạch sản phẩm mới; thứ hai, ngân sách tháng sau.
+小林: 我先说一下新产品的情况。 = Tôi nói trước về tình hình sản phẩm mới.
+小阮: 不好意思，可以把资料放大一点儿吗？看不清楚。 = Xin lỗi, phóng to tài liệu một chút được không? Em nhìn không rõ.
+小林: 好的，现在可以了吗？ = Được, giờ ổn chưa?
+小阮: 可以了，谢谢。 = Được rồi, cảm ơn.
++ 到齐 ^ đáo tề = đến đủ
++ 开始 ^ khai thủy = bắt đầu
++ 讨论 ^ thảo luận = thảo luận
++ 产品 ^ sản phẩm = sản phẩm
++ 计划 ^ kế hoạch = kế hoạch
++ 预算 ^ dự toán = ngân sách, dự toán
++ 情况 ^ tình huống = tình hình
++ 资料 ^ tư liệu = tài liệu
+* 第 + số: thứ nhất, thứ hai. Dùng để tách ý cho rõ. || 第一点 = điểm thứ nhất
+* 看不清楚, 听不清楚: nhìn không rõ, nghe không rõ. Rất hay dùng khi họp trực tuyến. || 声音太小，听不清楚。 = Tiếng nhỏ quá, nghe không rõ.
+? Đang họp trực tuyến, tiếng bị ngắt. Bạn nói: :: *不好意思，刚才卡了，您能再说一遍吗？ = Đúng. 卡 là bị giật, bị đứng, từ này dùng hằng ngày. :: 你说什么？ = Hơi cộc khi đang họp. :: 我不听。 = Nghĩa là "Tôi không nghe".
+? Chủ trì nói 我们进入下一个话题. Nghĩa là: :: *Chuyển sang chủ đề tiếp theo = Đúng. :: Kết thúc cuộc họp = Kết thúc là 今天就到这儿. :: Nghỉ giải lao = Nghỉ là 休息一下.
+! Trước buổi họp, xin 议程 (chương trình họp) và tra trước từ mới. Chỉ cần biết trước mười từ là bạn theo kịp hơn hẳn.
+## 7.2 | Đồng ý và không đồng ý | Nêu ý kiến trái chiều mà không làm mất lòng
+~ Nhóm bàn có nên giảm giá sản phẩm.
+小林: 我觉得应该降价，这样卖得快。 = Mình thấy nên giảm giá, như vậy bán nhanh.
+王经理: 小阮，你怎么看？ = Tiểu Nguyễn, em thấy thế nào?
+小阮: 我同意小林的一部分想法。 = Em đồng ý một phần với ý của Lâm.
+小阮: 不过，我担心降价会影响品牌。 = Nhưng em lo giảm giá sẽ ảnh hưởng đến thương hiệu.
+王经理: 有道理。那你有什么建议？ = Có lý. Vậy em có đề xuất gì?
+小阮: 我建议先做一个小活动，看看效果再决定。 = Em đề xuất làm một chương trình nhỏ trước, xem hiệu quả rồi quyết định.
+小林: 这个办法不错，我也同意。 = Cách này hay đấy, mình cũng đồng ý.
++ 觉得 ^ giác đắc = cảm thấy, cho rằng
++ 降价 ^ giáng giá = giảm giá
++ 同意 ^ đồng ý = đồng ý
++ 担心 ^ đảm tâm = lo lắng
++ 影响 ^ ảnh hưởng = ảnh hưởng
++ 品牌 ^ phẩm bài = thương hiệu
++ 有道理 ^ hữu đạo lý = có lý
++ 建议 ^ kiến nghị = đề xuất, góp ý
++ 效果 ^ hiệu quả = hiệu quả
+* Phản đối theo ba bước: công nhận → 不过/但是 → lo ngại hoặc đề xuất. Tránh mở đầu bằng 不对. || 你说得有道理，不过时间可能不够。 = Bạn nói có lý, nhưng có thể không đủ thời gian.
+* 我觉得, 我认为, 我建议: từ nhẹ đến trang trọng. 我觉得 dùng hằng ngày, 我认为 mạnh hơn, 我建议 khi đưa giải pháp. || 我建议下周再讨论。 = Tôi đề xuất tuần sau bàn tiếp.
+* Động từ lặp lại: 看看, 试试, 想想 nghĩa là làm thử, nhẹ nhàng hơn. || 我们试试吧。 = Chúng ta thử xem.
+? Đồng nghiệp đưa ý tưởng bạn thấy tốn kém. Câu nào khéo nhất? :: *这个想法很好，不过成本可能有点儿高。 = Tốt: khen trước, nêu lo ngại bằng 可能 và 有点儿 cho nhẹ. :: 不行，太贵了。 = Đúng ý nhưng làm người kia mất mặt trước nhóm. :: 随便。 = "Sao cũng được" nghe như bạn không quan tâm.
+? Sếp nói 我们再考虑考虑. Thường có nghĩa là: :: *Chưa đồng ý, có thể là từ chối khéo = Đúng. "Để cân nhắc thêm" thường là lời từ chối nhẹ. Hãy hỏi thêm lo ngại của họ là gì. :: Đồng ý rồi, làm ngay = Chưa đồng ý. Đừng bắt đầu làm. :: Bảo bạn về nhà nghĩ = Chủ ngữ là 我们, không phải bạn.
+! 面子 (thể diện) rất quan trọng. Ý kiến trái chiều với cấp trên nên nói riêng, hoặc đặt thành câu hỏi: 会不会影响时间？ (Liệu có ảnh hưởng thời gian không?).
+## 7.3 | Chốt việc sau họp | Tổng kết ai làm gì và khi nào
+~ Cuối cuộc họp, bạn được giao ghi biên bản.
+王经理: 好，我们总结一下。 = Được, chúng ta tổng kết lại.
+小阮: 我来总结：小林负责联系客户，我负责准备资料。 = Để em tổng kết: Lâm phụ trách liên hệ khách, em phụ trách chuẩn bị tài liệu.
+王经理: 截止日期是哪天？ = Hạn chót là ngày nào?
+小阮: 都是下周四以前。 = Đều là trước thứ năm tuần sau.
+王经理: 还有问题吗？ = Còn vấn đề gì không?
+小林: 没有了。 = Không còn nữa.
+小阮: 会后我把会议记录发到群里。 = Sau họp em gửi biên bản vào nhóm.
+王经理: 好，今天就到这儿，大家辛苦了。 = Tốt, hôm nay đến đây thôi, mọi người vất vả rồi.
++ 总结 ^ tổng kết = tổng kết
++ 负责 ^ phụ trách = phụ trách
++ 联系 ^ liên hệ = liên hệ
++ 准备 ^ chuẩn bị = chuẩn bị
++ 截止日期 ^ tiệt chỉ nhật kỳ = hạn chót
++ 会议记录 ^ hội nghị ký lục = biên bản họp
++ 辛苦 ^ tân khổ = vất vả
+* Người + 负责 + việc: ai phụ trách gì. Câu quan trọng nhất trong mọi biên bản họp. || 谁负责这个项目？ = Ai phụ trách dự án này?
+* 我来 + động từ: "để tôi làm", chủ động nhận việc. || 我来做吧。 = Để tôi làm cho.
+? Họp xong nhưng không ai nói rõ người làm. Bạn nên hỏi: :: *这件事由谁负责？什么时候完成？ = Đúng. Chốt người và hạn trước khi mọi người đứng dậy. :: 我们走吧。 = Bỏ lỡ lúc dễ chốt việc nhất. :: 为什么没人做？ = Nghe như trách móc.
+? 今天就到这儿 nghĩa là: :: *Hôm nay dừng ở đây = Đúng. Câu kết thúc cuộc họp. :: Hôm nay đến chỗ này = Dịch từng chữ, sai ý. :: Hôm nay ở lại đây = Không phải.
+! Biên bản tốt chỉ cần một bảng ba cột: 事项 (việc), 负责人 (người phụ trách), 截止日期 (hạn chót).
+$ Bảo vệ ý kiến trong cuộc họp | Nêu ý kiến trái chiều và chốt phương án
+> 王经理: 客户希望提前一周交货，大家觉得呢？ = Khách muốn giao hàng sớm một tuần, mọi người thấy sao?
+- * 我理解客户的要求，不过我担心质量会受影响。 = Em hiểu yêu cầu của khách, nhưng em lo chất lượng bị ảnh hưởng. -> Công nhận trước, nêu lo ngại sau.
+- ~ 我觉得太难了。 = Em thấy khó quá. -> Đúng cảm nhận, nhưng cần nói khó ở đâu.
+- x 不可能，客户什么都不懂。 = Không thể, khách chẳng hiểu gì. -> Chê khách trong cuộc họp là điều nên tránh.
+> 王经理: 那怎么办？ = Vậy làm thế nào?
+- * 我建议分两次交货，先交一半。 = Em đề xuất giao làm hai đợt, giao trước một nửa. -> Giải pháp dung hòa, khách có hàng sớm mà xưởng vẫn kịp.
+- ~ 我们可以加班。 = Mình có thể làm thêm giờ. -> Khả thi, nhưng nên hỏi ý kiến xưởng trước.
+- x 我不知道。 = Em không biết. -> Có thể nói 我想一下，下午给您答复 (để em nghĩ, chiều em trả lời).
+> 王经理: 好主意。谁来跟客户沟通？ = Ý hay. Ai sẽ trao đổi với khách?
+- * 我来负责，今天下班前给您反馈。 = Để em phụ trách, trước khi tan làm hôm nay em phản hồi anh. -> Nhận việc kèm hạn rõ ràng.
+- ~ 小林吧。 = Lâm đi. -> Đẩy việc cho người khác mà chưa hỏi họ.
+- x 不是我。 = Không phải em. -> Nghe rất thiếu trách nhiệm.

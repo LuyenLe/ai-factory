@@ -1,0 +1,83 @@
+#T 9 | Nghỉ phép, lương, hợp đồng | Nói về quyền lợi của mình một cách rõ ràng
+## 9.1 | Xin nghỉ và đi muộn | Xin phép đúng cách, báo kịp thời
+~ Buổi sáng bạn thấy không khỏe, gọi cho giám đốc Vương.
+小阮: 王经理，早上好。我今天不舒服，想请一天病假。 = Giám đốc Vương, chào buổi sáng. Hôm nay em không khỏe, muốn xin nghỉ ốm một ngày.
+王经理: 怎么了？严重吗？ = Sao thế? Có nặng không?
+小阮: 有点儿发烧，我想去医院看看。 = Em hơi sốt, em muốn đi bệnh viện khám.
+王经理: 好，好好休息。工作交给谁了？ = Được, nghỉ ngơi cho tốt. Công việc giao cho ai rồi?
+小阮: 我已经跟小林说了，她会帮我处理。 = Em đã nói với Lâm rồi, bạn ấy sẽ xử lý giúp em.
+王经理: 行。记得在系统里提交请假申请。 = Được. Nhớ nộp đơn xin nghỉ trên hệ thống.
+小阮: 好的，谢谢经理。 = Vâng, cảm ơn anh.
++ 舒服 ^ thư phục = dễ chịu, khỏe ; 不舒服 là không khỏe
++ 病假 ^ bệnh giả = nghỉ ốm
++ 事假 ^ sự giả = nghỉ việc riêng
++ 年假 ^ niên giả = phép năm
++ 严重 ^ nghiêm trọng = nặng, nghiêm trọng
++ 发烧 ^ phát thiêu = sốt
++ 休息 ^ hưu tức = nghỉ ngơi
++ 处理 ^ xử lý = xử lý
++ 提交 ^ đề giao = nộp
++ 申请 ^ thân thỉnh = đơn xin, xin
+* 请 + thời gian + 假: thời gian nằm ở giữa hai chữ 请假. || 请两天假 = xin nghỉ hai ngày || 请半天假 = xin nghỉ nửa ngày
+* 跟…说: nói với ai. || 我跟经理说了。 = Tôi nói với giám đốc rồi.
+? Đường tắc, bạn sẽ đến muộn 20 phút. Bạn nhắn: :: *王经理，路上堵车，我大概晚到二十分钟，不好意思。 = Tốt: lý do, muộn bao lâu, xin lỗi. :: 我迟到了。 = Thiếu lý do và thời gian dự kiến. :: Đến nơi rồi mới giải thích = Hãy báo ngay khi biết mình sẽ muộn.
+? "Tôi muốn xin nghỉ ba ngày" nói thế nào? :: *我想请三天假。 = Đúng: 三天 nằm giữa 请 và 假. :: 我想请假三天。 = Vẫn hiểu được và có người nói, nhưng cách tự nhiên nhất là 请三天假. :: 我想三天请假。 = Sai trật tự từ.
+! Chữ 假 có hai âm: jià trong 请假, 放假 (nghỉ), và jiǎ trong 假的 (giả). App ghi đúng âm theo từng từ.
+## 9.2 | Lương và làm thêm giờ | Hỏi về bảng lương mà không ngại
+~ Bạn thấy lương tháng này thiếu, hỏi chị Lý.
+小阮: 李姐，我想问一下这个月的工资。 = Chị Lý, em muốn hỏi về lương tháng này.
+李静: 怎么了？有什么问题吗？ = Sao thế? Có vấn đề gì à?
+小阮: 我上个月加了十个小时的班，工资条上好像没有。 = Tháng trước em làm thêm 10 tiếng, trên phiếu lương hình như không có.
+李静: 我查一下。啊，是漏了，对不起。 = Để chị kiểm tra. À, bị sót rồi, xin lỗi em.
+小阮: 没关系。那什么时候可以补发？ = Không sao ạ. Vậy khi nào được trả bù?
+李静: 下个月跟工资一起发。 = Tháng sau phát cùng lương.
+小阮: 好的，麻烦您了。 = Vâng, phiền chị ạ.
++ 工资条 ^ công tư điều = phiếu lương
++ 好像 ^ hảo tượng = hình như
++ 漏 ^ lậu = sót
++ 补发 ^ bổ phát = trả bù
++ 奖金 ^ tưởng kim = tiền thưởng
++ 加班费 ^ gia ban phí = tiền làm thêm giờ
++ 社保 ^ xã bảo = bảo hiểm xã hội ; viết tắt của 社会保险
++ 扣 ^ khấu = trừ
+* 好像: "hình như", giúp nêu sai sót của người khác mà không như đang buộc tội. || 好像有点儿不对。 = Hình như có gì đó không đúng.
+* 加了十个小时的班: 加班 cũng tách được như 请假, thời gian đặt ở giữa. || 加两个小时班 = làm thêm hai tiếng
+? Lương bị trừ một khoản bạn không hiểu. Bạn hỏi: :: *请问这一项扣款是什么？ = Tốt. Hỏi trung tính về đúng khoản trừ đó. :: 你们为什么扣我的钱？！ = Dễ thành cãi nhau khi có thể chỉ là hiểu nhầm. :: 算了。 = "Thôi bỏ đi": quyền lợi của bạn thì nên hỏi cho rõ.
+? 税后工资 nghĩa là: :: *Lương sau thuế = Đúng. 税后 là sau thuế, 税前 là trước thuế. Khi thương lượng, phải hỏi rõ con số là loại nào. :: Lương đóng thuế = Không đúng. :: Lương tháng sau = Tháng sau là 下个月.
+! Giữ lại ảnh chụp giờ làm thêm đã được duyệt. Khi cần đối chiếu, có bằng chứng thì cuộc nói chuyện rất nhẹ nhàng.
+## 9.3 | Hợp đồng lao động | Hỏi rõ các điều khoản trước khi ký
+~ Bạn nhận hợp đồng và xem cùng chị Lý.
+李静: 这是劳动合同，你看一下，没问题就签字。 = Đây là hợp đồng lao động, em xem, không có vấn đề gì thì ký.
+小阮: 我可以带回去看吗？明天给您。 = Em mang về xem được không? Mai em đưa chị.
+李静: 当然可以。 = Tất nhiên là được.
+小阮: 请问合同是几年的？ = Cho em hỏi hợp đồng mấy năm ạ?
+李静: 一年，到期可以续签。 = Một năm, hết hạn có thể ký tiếp.
+小阮: 如果想辞职，要提前多久说？ = Nếu muốn nghỉ việc thì phải báo trước bao lâu?
+李静: 提前三十天。合同有中文和越南文两个版本。 = Trước 30 ngày. Hợp đồng có hai bản tiếng Trung và tiếng Việt.
+小阮: 好的，我看完以后有问题再问您。 = Vâng, em xem xong có gì sẽ hỏi chị.
++ 劳动合同 ^ lao động hợp đồng = hợp đồng lao động
++ 签字 ^ thiêm tự = ký tên
++ 当然 ^ đương nhiên = tất nhiên
++ 到期 ^ đáo kỳ = hết hạn
++ 续签 ^ tục thiêm = ký tiếp, gia hạn
++ 辞职 ^ từ chức = xin nghỉ việc
++ 提前 ^ đề tiền = trước, sớm hơn
++ 版本 ^ bản bản = phiên bản, bản
+* 如果…(就)…: nếu… thì…. || 如果有问题，就给我打电话。 = Nếu có vấn đề thì gọi điện cho tôi.
+* 多久: bao lâu. || 你学了多久中文？ = Bạn học tiếng Trung bao lâu rồi?
+? Họ giục bạn ký ngay một hợp đồng bạn chưa đọc hết. Bạn nói: :: *我想仔细看一下，明天签可以吗？ = Đúng. Lịch sự và hoàn toàn hợp lý. :: 好的，我签。 = Không nên ký thứ mình chưa hiểu. :: 你们是骗子吗？ = Xúc phạm khi chưa có căn cứ.
+? 续签 và 辞职 khác nhau thế nào? :: *Ký tiếp hợp đồng, và xin nghỉ việc = Đúng. :: Cả hai đều là nghỉ việc = 续 nghĩa là tiếp tục. :: Ký tên, và nhận việc = Ký tên là 签字.
+! Khi hai bản ngôn ngữ có chỗ khác nhau, hợp đồng thường ghi rõ bản nào được ưu tiên. Hãy tìm dòng đó trước khi ký. Nếu có điều khoản chưa chắc, hỏi người am hiểu luật lao động Việt Nam.
+$ Xin nghỉ phép dài ngày | Xin nghỉ, bàn giao và chốt lịch
+> 小林: 小阮，听说你要请假？ = Tiểu Nguyễn, nghe nói bạn sắp xin nghỉ?
+- * 对，我想下周请三天年假，家里有事。 = Ừ, mình muốn xin ba ngày phép năm tuần sau, nhà có việc. -> Rõ thời gian, loại nghỉ. Lý do riêng nói ngắn vậy là đủ.
+- ~ 对。 = Ừ. -> Đúng, nhưng đồng nghiệp cần biết để sắp việc.
+- x 不关你的事。 = Không phải việc của bạn. -> Rất thô.
+> 王经理: 下周很忙，能不能改到下下周？ = Tuần sau rất bận, đổi sang tuần sau nữa được không?
+- * 不好意思，这件事不能改。我会提前把工作做完。 = Xin lỗi anh, việc này không đổi được. Em sẽ làm xong việc trước. -> Giữ lập trường nhưng đưa ra cam kết.
+- * 可以，那我改到下下周。 = Được ạ, vậy em đổi sang tuần sau nữa. -> Linh hoạt nếu việc của bạn cho phép.
+- x 我就要下周！ = Em cứ phải tuần sau! -> 就要 ở đây nghe như đòi hỏi.
+> 王经理: 那你的工作谁来接？ = Vậy việc của em ai tiếp nhận?
+- * 小林帮我接，我今天写好交接清单。 = Lâm nhận giúp em, hôm nay em viết xong danh sách bàn giao. -> Có người và có văn bản bàn giao, sếp khó từ chối.
+- ~ 我回来再做。 = Em về rồi làm. -> Được với việc không gấp, nhưng cần nói rõ việc nào.
+- x 不知道，你安排吧。 = Không biết, anh sắp xếp đi. -> Đẩy việc của mình cho sếp.

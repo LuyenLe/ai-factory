@@ -1,0 +1,75 @@
+#T 0 | Phát âm | Nghe và nói đúng những âm người Việt hay nhầm
+## 0.1 | Bốn thanh điệu | Phân biệt và đọc được bốn thanh
+= Tiếng Trung phổ thông có bốn thanh và một thanh nhẹ. Sai thanh là thành từ khác, giống như "ma, má, mã, mạ" trong tiếng Việt. Người Việt có lợi thế lớn vì đã quen nghe thanh, chỉ cần chỉnh lại cho khớp.
+= Thanh 1 (ā): cao và đều. Gần giống thanh ngang nhưng phải cao hơn giọng nói thường của bạn, giữ thẳng đến hết.
+= Thanh 2 (á): đi lên từ mức giữa. Gần giống thanh sắc nhưng lên từ từ, như khi hỏi lại "Hả?".
+= Thanh 3 (ǎ): thấp và trầm. Khi đứng trước từ khác, chỉ cần hạ giọng xuống thấp và giữ ở đó, gần với thanh huyền. Chỉ khi đứng cuối câu hoặc đọc riêng mới có phần đi lên.
+= Thanh 4 (à): rơi nhanh từ cao xuống thấp, dứt khoát. Tiếng Việt không có thanh này. Lỗi hay gặp nhất là đọc thành thanh huyền (quá thấp từ đầu) hoặc thanh nặng (bị nghẹn). Hãy bắt đầu thật cao rồi thả xuống, như khi ra lệnh "Đi!".
+= Thanh nhẹ: ngắn và nhẹ, không dấu, như chữ 吗 (ma) cuối câu hỏi.
++ 公司 ^ công ti = công ty ; hai thanh 1 liền nhau: giữ cao đều cả hai
++ 同时 ^ đồng thời = đồng thời ; hai thanh 2: lên, rồi lên lần nữa
++ 会议 ^ hội nghị = cuộc họp ; hai thanh 4: rơi, rồi rơi
++ 老师 ^ lão sư = thầy, cô giáo ; thanh 3 rồi thanh 1: thấp rồi lên cao đều
++ 工作 ^ công tác = công việc, làm việc ; thanh 1 rồi thanh 4
++ 谢谢 ^ tạ tạ = cảm ơn ; thanh 4 rồi thanh nhẹ
+<> 妈 = mẹ / 马 = con ngựa ; thanh 1 cao đều, thanh 3 thấp trầm
+<> 买 = mua / 卖 = bán ; thanh 3 và thanh 4: nhầm hai chữ này là nhầm mua với bán
+<> 问 = hỏi / 闻 = ngửi ; thanh 4 rơi, thanh 2 lên
+<> 十 = mười / 是 = là, đúng ; thanh 2 lên, thanh 4 rơi
+! Khi học từ mới, học luôn thanh như một phần của từ. Học "gongsi" rồi sau mới thêm thanh sẽ khó sửa hơn nhiều.
+## 0.2 | Biến điệu | Đọc tự nhiên khi các thanh đứng cạnh nhau
+= Khi nói liền, một số thanh thay đổi. Chữ viết pinyin thường vẫn ghi thanh gốc, nên bạn cần tự biết lúc nào đổi.
+= Quy tắc 1: hai thanh 3 đi liền thì chữ trước đọc thành thanh 2. 你好 viết nǐ hǎo nhưng đọc như ní hǎo.
+= Quy tắc 2: 不 (bù) đứng trước thanh 4 thì đọc bú. 不是 đọc bú shì. Trước các thanh khác vẫn là bù: 不来 bù lái.
+= Quy tắc 3: 一 (yī) đứng trước thanh 4 đọc yí (一个 yí gè); trước thanh 1, 2, 3 đọc yì (一起 yì qǐ). Khi đếm số hoặc đọc số phòng, số điện thoại thì giữ yī.
+= Trong app này, pinyin của 不 và 一 được ghi theo cách đọc thật. Hai thanh 3 liền nhau vẫn ghi thanh gốc, đúng như sách và từ điển.
++ 你好 ^ nhĩ hảo = xin chào ; đọc như ní hǎo
++ 可以 ^ khả dĩ = có thể, được ; đọc như ké yǐ
++ 领导 ^ lãnh đạo = lãnh đạo, cấp trên ; đọc như líng dǎo
++ 不是 ^ bất thị = không phải ; đọc bú shì
++ 不来 ^ bất lai = không đến ; vẫn là bù lái
++ 一个 ^ nhất cá = một cái ; đọc yí gè
++ 一起 ^ nhất khởi = cùng nhau ; đọc yì qǐ
++ 一天 ^ nhất thiên = một ngày ; đọc yì tiān
+<> 不对 = không đúng / 不行 = không được ; bú trước thanh 4, bù trước thanh 2
+<> 一样 = giống nhau / 一点 = một chút ; yí trước thanh 4, yì trước thanh 3
+<> 你好 = xin chào / 你们 = các bạn ; ní hǎo và nǐ men
+! Đừng cố nhớ quy tắc khi đang nói. Cứ nghe và lặp lại cả cụm như 不是, 一个, 可以 cho đến khi thành thói quen.
+## 0.3 | Phụ âm khó | Phân biệt zh/z, ch/c, sh/s, r và j/q/x
+= Nhóm cong lưỡi zh, ch, sh, r: đầu lưỡi cong lên phía vòm miệng. Người miền Trung và miền Nam phát âm "tr", "s", "r" cong lưỡi sẽ thấy quen; người miền Bắc cần chú ý cong lưỡi thật.
+= Nhóm đầu lưỡi z, c, s: đầu lưỡi chạm sau răng trên, môi hơi bẹt. z giống "ch" nhẹ nhưng lưỡi đặt sau răng; c là z có hơi bật mạnh, đừng đọc thành "c" trong "cá".
+= Nhóm mặt lưỡi j, q, x: đầu lưỡi để sau răng dưới, miệng bè như cười. j gần "ch" của "chi", q giống j nhưng bật hơi mạnh, x gần "x" của "xi".
+= Có bật hơi hay không quyết định nghĩa: ch, q, c, p, t, k phải có luồng hơi. Để tay trước miệng, bạn phải thấy hơi phả vào tay. Âm p rất hay bị người Việt đọc thành b.
++ 知道 ^ tri đạo = biết ; zh cong lưỡi
++ 自己 ^ tự kỷ = tự mình ; z lưỡi thẳng
++ 吃饭 ^ ngật phạn = ăn cơm ; ch cong lưỡi, bật hơi
++ 词典 ^ từ điển = từ điển ; c lưỡi thẳng, bật hơi
++ 生日 ^ sinh nhật = sinh nhật ; sh và r đều cong lưỡi
++ 经理 ^ kinh lý = giám đốc bộ phận, quản lý ; j miệng bè
++ 请假 ^ thỉnh giả = xin nghỉ ; q bật hơi rồi j không bật hơi
++ 学习 ^ học tập = học ; hai âm x
+<> 四 = số bốn / 是 = là, đúng ; s lưỡi thẳng, sh cong lưỡi
+<> 早 = sớm / 找 = tìm ; z và zh
+<> 七 = số bảy / 鸡 = con gà ; q bật hơi, j không
+<> 跑步 = chạy bộ / 抱歉 = xin lỗi ; p bật hơi, b không
+<> 自己 = tự mình / 知己 = tri kỷ ; z và zh
+! Số 四 (sì, bốn) và 十 (shí, mười) hay bị nghe nhầm khi báo giá, báo số lượng. Khi quan trọng, hãy viết số ra hoặc xác nhận lại.
+## 0.4 | Nguyên âm khó | Đọc đúng ü, e, và phân biệt an/ang, en/eng
+= ü đọc như "uy" trong "tuy" nhưng tròn môi và giữ nguyên một âm: đặt lưỡi như "i", chụm môi như "u". Sau j, q, x, y, chữ u luôn là ü dù không có hai chấm: 去 qù, 学 xué, 语 yǔ.
+= e đứng một mình gần với "ơ" kéo từ cổ họng: 喝 hē, 这 zhè. Không đọc thành "e" trong "xe".
+= i sau zh, ch, sh, r, z, c, s không đọc là "i" mà gần với "ư": 是 shì, 四 sì, 吃 chī.
+= an, en, in kết thúc bằng n: đầu lưỡi chạm lợi trên. ang, eng, ing kết thúc bằng ng: miệng mở, âm vang ở mũi. Người miền Nam cần chú ý vì hay nhầm n với ng ở cuối.
+= ian đọc gần như "iên", không phải "i-an": 天 tiān, 钱 qián. iu có âm "ô" nhẹ ở giữa: 六 liù. ui có âm "ê" nhẹ: 对 duì.
++ 去 ^ khứ = đi ; ü sau q
++ 女士 ^ nữ sĩ = bà, chị (lịch sự) ; nǚ có ü
++ 语言 ^ ngữ ngôn = ngôn ngữ ; yǔ là ü
++ 喝茶 ^ hát trà = uống trà ; e gần "ơ"
++ 上班 ^ thượng ban = đi làm ; ang rồi an
++ 天气 ^ thiên khí = thời tiết ; ian gần "iên"
++ 对 ^ đối = đúng ; ui có "ê" nhẹ
++ 客人 ^ khách nhân = khách ; e gần "ơ", en
+<> 去 = đi / 出 = ra ; ü và u
+<> 名字 = tên / 民族 = dân tộc ; ing và in
+<> 身体 = sức khỏe, cơ thể / 生气 = tức giận ; en và eng
+<> 办公 = làm việc văn phòng / 帮忙 = giúp đỡ ; an và ang
+! Âm bạn phát ra và âm bạn nghe thấy trong đầu thường khác nhau. Hãy ghi âm rồi nghe so với mẫu, tai bạn sẽ tự phát hiện chỗ lệch.

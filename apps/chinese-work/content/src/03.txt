@@ -1,0 +1,87 @@
+#T 3 | Ngày đầu đi làm | Tìm chỗ, nhờ giúp và xoay xở khi chưa hiểu
+## 3.1 | Hỏi đường trong công ty | Hỏi và hiểu chỉ dẫn trong tòa nhà
+~ Bạn đến quầy lễ tân trong ngày đầu đi làm.
+小阮: 您好，请问人事部在哪儿？ = Chào chị, cho em hỏi phòng nhân sự ở đâu ạ?
+小林: 在三楼。你坐电梯上去，出来往右走。 = Ở tầng ba. Em đi thang máy lên, ra rồi rẽ phải.
+小阮: 洗手间在几楼？ = Nhà vệ sinh ở tầng mấy ạ?
+小林: 每层楼都有，在走廊的左边。 = Tầng nào cũng có, ở bên trái hành lang.
+小阮: 食堂呢？ = Còn nhà ăn ạ?
+小林: 食堂在一楼，在前台后面。 = Nhà ăn ở tầng một, phía sau quầy lễ tân.
+小阮: 明白了，谢谢您！ = Em hiểu rồi, cảm ơn chị!
++ 请问 ^ thỉnh vấn = cho hỏi
++ 楼 ^ lâu = tầng, tòa nhà ; tầng một là 一楼, tính từ tầng trệt
++ 电梯 ^ điện thê = thang máy
++ 往 ^ vãng = về phía
++ 洗手间 ^ tẩy thủ gian = nhà vệ sinh
++ 走廊 ^ tẩu lang = hành lang
++ 食堂 ^ thực đường = nhà ăn
++ 前台 ^ tiền đài = quầy lễ tân
++ 明白 ^ minh bạch = hiểu rõ
+* …在哪儿？: danh từ đứng trước 在. Không nói 在哪儿是人事部. || 会议室在哪儿？ = Phòng họp ở đâu?
+* 往 + hướng + 走: đi về phía. || 往左走 = rẽ trái, đi về bên trái || 一直往前走 = đi thẳng
+* 几 và 多少: 几 hỏi số nhỏ (thường dưới mười), 多少 hỏi số bất kỳ. || 在几楼？ = Ở tầng mấy? || 多少人？ = Bao nhiêu người?
+? Bạn nghe: 出电梯往左走，第二个门. Bạn cần đến đâu? :: *左边第二个门 = Đúng. Ra thang máy rẽ trái, cửa thứ hai. :: 右边第二个门 = 往左走 là rẽ trái, không phải phải. :: 二楼左边的门 = 第二个门 là cửa thứ hai, không phải tầng hai.
+? Bạn muốn hỏi máy in ở đâu: :: *请问打印机在哪儿？ = Đúng: 请问 + vật + 在哪儿. :: 哪儿打印机？ = Sai trật tự từ. :: 打印机是什么？ = Câu này hỏi "Máy in là gì?"
+! Tầng ở Trung Quốc tính từ một: 一楼 là tầng trệt. Người miền Nam quen gọi "trệt, lầu 1" cần chú ý vì lầu 1 là 二楼.
+## 3.2 | Nhờ người khác giúp | Nhờ lịch sự và cảm ơn đúng cách
+~ Máy tính của bạn không vào được mạng.
+小阮: 小林，不好意思，打扰一下。 = Lâm ơi, xin lỗi, làm phiền bạn một chút.
+小林: 没事，怎么了？ = Không sao, có chuyện gì thế?
+小阮: 我的电脑连不上网，你能帮我看一下吗？ = Máy tính của mình không vào mạng được, bạn xem giúp mình được không?
+小林: 可以。你试过重启吗？ = Được. Bạn đã thử khởi động lại chưa?
+小阮: 试过了，还是不行。 = Thử rồi, vẫn không được.
+小林: 那应该找技术部。我帮你打个电话。 = Vậy chắc phải tìm bộ phận kỹ thuật. Để mình gọi điện giúp.
+小阮: 太好了，麻烦你了！ = Tốt quá, phiền bạn rồi!
+小林: 别客气。 = Đừng khách sáo.
++ 打扰 ^ đả nhiễu = làm phiền
++ 电脑 ^ điện não = máy tính
++ 连不上 ^ liên bất thượng = không kết nối được
++ 帮 ^ bang = giúp
++ 试 ^ thí = thử
++ 重启 ^ trùng khởi = khởi động lại
++ 应该 ^ ưng cai = nên, chắc là
++ 技术部 ^ kỹ thuật bộ = bộ phận kỹ thuật
++ 麻烦 ^ ma phiền = làm phiền, phiền phức
+* 你能帮我…吗？: khung câu nhờ giúp, thay động từ là dùng được mọi lúc. || 你能帮我翻译一下吗？ = Bạn dịch giúp tôi được không?
+* 一下 sau động từ: làm câu nhẹ và lịch sự hơn, nghĩa "một chút". || 请等一下。 = Xin đợi một chút.
+* Động từ + 不 + kết quả: muốn mà không làm được. || 打不开 = mở không được || 找不到 = tìm không thấy || 听不懂 = nghe không hiểu
+? Bạn cần chị Lý ký giấy, chị đang gõ máy. Bạn mở lời: :: *李姐，不好意思，打扰一下。 = Đúng. Xin lỗi trước rồi mới nêu việc. :: 李姐，签字！ = Thành ra lệnh. :: 李姐，你忙吗？不忙吧？ = Nghe như ép người ta nói không bận.
+? Đồng nghiệp vừa giúp bạn nửa tiếng. Câu cảm ơn nào hay nhất? :: *太谢谢你了，帮了我大忙！ = Rất tốt: "Cảm ơn nhiều quá, bạn giúp mình việc lớn!" :: 谢谢。 = Đúng nhưng hơi ít so với nửa tiếng của họ. :: 没关系。 = Câu này để đáp lại lời xin lỗi.
+! Người Trung Quốc hay nói 不用谢, 别客气, 没事 để đáp lời cảm ơn. Cả ba đều nghĩa là "không có gì".
+## 3.3 | Khi nghe không hiểu | Xin nhắc lại mà không mất tự tin
+~ Giám đốc Vương giao việc hơi nhanh.
+王经理: 小阮，你把这份表格填好，下班前交给李静。 = Tiểu Nguyễn, em điền xong bảng này, trước khi tan làm nộp cho Lý Tịnh.
+小阮: 不好意思，王经理，您说得有点儿快，我没听清楚。 = Xin lỗi giám đốc Vương, anh nói hơi nhanh, em chưa nghe rõ.
+王经理: 没关系。填好这份表格，交给李静。 = Không sao. Điền xong bảng này, nộp cho Lý Tịnh.
+小阮: “表格”是什么意思？ = "Biểu cách" nghĩa là gì ạ?
+王经理: 就是这张纸，上面写你的信息。 = Là tờ giấy này, trên đó viết thông tin của em.
+小阮: 哦，明白了。下班以前交，对吗？ = À, em hiểu rồi. Nộp trước khi tan làm, đúng không ạ?
+王经理: 对，没错。 = Đúng, không sai.
++ 表格 ^ biểu cách = bảng, mẫu đơn
++ 填 ^ điền = điền
++ 下班 ^ hạ ban = tan làm
++ 交 ^ giao = nộp, giao
++ 清楚 ^ thanh sở = rõ ràng
++ 没关系 ^ một quan hệ = không sao
++ 意思 ^ ý tứ = ý nghĩa
++ 信息 ^ tín tức = thông tin
++ 没错 ^ một thác = không sai, đúng
+* 没听懂 và 没听清楚: 没听清楚 là chưa nghe rõ (do nhanh, ồn), 没听懂 là nghe rồi nhưng không hiểu nghĩa. || 我没听懂，您能再说一遍吗？ = Tôi chưa hiểu, anh nói lại một lần nữa được không?
+* 把 + vật + động từ: đưa vật lên trước để nói xử lý nó thế nào. Rất hay gặp khi giao việc. || 把门关上。 = Đóng cửa lại. || 把文件发给我。 = Gửi tài liệu cho tôi.
+* …是什么意思？: hỏi nghĩa của từ vừa nghe. || “报销”是什么意思？ = "Báo tiêu" nghĩa là gì?
+? Sếp giao việc, bạn chỉ hiểu một nửa. Bạn nên: :: *您能说慢一点儿吗？我想记下来。 = Rất tốt. Xin nói chậm lại và cho thấy bạn đang ghi chép. :: 好的好的。 = Nguy hiểm nhất. Gật đầu khi chưa hiểu sẽ dẫn đến làm sai. :: 我不会中文。 = Tự phủ nhận khả năng của mình, và không giúp giải quyết việc.
+? Bạn muốn xác nhận hạn là thứ sáu: :: *星期五以前交，对吗？ = Đúng. Nhắc lại thông tin rồi thêm 对吗 là cách chắc chắn nhất. :: 为什么星期五？ = Nghe như phản đối. :: 星期五是什么？ = Hỏi nghĩa của từ "thứ sáu".
+! Ba câu cứu nguy nên thuộc lòng: 请再说一遍 (xin nói lại lần nữa), 请说慢一点儿 (xin nói chậm một chút), 您能写下来吗？ (anh/chị viết ra được không?).
+$ Lạc trong tòa nhà | Hỏi đường, nhờ giúp và xác nhận lại
+> 李静: 小阮，十点在五楼会议室做新员工培训。 = Tiểu Nguyễn, 10 giờ đào tạo nhân viên mới ở phòng họp tầng năm.
+- * 好的，十点，五楼会议室，对吗？ = Vâng, 10 giờ, phòng họp tầng năm, đúng không ạ? -> Nhắc lại giờ và địa điểm là thói quen rất tốt.
+- ~ 好的。 = Vâng. -> Được, nhưng nếu nghe nhầm số tầng thì bạn sẽ không biết.
+- x 什么？ = Cái gì? -> Quá cộc với phòng nhân sự. Dùng 不好意思，请再说一遍.
+> 小林: 你在找什么？ = Bạn đang tìm gì thế?
+- * 请问五楼会议室怎么走？ = Cho hỏi phòng họp tầng năm đi thế nào? -> 怎么走 là cách hỏi đường tự nhiên.
+- ~ 会议室。 = Phòng họp. -> Họ hiểu, nhưng thiếu 请问 nên hơi cộc.
+- x 我不找你。 = Tôi không tìm bạn. -> Nghe rất khó chịu dù bạn không cố ý.
+> 小林: 出电梯往右走，最里面那一间。 = Ra thang máy rẽ phải, phòng trong cùng.
+- * 往右走，最里面，明白了，谢谢你！ = Rẽ phải, trong cùng, mình hiểu rồi, cảm ơn bạn! -> Vừa xác nhận vừa cảm ơn.
+- ~ 不好意思，能再说一遍吗？ = Xin lỗi, nói lại được không? -> Hoàn toàn ổn nếu bạn chưa nghe kịp.
+- x 太远了。 = Xa quá. -> Không giúp gì cho bạn, và nghe như than phiền.

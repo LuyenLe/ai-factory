@@ -1,0 +1,84 @@
+#T 5 | Nhận việc và xác nhận | Hiểu đúng việc được giao, hỏi đúng chỗ
+## 5.1 | Nhận nhiệm vụ | Hiểu việc gì, xong khi nào, giao cho ai
+~ Giám đốc Vương giao việc cho bạn.
+王经理: 小阮，有个任务交给你。 = Tiểu Nguyễn, có một nhiệm vụ giao cho em.
+小阮: 好的，您说。 = Vâng, anh nói đi ạ.
+王经理: 你整理一下上个月的销售数据，做一份报告。 = Em tổng hợp số liệu bán hàng tháng trước, làm một bản báo cáo.
+小阮: 什么时候要？ = Khi nào anh cần ạ?
+王经理: 星期三下班以前发给我。 = Gửi cho anh trước khi tan làm thứ tư.
+小阮: 好的。报告用中文还是英文？ = Vâng. Báo cáo dùng tiếng Trung hay tiếng Anh ạ?
+王经理: 中文就行，简单一点儿。 = Tiếng Trung là được, đơn giản một chút.
+小阮: 没问题，我星期三以前发给您。 = Không vấn đề gì, em gửi anh trước thứ tư.
++ 任务 ^ nhiệm vụ = nhiệm vụ
++ 整理 ^ chỉnh lý = sắp xếp, tổng hợp
++ 数据 ^ số cứ = số liệu, dữ liệu
++ 报告 ^ báo cáo = báo cáo
++ 发 ^ phát = gửi
++ 还是 ^ hoàn thị = hay là (trong câu hỏi chọn)
++ 简单 ^ giản đơn = đơn giản
++ 没问题 ^ một vấn đề = không vấn đề gì
+* A 还是 B？: hỏi chọn một trong hai. Trong câu kể thì "hoặc" là 或者. || 今天还是明天？ = Hôm nay hay ngày mai? || 今天或者明天都行。 = Hôm nay hoặc ngày mai đều được.
+* 以前 và 之前: "trước" một mốc. Cả hai dùng được khi nói hạn. || 五点以前 = trước 5 giờ
+* 发给 + người: gửi cho ai. || 我发给您了。 = Tôi gửi cho anh rồi.
+? Sếp nói 尽快发给我. Bạn nên làm gì? :: *Hỏi lại: 今天下班以前可以吗？ = Tốt. 尽快 nghĩa là "càng sớm càng tốt", rất mơ hồ, nên chốt một mốc cụ thể. :: Để đến cuối tuần gửi = 尽快 là gấp, không phải khi nào rảnh. :: Gửi ngay bản chưa xong mà không nói gì = Dễ bị hiểu là làm ẩu. Nếu gửi bản nháp thì phải nói rõ.
+? "Anh cần file Excel hay PDF?" :: *您要Excel还是PDF？ = Đúng. Tên định dạng nói bằng tiếng Anh là bình thường. :: 您要Excel或者PDF？ = Trong câu hỏi chọn phải dùng 还是. :: 您要Excel吗PDF吗？ = Không đúng ngữ pháp.
+! Khi nhận việc, kiểm đủ bốn điều: 做什么 (làm gì), 什么时候要 (khi nào cần), 给谁 (đưa cho ai), 什么格式 (định dạng gì).
+## 5.2 | Nhắc lại để xác nhận | Tránh làm sai vì hiểu nhầm
+~ Kỹ sư Trương hướng dẫn một việc có nhiều bước.
+张工: 先检查机器，然后填这张表，最后拍照发到群里。 = Trước tiên kiểm tra máy, sau đó điền bảng này, cuối cùng chụp ảnh gửi vào nhóm.
+小阮: 我确认一下：先检查，再填表，最后发照片，对吗？ = Em xác nhận lại: kiểm tra trước, rồi điền bảng, cuối cùng gửi ảnh, đúng không ạ?
+张工: 对。每台机器都要检查。 = Đúng. Máy nào cũng phải kiểm tra.
+小阮: 一共是八台，是吗？ = Tổng cộng là tám máy, phải không ạ?
+张工: 不是，是十台，二楼还有两台。 = Không, là mười máy, tầng hai còn hai máy nữa.
+小阮: 哦，好的，十台。如果有问题，我找谁？ = À, vâng, mười máy. Nếu có vấn đề thì em tìm ai ạ?
+张工: 直接找我。 = Tìm thẳng anh.
++ 先 ^ tiên = trước tiên
++ 然后 ^ nhiên hậu = sau đó
++ 最后 ^ tối hậu = cuối cùng
++ 检查 ^ kiểm tra = kiểm tra
++ 机器 ^ cơ khí = máy móc
++ 确认 ^ xác nhận = xác nhận
++ 拍照 ^ phách chiếu = chụp ảnh
++ 群 ^ quần = nhóm (chat)
++ 直接 ^ trực tiếp = trực tiếp
+* 先…再/然后…最后…: khung kể các bước theo thứ tự. || 先开会，再吃饭。 = Họp trước rồi ăn sau.
+* 我确认一下: "tôi xác nhận lại một chút", mở đầu câu nhắc lại. Người Trung Quốc đánh giá cao thói quen này. || 我确认一下，是下周一，对吗？ = Tôi xác nhận lại, là thứ hai tuần sau, đúng không?
+* 每…都…: mỗi, đều. 每 gần như luôn đi cùng 都. || 每个人都要签字。 = Mỗi người đều phải ký tên.
+? Quản lý dặn năm việc liền một lúc. Bạn nên nói: :: *我记一下，然后跟您确认。 = Rất tốt: "Để em ghi lại, rồi xác nhận với anh." :: 太多了，我记不住。 = Thật thà nhưng không đưa ra cách giải quyết. :: 嗯嗯嗯。 = Gật liên tục mà không xác nhận là nguồn gốc của phần lớn hiểu nhầm.
+? 先填表再开机 nghĩa là: :: *Điền bảng trước rồi mới bật máy = Đúng: 先 là làm trước, 再 là làm sau. :: Bật máy trước rồi điền bảng = Ngược thứ tự. Với máy móc, nhầm thứ tự có thể nguy hiểm. :: Vừa điền bảng vừa bật máy = "Vừa… vừa…" là 一边…一边….
+! Chữ 吧, 嗯 hoặc nụ cười của cấp trên không phải lúc nào cũng là đồng ý. Với việc quan trọng, hãy nhắn một tin tóm tắt để có chữ viết.
+## 5.3 | Ưu tiên và từ chối khéo | Nói rằng đang quá tải mà vẫn hợp tác
+~ Bạn đang làm báo cáo thì được giao thêm việc.
+王经理: 小阮，这个翻译今天能做完吗？ = Tiểu Nguyễn, bản dịch này hôm nay làm xong được không?
+小阮: 王经理，我手上还有一份报告，也是今天要交的。 = Giám đốc Vương, em đang có một báo cáo, cũng phải nộp hôm nay.
+小阮: 您看哪个更急？ = Anh xem cái nào gấp hơn ạ?
+王经理: 翻译更急，客户在等。 = Bản dịch gấp hơn, khách đang đợi.
+小阮: 好的，那我先做翻译，报告明天上午交，可以吗？ = Vâng, vậy em dịch trước, báo cáo sáng mai nộp, được không ạ?
+王经理: 可以。来得及吗？ = Được. Có kịp không?
+小阮: 来得及，我五点以前给您。 = Kịp ạ, trước năm giờ em đưa anh.
++ 翻译 ^ phiên dịch = dịch, bản dịch
++ 做完 ^ tố hoàn = làm xong
++ 手上 ^ thủ thượng = trong tay, đang làm
++ 急 ^ cấp = gấp
++ 等 ^ đẳng = đợi
++ 来得及 ^ lai đắc cập = kịp ; không kịp là 来不及
++ 更 ^ cánh = hơn, càng
+* Động từ + 完: làm xong. Phủ định của khả năng là 做不完. || 我看完了。 = Tôi xem xong rồi. || 今天做不完。 = Hôm nay làm không xong được.
+* 您看…？: "Anh/chị xem…", nhường quyền quyết định cho cấp trên một cách lịch sự. || 您看这样行吗？ = Anh xem thế này được không?
+* Từ chối bằng lựa chọn: không nói "không làm được", mà nói làm được cái gì, vào lúc nào. || 今天可能来不及，明天上午可以吗？ = Hôm nay có thể không kịp, sáng mai được không?
+? Sếp giao việc thứ ba trong ngày, bạn chắc chắn không kịp. Câu nào tốt nhất? :: *我今天有两个急事，这个明天给您行吗？ = Tốt: nêu lý do và đưa mốc thay thế. :: 不行，我没时间。 = Thẳng quá, và không đưa ra giải pháp. :: 好的，没问题。 = Nhận rồi trễ hạn làm mất uy tín hơn là nói trước.
+? 来不及了 nghĩa là: :: *Không kịp nữa rồi = Đúng. :: Không đến nữa = Không đến là 不来了. :: Chưa đến lượt = Không liên quan.
+! Báo sớm luôn tốt hơn báo muộn. Nói từ buổi sáng rằng có thể trễ thì sếp còn cách xoay, nói lúc năm giờ chiều thì không.
+$ Nhận một việc gấp | Hỏi đủ thông tin và thương lượng thời hạn
+> 王经理: 小阮，客户要一份报价单，你准备一下。 = Tiểu Nguyễn, khách cần một bảng báo giá, em chuẩn bị nhé.
+- * 好的。请问是哪个客户？什么时候要？ = Vâng. Cho em hỏi là khách nào và khi nào cần ạ? -> Hai câu hỏi đúng trọng tâm nhất.
+- ~ 好的，马上做。 = Vâng, em làm ngay. -> Nhanh nhẹn, nhưng chưa biết làm cho ai và hạn nào.
+- x 我不会做。 = Em không biết làm. -> Nếu chưa biết, hãy nói 我没做过，能给我看一个例子吗？ (cho em xem một mẫu được không).
+> 王经理: 是上海的客户，一个小时以后要。 = Là khách Thượng Hải, một tiếng nữa cần.
+- * 时间有点儿紧，我先做价格部分，可以吗？ = Thời gian hơi gấp, em làm phần giá trước được không? -> Nói thật về thời gian và đưa cách làm khả thi.
+- ~ 我试试。 = Để em thử. -> Hơi mơ hồ, sếp không biết có kịp hay không.
+- x 不可能！ = Không thể nào! -> Phản ứng quá mạnh, chưa có giải pháp.
+> 王经理: 可以，做好了先给我看。 = Được, làm xong đưa anh xem trước.
+- * 好的，做好了我先发给您，您确认以后再发给客户。 = Vâng, làm xong em gửi anh trước, anh xác nhận rồi mới gửi khách. -> Nhắc lại đúng quy trình, sếp sẽ yên tâm.
+- ~ 好的。 = Vâng. -> Được, nhưng nhắc lại thứ tự sẽ chắc hơn.
+- x 直接发给客户吧。 = Cứ gửi thẳng cho khách đi. -> Trái với điều sếp vừa dặn.

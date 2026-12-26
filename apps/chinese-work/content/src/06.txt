@@ -1,0 +1,85 @@
+#T 6 | Báo cáo tiến độ và sự cố | Nói rõ đã làm đến đâu, vướng gì, cần gì
+## 6.1 | Báo tiến độ | Trả lời câu "Làm đến đâu rồi?"
+~ Giám đốc Vương hỏi tình hình dự án.
+王经理: 小阮，那个项目做得怎么样了？ = Tiểu Nguyễn, dự án đó làm đến đâu rồi?
+小阮: 已经完成了百分之七十。 = Đã hoàn thành 70% rồi ạ.
+王经理: 还剩什么？ = Còn lại gì?
+小阮: 还剩测试和最后的检查。 = Còn phần kiểm thử và kiểm tra cuối cùng.
+王经理: 能按时完成吗？ = Có hoàn thành đúng hạn không?
+小阮: 应该没问题，预计星期五完成。 = Chắc không vấn đề gì, dự kiến thứ sáu xong.
+王经理: 好，有问题及时告诉我。 = Tốt, có vấn đề gì báo anh kịp thời.
++ 项目 ^ hạng mục = dự án
++ 已经 ^ dĩ kinh = đã
++ 完成 ^ hoàn thành = hoàn thành
++ 剩 ^ thặng = còn lại
++ 测试 ^ trắc thí = kiểm thử, chạy thử
++ 按时 ^ án thời = đúng hạn, đúng giờ
++ 预计 ^ dự kế = dự kiến
++ 及时 ^ cập thời = kịp thời
++ 告诉 ^ cáo tố = nói cho biết
+* 已经…了: đã… rồi. || 我已经发了。 = Tôi đã gửi rồi.
+* 正在…: đang làm. Dùng khi chưa xong nhưng đang tiến hành. || 我们正在测试。 = Chúng tôi đang chạy thử.
+* 还没…: vẫn chưa. Cuối câu không có 了. || 还没做完。 = Vẫn chưa làm xong.
+? Sếp hỏi 做完了吗？, bạn còn khoảng một nửa. Trả lời tốt nhất: :: *还没，做了一半，今天下班前能做完。 = Tốt: tình trạng, mức độ, và mốc hoàn thành. :: 还没。 = Đúng nhưng sếp phải hỏi tiếp hai câu nữa. :: 快了快了。 = "Sắp rồi" mà không có mốc thì không ai yên tâm.
+? "Vẫn chưa nhận được" nói thế nào? :: *还没收到。 = Đúng. 还没 cộng động từ. :: 还没收到了。 = Đã có 没 thì không thêm 了 ở cuối. :: 不收到。 = Việc chưa xảy ra phủ định bằng 没, không dùng 不.
+! Công thức báo tiến độ ba câu: 已经… (đã làm) → 正在… (đang làm) → 预计… (dự kiến xong). Dùng được cả khi nói lẫn khi nhắn tin.
+## 6.2 | Báo trễ hạn | Xin lỗi, nêu lý do và đưa mốc mới
+~ Bạn biết sẽ không kịp hạn.
+小阮: 王经理，有件事要跟您说一下。 = Giám đốc Vương, có một việc em cần báo anh.
+王经理: 什么事？ = Việc gì?
+小阮: 报告可能要晚一天，非常抱歉。 = Báo cáo có thể phải muộn một ngày, em rất xin lỗi.
+王经理: 怎么回事？ = Chuyện là thế nào?
+小阮: 有些数据不对，我需要重新核对。 = Một số số liệu không đúng, em cần đối chiếu lại.
+王经理: 明天什么时候能给我？ = Mai lúc nào đưa anh được?
+小阮: 明天中午十二点以前一定给您。 = Trước 12 giờ trưa mai nhất định em đưa anh.
+王经理: 好，下次早点儿说。 = Được, lần sau nói sớm hơn.
++ 可能 ^ khả năng = có thể (đoán)
++ 晚 ^ vãn = muộn
++ 抱歉 ^ bão khiểm = xin lỗi (trang trọng)
++ 怎么回事 ^ chẩm ma hồi sự = chuyện là thế nào
++ 重新 ^ trùng tân = lại từ đầu
++ 核对 ^ hạch đối = đối chiếu, kiểm lại
++ 一定 ^ nhất định = nhất định
++ 下次 ^ hạ thứ = lần sau
+* Xin lỗi theo mức độ: 不好意思 (nhẹ, hằng ngày) → 对不起 (có lỗi thật) → 非常抱歉 (trang trọng, trong công việc). || 非常抱歉，让您久等了。 = Rất xin lỗi đã để anh/chị đợi lâu.
+* 可能要…: "có thể sẽ phải", báo trước điều không hay một cách nhẹ nhàng. || 可能要多花两天。 = Có thể phải mất thêm hai ngày.
+? Bạn làm hỏng một việc. Trình tự báo nào hợp lý? :: *Xin lỗi → việc gì → vì sao → khi nào xong = Đúng. Ngắn, rõ, có giải pháp. :: Vì sao → vì sao nữa → xin lỗi = Nghe như bào chữa. :: Chờ sếp hỏi rồi mới nói = Sếp sẽ mất lòng tin nhiều hơn là vì chính lỗi đó.
+? 早点儿说 trong lời sếp nghĩa là: :: *Nói sớm hơn = Đúng: 早点儿 cộng động từ là "sớm hơn một chút". :: Nói vào buổi sáng = Không phải. Buổi sáng là 早上. :: Nói nhanh lên = Nhanh lên là 快点儿.
+! Lý do chỉ nên một câu. Sếp cần biết khi nào xong và bạn cần hỗ trợ gì hơn là nghe toàn bộ câu chuyện.
+## 6.3 | Báo sự cố | Báo nhanh và chính xác khi có chuyện
+~ Dây chuyền dừng đột ngột, bạn gọi cho kỹ sư Trương.
+小阮: 张工，三号机器突然停了！ = Anh Trương, máy số ba đột nhiên dừng rồi!
+张工: 什么时候停的？ = Dừng lúc nào?
+小阮: 五分钟以前。屏幕上显示错误代码零七。 = Năm phút trước. Màn hình hiện mã lỗi 07.
+张工: 有没有人受伤？ = Có ai bị thương không?
+小阮: 没有，大家都很安全。 = Không có, mọi người đều an toàn.
+张工: 先关掉电源，不要碰机器，我马上过来。 = Tắt nguồn trước đã, đừng chạm vào máy, anh đến ngay.
+小阮: 好的，我已经关掉了。 = Vâng, em tắt rồi ạ.
++ 突然 ^ đột nhiên = đột nhiên
++ 停 ^ đình = dừng
++ 屏幕 ^ bình mạc = màn hình
++ 显示 ^ hiển thị = hiển thị
++ 错误 ^ thác ngộ = lỗi
++ 受伤 ^ thụ thương = bị thương
++ 安全 ^ an toàn = an toàn
++ 电源 ^ điện nguyên = nguồn điện
++ 碰 ^ bánh = chạm vào
+* 是…的 hỏi chi tiết việc đã xảy ra: lúc nào, ở đâu, ai làm. 是 thường được lược. || 你是什么时候发现的？ = Bạn phát hiện lúc nào?
+* Động từ + 掉: làm cho mất đi, tắt hẳn. || 关掉 = tắt đi || 删掉 = xóa đi
+* 不要 và 别 + động từ: cấm, dặn không làm. || 不要动！ = Đừng động vào! || 别开机。 = Đừng bật máy.
+? Có người bị thương nhẹ ở xưởng. Câu đầu tiên bạn nói qua điện thoại là gì? :: *二号车间有人受伤了，请马上过来！ = Đúng: địa điểm, chuyện gì, cần gì. Đủ trong một câu. :: 你好，今天很忙吗？ = Khẩn cấp thì bỏ qua chào hỏi. :: 出事了！出事了！ = Gây hoảng nhưng người nghe không biết phải đi đâu.
+? Bạn nghe 别碰！ Bạn phải: :: *Không chạm vào = Đúng. 别 là đừng, 碰 là chạm. :: Đẩy mạnh vào = Ngược nghĩa, và nguy hiểm. :: Chạy ra ngoài = Chạy ra là 快出去.
+! Học thuộc các chữ cảnh báo trong xưởng: 危险 (nguy hiểm), 小心 (cẩn thận), 禁止 (cấm), 紧急出口 (lối thoát hiểm), 高压 (cao áp).
+$ Dự án có vấn đề | Báo sự cố, đề xuất và chốt bước tiếp theo
+> 陈总: 项目进展怎么样？ = Dự án tiến triển thế nào?
+- * 已经完成百分之八十，不过有一个问题要跟您汇报。 = Đã xong 80%, nhưng có một vấn đề cần báo cáo với anh. -> Nêu tiến độ rồi chủ động nêu vấn đề. Rất chuyên nghiệp.
+- ~ 还可以。 = Cũng tạm ạ. -> Quá mơ hồ khi nói với tổng giám đốc.
+- x 都很好。 = Đều tốt cả. -> Giấu vấn đề, sau này lộ ra sẽ nặng hơn.
+> 陈总: 什么问题？ = Vấn đề gì?
+- * 供应商晚了三天，可能影响交货时间。 = Nhà cung cấp trễ ba ngày, có thể ảnh hưởng thời gian giao hàng. -> Nguyên nhân và ảnh hưởng, đúng hai điều sếp cần.
+- ~ 供应商有问题。 = Nhà cung cấp có vấn đề. -> Chưa nói vấn đề gì và ảnh hưởng ra sao.
+- x 不是我的错。 = Không phải lỗi của em. -> Sếp hỏi vấn đề, không hỏi lỗi của ai.
+> 陈总: 你有什么建议？ = Em có đề xuất gì?
+- * 我建议先用备用供应商，同时通知客户。 = Em đề xuất dùng nhà cung cấp dự phòng trước, đồng thời báo cho khách. -> Có hành động rõ ràng và nghĩ đến khách hàng.
+- ~ 我们可以等三天。 = Mình có thể đợi ba ngày. -> Là một phương án, nhưng cần nói rõ hậu quả.
+- x 您决定吧。 = Anh quyết định đi ạ. -> Nên đưa ít nhất một đề xuất rồi mới xin quyết định.

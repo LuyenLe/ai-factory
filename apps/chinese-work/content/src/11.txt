@@ -1,0 +1,81 @@
+#T 11 | Ăn uống và văn hóa công sở | Hòa nhập ngoài giờ làm và tránh những điều kiêng kỵ
+## 11.1 | Đi ăn trưa cùng đồng nghiệp | Gọi món, nói khẩu vị và chuyện trả tiền
+~ Giờ nghỉ trưa, Lâm rủ bạn đi ăn.
+小林: 中午想吃什么？ = Trưa nay muốn ăn gì?
+小阮: 都可以，不过我不太能吃辣。 = Gì cũng được, nhưng mình không ăn cay được lắm.
+小林: 那去楼下的面馆吧，他们的牛肉面很好吃。 = Vậy đi quán mì dưới nhà nhé, mì bò của họ rất ngon.
+小阮: 好啊。服务员，两碗牛肉面，一碗不要辣。 = Được đấy. Phục vụ ơi, hai bát mì bò, một bát không cay.
+小林: 我来付吧。 = Để mình trả.
+小阮: 不用不用，我们AA吧。 = Thôi thôi, mình chia đôi đi.
+小林: 没事，下次你请。 = Không sao, lần sau bạn mời.
+小阮: 好，那下次我请你！ = Được, vậy lần sau mình mời bạn!
++ 辣 ^ lạt = cay
++ 面馆 ^ miến quán = quán mì
++ 牛肉面 ^ ngưu nhục miến = mì bò
++ 好吃 ^ hảo ngật = ngon
++ 服务员 ^ phục vụ viên = nhân viên phục vụ
++ 碗 ^ oản = bát
++ 付 ^ phó = trả tiền
++ 请 ^ thỉnh = mời ; cũng là "xin, mời" trong 请坐
+* 不太能 + động từ: không… được lắm. || 我不太能喝酒。 = Tôi không uống rượu được lắm.
+* 请 với nghĩa mời: 我请你 là "mình mời", tức mình trả tiền. || 今天我请客。 = Hôm nay tôi đãi.
+? Đồng nghiệp nói 今天我请客. Họ định: :: *Trả tiền cho mọi người = Đúng. 请客 là đãi khách. :: Mời khách đến công ty = Không phải nghĩa này. :: Xin nghỉ hôm nay = Xin nghỉ là 请假.
+? Bạn ăn chay. Bạn nói với phục vụ: :: *我吃素，请不要放肉。 = Đúng: 吃素 là ăn chay, 不要放肉 là đừng cho thịt. :: 我不吃菜。 = Nghĩa là "Tôi không ăn rau/món ăn". :: 我是菜。 = Nghĩa là "Tôi là rau".
+! Thay nhau mời là cách xây dựng quan hệ. Nếu hôm nay người ta mời bạn, lần sau hãy chủ động mời lại, dù chỉ là một cốc trà sữa.
+## 11.2 | Liên hoan công ty | Nâng ly, từ chối rượu và nói lời chúc
+~ Tiệc cuối năm của công ty.
+陈总: 大家辛苦了一年，我敬大家一杯！ = Mọi người vất vả cả năm, tôi kính mọi người một ly!
+小阮: 谢谢陈总！祝您身体健康，生意兴隆！ = Cảm ơn tổng giám đốc! Chúc anh sức khỏe, làm ăn phát đạt!
+张工: 小阮，来，干杯！ = Tiểu Nguyễn, nào, cạn ly!
+小阮: 张工，不好意思，我酒精过敏，以茶代酒，行吗？ = Anh Trương, xin lỗi, em dị ứng cồn, lấy trà thay rượu được không ạ?
+张工: 没问题，随意！ = Không sao, tùy ý!
+小阮: 谢谢您一直教我，我敬您！ = Cảm ơn anh vẫn luôn chỉ dạy em, em kính anh!
++ 敬 ^ kính = kính, mời rượu
++ 杯 ^ bôi = cốc, ly
++ 祝 ^ chúc = chúc
++ 身体健康 ^ thân thể kiện khang = mạnh khỏe
++ 生意兴隆 ^ sinh ý hưng long = làm ăn phát đạt
++ 干杯 ^ can bôi = cạn ly
++ 过敏 ^ quá mẫn = dị ứng
++ 以茶代酒 ^ dĩ trà đại tửu = lấy trà thay rượu
++ 随意 ^ tùy ý = tùy ý, thoải mái
+* 祝 + người + lời chúc: các câu bốn chữ nghe rất đẹp. || 祝您工作顺利！ = Chúc anh/chị công việc thuận lợi! || 祝大家新年快乐！ = Chúc mọi người năm mới vui vẻ!
+* 一直 + động từ: luôn, suốt từ trước đến nay. || 他一直很忙。 = Anh ấy lúc nào cũng bận.
+? Bạn không uống rượu, sếp mời ly. Cách nào khéo nhất? :: *我开车来的，以茶代酒敬您！ = Rất khéo: có lý do, vẫn nâng ly và vẫn kính sếp. :: 我不喝。 = Từ chối trơ trọi dễ làm người mời ngượng. :: Uống dù không uống được = Không cần. Lý do sức khỏe hoặc lái xe luôn được tôn trọng.
+? Khi chạm ly với người lớn tuổi hoặc cấp trên, bạn nên: :: *Để miệng ly thấp hơn ly của họ = Đúng. Cử chỉ nhỏ thể hiện sự kính trọng. :: Để ly cao hơn = Dễ bị xem là không biết phép. :: Không chạm ly = Nên chạm nếu người ta đưa ly.
+! 干杯 nghĩa đen là "cạn ly" nhưng không phải lúc nào cũng phải uống hết. Nghe 随意 nghĩa là uống bao nhiêu tùy bạn.
+## 11.3 | Điều nên và không nên | Tránh những hiểu lầm văn hóa hay gặp
+~ Bạn hỏi chị Lý về chuyện tặng quà.
+小阮: 李姐，我想送王经理一个礼物，送钟可以吗？ = Chị Lý, em muốn tặng giám đốc Vương món quà, tặng đồng hồ treo tường được không?
+李静: 千万别送钟！“送钟”听起来像“送终”。 = Tuyệt đối đừng tặng đồng hồ! "Tặng chung" nghe giống "tiễn người qua đời".
+小阮: 哎呀，幸好问了您！那送什么好？ = Ôi, may mà hỏi chị! Vậy tặng gì thì tốt?
+李静: 送越南咖啡吧，又好又有特色。 = Tặng cà phê Việt Nam đi, vừa ngon vừa đặc sắc.
+小阮: 好主意！用什么颜色的包装？ = Ý hay! Dùng giấy gói màu gì ạ?
+李静: 红色最好，别用白色或者黑色。 = Màu đỏ là tốt nhất, đừng dùng màu trắng hoặc đen.
++ 送 ^ tống = tặng, tiễn, giao
++ 礼物 ^ lễ vật = quà
++ 钟 ^ chung = đồng hồ (treo, để bàn)
++ 千万别 ^ thiên vạn biệt = tuyệt đối đừng
++ 幸好 ^ hạnh hảo = may mà
++ 咖啡 ^ (phiên âm) = cà phê
++ 特色 ^ đặc sắc = nét đặc sắc
++ 包装 ^ bao trang = bao bì, giấy gói
++ 颜色 ^ nhan sắc = màu sắc
+* 又…又…: vừa… vừa…. || 又快又好 = vừa nhanh vừa tốt
+* 千万 + 别/要: nhấn mạnh lời dặn. || 千万别忘了！ = Tuyệt đối đừng quên! || 千万要小心。 = Nhất định phải cẩn thận.
+? Số nào được xem là đẹp, số nào nên tránh? :: *8 đẹp, 4 nên tránh = Đúng: 八 gần âm 发 (phát tài), 四 gần âm 死 (chết). Quà, phong bì thường tránh số 4. :: 4 đẹp, 8 nên tránh = Ngược lại. :: Không có kiêng kỵ gì về số = Có, và khá phổ biến trong kinh doanh.
+? Nhận danh thiếp từ khách, bạn nên: :: *Nhận bằng hai tay, đọc qua rồi mới cất = Đúng. Thể hiện sự tôn trọng. :: Nhận một tay, nhét túi quần sau = Bị xem là coi thường. :: Viết ghi chú lên danh thiếp ngay trước mặt khách = Nên tránh.
+! Nên tránh bàn chuyện chính trị, lãnh thổ và so sánh hai nước ở nơi làm việc. Nếu bị hỏi, có thể nói 我们聊点儿别的吧 (mình nói chuyện khác nhé) rồi đổi chủ đề.
+$ Bữa tiệc với khách hàng | Mời ngồi, nâng ly và đáp lời khen
+> 客户: 你的中文真不错，学了多久了？ = Tiếng Trung của bạn tốt thật, học bao lâu rồi?
+- * 过奖了，学了一年多，还差得远呢。 = Anh quá khen, tôi học hơn một năm, còn kém xa lắm. -> 过奖了 là cách nhận lời khen rất đẹp trong tình huống trang trọng.
+- ~ 一年。 = Một năm. -> Đúng câu hỏi nhưng hơi khô trên bàn tiệc.
+- x 不是，你说错了。 = Không, anh nói sai rồi. -> Bác bỏ lời khen quá thẳng.
+> 客户: 来，我敬你一杯！ = Nào, tôi kính bạn một ly!
+- * 谢谢！祝我们合作愉快！ = Cảm ơn! Chúc chúng ta hợp tác vui vẻ! -> 合作愉快 là lời chúc chuẩn nhất với đối tác.
+- * 不好意思，我要开车，以茶代酒，敬您！ = Xin lỗi, tôi phải lái xe, xin lấy trà thay rượu kính anh! -> Từ chối rượu mà vẫn giữ trọn không khí.
+- x 我不想喝。 = Tôi không muốn uống. -> Thiếu lý do và thiếu cử chỉ thay thế.
+> 客户: 今天的菜很好吃，谢谢你们的招待。 = Món hôm nay ngon lắm, cảm ơn sự tiếp đãi của các bạn.
+- * 您太客气了，欢迎下次再来越南！ = Anh khách sáo quá, lần sau lại đến Việt Nam nhé! -> Ấm áp và mở ra lần gặp tới.
+- ~ 不客气。 = Không có gì. -> Lịch sự, đủ dùng.
+- x 很贵的。 = Đắt lắm đấy. -> Nhắc đến giá tiền trước khách là điều nên tránh.

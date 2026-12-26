@@ -1,0 +1,90 @@
+#T 2 | Phỏng vấn xin việc | Trả lời những câu nhà tuyển dụng hay hỏi nhất
+## 2.1 | Giới thiệu bản thân | Nói về học vấn và kinh nghiệm trong một phút
+~ Bạn ngồi trước chị Lý ở phòng nhân sự trong buổi phỏng vấn.
+李静: 请坐。请先做一下自我介绍。 = Mời ngồi. Em giới thiệu về bản thân trước nhé.
+小阮: 您好！我叫阮明，今年二十六岁。 = Chào chị! Em tên là Nguyễn Minh, năm nay 26 tuổi.
+小阮: 我毕业于河内大学，专业是经济。 = Em tốt nghiệp Đại học Hà Nội, chuyên ngành kinh tế.
+李静: 你有工作经验吗？ = Em có kinh nghiệm làm việc không?
+小阮: 有，我有三年的工作经验。 = Có ạ, em có ba năm kinh nghiệm.
+李静: 你以前在哪家公司工作？ = Trước đây em làm ở công ty nào?
+小阮: 我在一家贸易公司做销售。 = Em làm kinh doanh ở một công ty thương mại.
++ 自我介绍 ^ tự ngã giới thiệu = tự giới thiệu
++ 毕业 ^ tất nghiệp = tốt nghiệp
++ 大学 ^ đại học = đại học
++ 专业 ^ chuyên nghiệp = chuyên ngành ; khác nghĩa "chuyên nghiệp" quen dùng trong tiếng Việt, dù 专业 cũng có nghĩa đó
++ 经验 ^ kinh nghiệm = kinh nghiệm
++ 以前 ^ dĩ tiền = trước đây
++ 贸易 ^ mậu dịch = thương mại
++ 销售 ^ tiêu thụ = bán hàng, kinh doanh
+* 毕业于 + trường: cách nói trang trọng, hợp với phỏng vấn. Khi nói thường dùng 从…毕业. || 我毕业于胡志明市经济大学。 = Tôi tốt nghiệp Đại học Kinh tế TP. Hồ Chí Minh.
+* Khoảng thời gian + 的 + danh từ: số năm đứng trước danh từ. || 我有五年的管理经验。 = Tôi có năm năm kinh nghiệm quản lý.
+* 在…做…: làm (vị trí gì) ở (đâu). || 我在工厂做质检。 = Tôi làm kiểm tra chất lượng ở nhà máy.
+? Bạn mới ra trường, chưa có kinh nghiệm. Trả lời câu 你有工作经验吗？ thế nào? :: *我刚毕业，不过我在公司实习过六个月。 = Tốt. Trung thực và chuyển sang điều bạn có: sáu tháng thực tập. :: 没有。 = Đúng sự thật nhưng tự đóng cửa. Hãy nói thêm điều bạn đã làm. :: 我有很多经验。 = Không đúng sự thật, và họ sẽ hỏi sâu ngay sau đó.
+? Muốn nói "Tôi học ngành quản trị kinh doanh": :: *我的专业是工商管理。 = Đúng. 专业 là chuyên ngành. :: 我很专业。 = Câu này nghĩa là "Tôi rất chuyên nghiệp". :: 我学大学。 = Thiếu tên ngành và không tự nhiên.
+! Chuẩn bị bài giới thiệu 45–60 giây theo thứ tự: tên → trường, ngành → kinh nghiệm → vì sao hợp vị trí này. Tập nói thành tiếng ít nhất mười lần.
+## 2.2 | Điểm mạnh và lý do ứng tuyển | Thuyết phục nhà tuyển dụng một cách khiêm tốn
+~ Giám đốc Vương hỏi sâu hơn.
+王经理: 你为什么想来我们公司？ = Vì sao em muốn vào công ty chúng tôi?
+小阮: 因为贵公司发展很快，我想学到更多东西。 = Vì quý công ty phát triển rất nhanh, em muốn học được nhiều hơn.
+王经理: 你觉得自己的优点是什么？ = Em thấy ưu điểm của mình là gì?
+小阮: 我做事认真，学东西也比较快。 = Em làm việc cẩn thận, học cũng khá nhanh.
+王经理: 那缺点呢？ = Thế còn khuyết điểm?
+小阮: 我的中文还不够流利，但是我每天都在学。 = Tiếng Trung của em chưa đủ lưu loát, nhưng ngày nào em cũng học.
+王经理: 你能接受加班吗？ = Em có chấp nhận làm thêm giờ không?
+小阮: 需要的时候可以。请问平时加班多吗？ = Khi cần thì được ạ. Cho em hỏi bình thường có phải làm thêm nhiều không?
++ 贵公司 ^ quý công ti = quý công ty ; cách gọi lịch sự công ty của người kia
++ 发展 ^ phát triển = phát triển
++ 优点 ^ ưu điểm = ưu điểm
++ 缺点 ^ khuyết điểm = khuyết điểm
++ 认真 ^ nhận chân = nghiêm túc, cẩn thận
++ 比较 ^ tỉ giảo = tương đối, khá
++ 流利 ^ lưu lợi = lưu loát
++ 接受 ^ tiếp thụ = chấp nhận
++ 加班 ^ gia ban = làm thêm giờ
+* 因为…所以…: vì… nên…. Khi trả lời câu hỏi 为什么, chỉ cần 因为 là đủ. || 因为我喜欢这个工作。 = Vì tôi thích công việc này.
+* 比较 + tính từ: "khá", giúp câu nói về mình bớt khoe. || 我的英语比较好。 = Tiếng Anh của tôi khá tốt.
+* 虽然/但是: nêu điểm yếu rồi nối ngay với việc đang cải thiện. || 我经验不多，但是我愿意学。 = Tôi chưa nhiều kinh nghiệm, nhưng tôi sẵn lòng học.
+? Nhà tuyển dụng hỏi khuyết điểm. Câu nào tốt nhất? :: *我有时候太注意细节，现在我会先定好时间。 = Tốt. Nêu điểm yếu thật và cách đang sửa. :: 我没有缺点。 = Không ai tin, và cho thấy bạn thiếu tự nhận thức. :: 我常常迟到。 = Đây là điểm yếu làm bạn bị loại ngay.
+? Bạn muốn hỏi về làm thêm giờ mà không gây ấn tượng xấu: :: *请问平时加班多吗？ = Tốt. Lịch sự và trung tính. :: 我不想加班。 = Quá thẳng ở vòng phỏng vấn đầu. :: 加班有意思吗？ = Lạc nghĩa: "Làm thêm có thú vị không?"
+! Khi nói về công ty của họ dùng 贵公司, nói về công ty mình dùng 我们公司. Nhầm hai từ này nghe khá buồn cười.
+## 2.3 | Lương và kết thúc phỏng vấn | Hỏi lương, thời gian đi làm và chào ra về
+~ Cuối buổi phỏng vấn.
+李静: 你期望的工资是多少？ = Mức lương em mong muốn là bao nhiêu?
+小阮: 我期望的月薪是一千五百万到一千八百万越南盾。 = Em mong muốn lương tháng từ 15 đến 18 triệu đồng.
+李静: 试用期是两个月，可以吗？ = Thời gian thử việc là hai tháng, được không?
+小阮: 可以。请问试用期的工资是多少？ = Được ạ. Cho em hỏi lương thử việc là bao nhiêu?
+李静: 是正式工资的百分之八十五。你什么时候可以上班？ = Bằng 85% lương chính thức. Khi nào em có thể đi làm?
+小阮: 下个月一号就可以。 = Mùng một tháng sau là được ạ.
+李静: 好的，我们会在一周内通知你。 = Được, chúng tôi sẽ báo cho em trong vòng một tuần.
+小阮: 谢谢您给我这个机会，再见！ = Cảm ơn chị đã cho em cơ hội này, chào chị!
++ 期望 ^ kỳ vọng = mong muốn, kỳ vọng
++ 工资 ^ công tư = tiền lương
++ 月薪 ^ nguyệt tân = lương tháng
++ 试用期 ^ thí dụng kỳ = thời gian thử việc
++ 正式 ^ chính thức = chính thức
++ 百分之 ^ bách phân chi = phần trăm ; đọc trước con số: 百分之八十五
++ 通知 ^ thông tri = thông báo
++ 机会 ^ cơ hội = cơ hội
+* 百分之 + số: phần trăm đọc ngược với tiếng Việt, "phần trăm" đứng trước. || 百分之十 = 10%
+* 万 là mười nghìn: người Trung Quốc đếm theo đơn vị 万, không theo triệu. 15 triệu là 1500 lần 万, nên nói 一千五百万. || 一百万 = một triệu || 一千万 = mười triệu
+* 就: nhấn mạnh sớm hoặc dễ. || 明天就可以。 = Ngay ngày mai là được.
+? "20 triệu đồng" nói thế nào? :: *两千万越南盾 = Đúng. 20 triệu bằng 2000 lần 万, nên là 两千万. :: 二十百万越南盾 = Tiếng Trung không ghép kiểu này. :: 二十万越南盾 = Đây chỉ là 200 nghìn đồng.
+? Họ hỏi mức lương nhưng bạn muốn biết thêm trước. Bạn nói: :: *我想先了解一下工作内容和福利，可以吗？ = Tốt. Lịch sự và hợp lý: xin tìm hiểu công việc và phúc lợi trước. :: 多少都可以。 = "Bao nhiêu cũng được" làm bạn mất thế thương lượng. :: 你先说。 = Cộc lốc.
+! Khi nói số tiền lớn, hãy viết con số ra giấy hoặc bấm trên điện thoại cho cả hai cùng nhìn. Nhầm giữa 万 và nghìn là lỗi rất phổ biến và rất đắt.
+$ Phỏng vấn thử | Trả lời trọn một buổi phỏng vấn ngắn
+> 王经理: 你好，请先介绍一下自己。 = Chào em, em giới thiệu về mình trước đi.
+- * 您好！我叫阮明，毕业于河内大学，有三年的销售经验。 = Chào anh! Em là Nguyễn Minh, tốt nghiệp Đại học Hà Nội, có ba năm kinh nghiệm kinh doanh. -> Gọn: tên, trường, kinh nghiệm. Đúng ba điều họ cần.
+- ~ 我叫阮明，我喜欢看电影。 = Em là Nguyễn Minh, em thích xem phim. -> Sở thích có thể nói sau, hãy ưu tiên thông tin liên quan công việc.
+- x 简历上都有。 = Trong CV có hết rồi. -> Nghe thiếu thiện chí. Họ hỏi để nghe cách bạn nói.
+> 王经理: 你为什么离开以前的公司？ = Vì sao em rời công ty cũ?
+- * 我想找一个更有发展机会的工作。 = Em muốn tìm một công việc có nhiều cơ hội phát triển hơn. -> Hướng về phía trước, không chê ai.
+- x 以前的老板不好。 = Sếp cũ không tốt. -> Nói xấu sếp cũ khiến họ lo rằng sau này bạn cũng nói về họ như vậy.
+- ~ 因为工资太低。 = Vì lương quá thấp. -> Có thể thật, nhưng nên nói cùng lý do phát triển để không nghe như chỉ vì tiền.
+> 王经理: 如果同事不同意你的想法，你怎么办？ = Nếu đồng nghiệp không đồng ý với ý kiến của em, em làm thế nào?
+- * 我会先听他的理由，再一起讨论。 = Em sẽ nghe lý do của họ trước rồi cùng thảo luận. -> Cho thấy bạn biết lắng nghe và hợp tác.
+- ~ 我会问经理。 = Em sẽ hỏi giám đốc. -> Dùng được khi hai bên bế tắc, nhưng không nên là bước đầu tiên.
+- x 我不听他的。 = Em không nghe họ. -> Thể hiện khó làm việc nhóm.
+> 王经理: 你有什么问题想问我们吗？ = Em có câu hỏi gì muốn hỏi chúng tôi không?
+- * 请问这个岗位每天的主要工作是什么？ = Cho em hỏi công việc chính hằng ngày của vị trí này là gì? -> Câu hỏi tốt, cho thấy bạn quan tâm đến công việc thật.
+- x 没有。 = Không có. -> Bỏ lỡ cơ hội. Luôn chuẩn bị ít nhất một câu hỏi.
+- ~ 公司有几天年假？ = Công ty có mấy ngày phép năm? -> Hỏi được, nhưng nên hỏi về công việc trước.

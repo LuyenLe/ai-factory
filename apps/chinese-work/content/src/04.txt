@@ -1,0 +1,87 @@
+#T 4 | Số, giờ và lịch họp | Hẹn giờ, báo số lượng và sắp lịch không nhầm
+## 4.1 | Số đếm và số lượng | Nói và nghe đúng con số trong công việc
+~ Bạn kiểm hàng cùng đồng nghiệp Lâm.
+小林: 这次一共有多少箱？ = Lần này tổng cộng bao nhiêu thùng?
+小阮: 一共两百五十箱。 = Tổng cộng 250 thùng.
+小林: 每箱几个？ = Mỗi thùng mấy cái?
+小阮: 每箱十二个，一共三千个。 = Mỗi thùng 12 cái, tổng cộng 3.000 cái.
+小林: 单价是多少？ = Đơn giá bao nhiêu?
+小阮: 单价是四十四块五。 = Đơn giá là 44 tệ rưỡi.
+小林: 四十四，不是十四，对吧？ = Bốn mươi tư, không phải mười bốn, đúng không?
+小阮: 对，四十四块五毛。 = Đúng, 44 tệ 5 hào.
++ 一共 ^ nhất cộng = tổng cộng
++ 箱 ^ sương = thùng
++ 每 ^ mỗi = mỗi
++ 单价 ^ đơn giá = đơn giá
++ 块 ^ khối = tệ (khẩu ngữ) ; viết là 元
++ 毛 ^ mao = hào ; 1 tệ bằng 10 hào
++ 两 ^ lưỡng = hai (đi với lượng từ)
++ 百 ^ bách = trăm
++ 千 ^ thiên = nghìn
++ 万 ^ vạn = mười nghìn
+* 二 và 两: đếm số, số thứ tự, số hàng chục dùng 二 (十二, 二十, 第二). Trước lượng từ và trước 千, 万 dùng 两. || 两个人 = hai người || 两千 = hai nghìn || 二楼 = tầng hai
+* 零: khi có hàng bị trống ở giữa, đọc 零 một lần. || 一百零五 = 105 || 一千零八 = 1008
+* Lượng từ: giữa số và danh từ phải có lượng từ. Chưa biết dùng từ nào thì dùng 个. || 三个文件 = ba tài liệu || 两台电脑 = hai máy tính || 五箱货 = năm thùng hàng
+? Bạn muốn nói "hai đồng nghiệp": :: *两个同事 = Đúng: trước lượng từ dùng 两. :: 二个同事 = Lỗi phổ biến: 二 không đứng trước 个. :: 两同事 = Thiếu lượng từ 个.
+? 35.000 đọc thế nào? :: *三万五千 = Đúng. Tách theo 万: 3 vạn 5 nghìn. :: 三十五千 = Cách ghép kiểu tiếng Việt, tiếng Trung không dùng. :: 三千五百 = Đây là 3.500.
+! Khi đọc số phòng, số điện thoại, số 1 hay đọc là yāo để khỏi nhầm với 七 (qī). Ví dụ 110 đọc yāo yāo líng. Và nhớ: 250 nên đọc 两百五十 hoặc 二百五十, vì 二百五 là tiếng lóng chê người ngốc.
+## 4.2 | Giờ và ngày | Nói thời gian đúng thứ tự
+~ Chị Lý hỏi lịch của bạn.
+李静: 小阮，明天下午你有时间吗？ = Tiểu Nguyễn, chiều mai em có thời gian không?
+小阮: 几点？ = Mấy giờ ạ?
+李静: 两点半到三点半。 = Từ hai rưỡi đến ba rưỡi.
+小阮: 不好意思，三点我有一个会。 = Xin lỗi chị, ba giờ em có một cuộc họp.
+李静: 那后天上午呢？十二月二十九号，星期二。 = Thế sáng ngày kia thì sao? 29 tháng 12, thứ ba.
+小阮: 星期二上午九点以后都可以。 = Sáng thứ ba sau chín giờ lúc nào cũng được ạ.
+李静: 好，那就星期二上午九点一刻。 = Được, vậy chín giờ mười lăm sáng thứ ba nhé.
++ 时间 ^ thời gian = thời gian
++ 半 ^ bán = rưỡi, một nửa
++ 后天 ^ hậu thiên = ngày kia
++ 上午 ^ thượng ngọ = buổi sáng
++ 下午 ^ hạ ngọ = buổi chiều
++ 星期 ^ tinh kỳ = tuần, thứ
++ 号 ^ hiệu = ngày (trong tháng), số
++ 以后 ^ dĩ hậu = sau (thời điểm)
++ 一刻 ^ nhất khắc = mười lăm phút
+* Thứ tự từ lớn đến nhỏ: năm, tháng, ngày, thứ, buổi, giờ. Ngược hoàn toàn với tiếng Việt. || 十二月二十九号星期二上午九点 = 9 giờ sáng thứ ba ngày 29 tháng 12
+* Thứ trong tuần: 星期一 là thứ hai, nên số luôn ít hơn tiếng Việt một. Chủ nhật là 星期天 hoặc 星期日. || 星期五 = thứ sáu || 星期天 = chủ nhật
+* Thời gian đứng trước động từ: nói lúc nào rồi mới nói làm gì. || 我明天九点开会。 = Tôi họp lúc 9 giờ ngày mai.
+? Sếp nói 星期四开会. Đó là thứ mấy? :: *Thứ năm = Đúng. Lấy số trong tiếng Trung cộng một. :: Thứ tư = Đây là lỗi hay gặp nhất của người Việt: 星期四 là thứ năm. :: Thứ sáu = Thứ sáu là 星期五.
+? "Tôi đến công ty lúc 8 giờ" nói thế nào? :: *我八点到公司。 = Đúng: thời gian đứng trước động từ. :: 我到公司八点。 = Đặt giờ ở cuối theo kiểu tiếng Việt là sai. :: 八点公司我到。 = Sai trật tự.
+! Cẩn thận với 半: 两点半 là 2 giờ 30. Còn 半天 là nửa ngày, 半个小时 là nửa tiếng.
+## 4.3 | Hẹn và đổi lịch họp | Đặt, đổi và xác nhận cuộc họp
+~ Cuộc họp ngày mai phải đổi giờ.
+小阮: 王经理，明天的会议可以改时间吗？ = Giám đốc Vương, cuộc họp ngày mai đổi giờ được không ạ?
+王经理: 为什么？ = Vì sao?
+小阮: 客户临时有事，十点来不了。 = Khách hàng có việc đột xuất, 10 giờ không đến được.
+王经理: 他们什么时候方便？ = Khi nào họ tiện?
+小阮: 他们说下午三点比较方便。 = Họ nói ba giờ chiều thì tiện hơn.
+王经理: 行，改到下午三点吧。你通知一下大家。 = Được, đổi sang ba giờ chiều đi. Em báo cho mọi người.
+小阮: 好的，我马上发通知，再订一下会议室。 = Vâng, em gửi thông báo ngay, rồi đặt lại phòng họp.
++ 会议 ^ hội nghị = cuộc họp
++ 改 ^ cải = đổi, sửa
++ 客户 ^ khách hộ = khách hàng
++ 临时 ^ lâm thời = đột xuất, tạm thời
++ 方便 ^ phương tiện = tiện, thuận tiện
++ 马上 ^ mã thượng = ngay lập tức
++ 订 ^ đính = đặt trước
++ 会议室 ^ hội nghị thất = phòng họp
+* 改到 + thời gian mới: đổi sang. || 会议改到星期五了。 = Cuộc họp đổi sang thứ sáu rồi.
+* Động từ + 不了: không thể làm được vì hoàn cảnh. || 我今天去不了。 = Hôm nay tôi không đi được.
+* 提前 và 推迟: dời sớm lên và lùi lại. || 会议提前半个小时。 = Cuộc họp sớm lên nửa tiếng. || 会议推迟到下周一。 = Cuộc họp lùi đến thứ hai tuần sau.
+? Khách đề nghị: 能不能推迟一天？ Họ muốn gì? :: *Lùi lại một ngày = Đúng. 推迟 là lùi muộn hơn. :: Sớm hơn một ngày = Sớm hơn là 提前. :: Hủy cuộc họp = Hủy là 取消.
+? Bạn muốn hỏi khách khi nào tiện, lịch sự nhất: :: *请问您什么时候方便？ = Đúng. Hỏi "khi nào anh/chị tiện" để khách chọn. :: 你什么时候有空？ = Dùng được với đồng nghiệp, hơi thân mật với khách. :: 你必须三点来。 = "Anh phải đến lúc ba giờ" là ra lệnh cho khách.
+! Sau khi đổi lịch, luôn nhắn lại đủ bốn điều: việc gì, ngày nào, giờ nào, ở đâu. Ví dụ: 项目会议改到明天下午三点，二号会议室.
+$ Sắp lịch với khách hàng | Hẹn giờ, đổi giờ và xác nhận
+> 客户: 你好，我想约你们经理见面。 = Chào bạn, tôi muốn hẹn gặp giám đốc bên bạn.
+- * 好的，请问您哪天方便？ = Vâng, xin hỏi ngày nào anh tiện ạ? -> Hỏi ngày trước, giờ sau. Rất chuẩn.
+- ~ 什么事？ = Việc gì? -> Nên biết mục đích, nhưng hỏi vậy thì cộc. Thử 请问是关于什么事？
+- x 他很忙。 = Ông ấy bận lắm. -> Như đuổi khách. Hãy đưa ra thời gian có thể gặp.
+> 客户: 星期四下午可以吗？ = Chiều thứ năm được không?
+- * 星期四下午三点以后可以，您看行吗？ = Chiều thứ năm sau ba giờ thì được, anh thấy ổn không? -> Đưa lựa chọn cụ thể và hỏi lại ý khách.
+- ~ 可以。 = Được. -> Đúng nhưng chưa chốt giờ, khách phải hỏi thêm.
+- x 星期四是星期几？ = Câu này vô nghĩa. -> 星期四 là thứ năm.
+> 客户: 那就三点半吧。 = Vậy ba rưỡi nhé.
+- * 好的，星期四下午三点半，在我们公司，到时候见！ = Vâng, ba rưỡi chiều thứ năm, tại công ty chúng tôi, hẹn gặp anh! -> Xác nhận đủ ngày, giờ, địa điểm.
+- ~ 好的，再见。 = Vâng, chào anh. -> Lịch sự nhưng thiếu bước xác nhận.
+- x 三点半太晚了。 = Ba rưỡi muộn quá. -> Chính bạn vừa nói sau ba giờ là được.
