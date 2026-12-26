@@ -1,5 +1,20 @@
 # Nguồn video ứng viên: Chinese Hairstyle Remix
 
+> **Cập nhật 26/12/2026: dùng bộ nguồn này.** Mẫu CEO chọn: [cách thắt bím tóc đơn giản](https://www.youtube.com/shorts/raDJ7czKRyw): tay người thật tạo kiểu trên manocanh có tóc, máy quay cố định. Mẫu chỉ để tham khảo: trang không có giấy phép dùng lại và hình có dấu TikTok của tài khoản khác.
+>
+> | Nguồn | Video của Yến Linh Hair | Số kiểu (theo tiêu đề) | Giấy phép |
+> |---|---|---|---|
+> | A | [Số 08](https://www.youtube.com/watch?v=FxXT3tdbk3o), 14:55 | 5 | Creative Commons theo bộ lọc YouTube, chưa mở được trang để kiểm lại |
+> | B | [Số 20](https://www.youtube.com/watch?v=3AwPuc-Fxi4), 13:26 | 5 | Trang ghi Creative Commons |
+> | C | [Số 22](https://www.youtube.com/watch?v=ZRg7hStP2h4), 7:40 | 4 | Trang ghi Creative Commons |
+>
+> Dự phòng cùng kênh: [số 27](https://www.youtube.com/watch?v=ifAh3hfPhAc), [số 12](https://www.youtube.com/watch?v=L_ukWrKBRdU), [số 62](https://www.youtube.com/watch?v=2eVUQphklo4), đều ghi Creative Commons.
+>
+> Mới xem ảnh đại diện, chưa xem được video vì YouTube đòi đăng nhập. Còn thiếu: 3 file video. Khi dùng phải ghi tên kênh, link và nói rõ đã cắt ghép; thay nhạc gốc.
+>
+> Các ứng viên Bilibili bên dưới không còn là lựa chọn chính.
+
+
 Số liệu lấy trực tiếp từ trang Bilibili ngày 24/12/2026. **Chưa tải video nào.** Số kiểu tóc lấy theo tiêu đề, chưa xem video để đếm.
 
 ## Bộ đề xuất: 3 video, cùng tác giả 花生任儿呀

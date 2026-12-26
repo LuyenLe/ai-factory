@@ -93,8 +93,8 @@ Mặc định sẽ dùng nếu CEO không nói khác (đề xuất mới, không
 
 ## 8. Exact checkpoint for the next session
 
-- **Yêu cầu đúng:** video hướng dẫn từng bước tết bím, búi, cột tóc. `pilot_001` (video khoe kiểu tóc) làm sai yêu cầu.
-- **Trạng thái:** `data/projects/pilot_002` có 3 video hướng dẫn hoạt hình tự vẽ, 9 kiểu. Chờ CEO đánh giá.
-- **Bản trộn từ 3 video người thật:** chưa làm. Cần 3 file video hướng dẫn được phép dùng; ứng viên ở `SOURCE_CANDIDATES.md`.
-- **Đã thử ngày 26/12:** Wikimedia Commons vẫn chặn (429); kho video mở trên Hugging Face chỉ có 1 cảnh cột tóc rõ thao tác trong 13 cảnh đã xem.
+- **Yêu cầu đúng:** tay người thật tạo kiểu (tết, búi, cột) trên manocanh có tóc, theo mẫu ở đầu `SOURCE_CANDIDATES.md`. Không phải hoạt hình, không phải phim khoe kiểu tóc.
+- **Trạng thái:** chưa có video nào đúng yêu cầu. `pilot_001` và `pilot_002` đều bị CEO loại về hình thức.
+- **Nguồn đã chọn:** 3 video của Yến Linh Hair, tổng 14 kiểu. Đang thiếu file video.
+- **Khi có file:** đặt vào `data/projects/pilot_003/source/` (không commit), chạy `tools/remix.py probe`, `sheet`, `cuts`, viết `plan.json`, `render`, `qa`.
 - **Nhánh:** `claude/optimistic-mendel-p4udtb` của `ai-factory`.

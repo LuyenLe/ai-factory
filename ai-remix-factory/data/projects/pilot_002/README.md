@@ -1,5 +1,7 @@
 # pilot_002: 3 video hướng dẫn tết, búi, cột tóc (26/12/2026)
 
+> **CEO không chọn hình thức hoạt hình (26/12).** Cần tay người thật trên manocanh, xem `SOURCE_CANDIDATES.md`.
+
 Yêu cầu của CEO: video **hướng dẫn cách làm** (tết bím, búi, cột), không phải video khoe kiểu tóc. `pilot_001` làm sai yêu cầu này và được thay bằng bộ này.
 
 | Video | Tết | Búi | Cột |
