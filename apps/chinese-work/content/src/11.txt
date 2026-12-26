@@ -29,7 +29,7 @@
 张工: 小阮，来，干杯！ = Tiểu Nguyễn, nào, cạn ly!
 小阮: 张工，不好意思，我酒精过敏，以茶代酒，行吗？ = Anh Trương, xin lỗi, em dị ứng cồn, lấy trà thay rượu được không ạ?
 张工: 没问题，随意！ = Không sao, tùy ý!
-小阮: 谢谢您一直教我，我敬您！ = Cảm ơn anh vẫn luôn chỉ dạy em, em kính anh!
+小阮: 谢谢您一直{教|jiāo}我，我敬您！ = Cảm ơn anh vẫn luôn chỉ dạy em, em kính anh!
 + 敬 ^ kính = kính, mời rượu
 + 杯 ^ bôi = cốc, ly
 + 祝 ^ chúc = chúc
