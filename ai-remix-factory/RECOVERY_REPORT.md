@@ -2,7 +2,9 @@
 
 Ngày kiểm tra: 24/12/2026. Nơi chạy: phiên cloud, không nối với máy tính của CEO.
 
-> **Cập nhật cuối ngày 24/12:** đã dựng 3 video thử từ 3 phim Public Domain, xem `data/projects/pilot_001/README.md`. Các mục 1–7 bên dưới là kết quả truy tìm trước khi dựng.
+> **Cập nhật 26/12:** đã dựng 3 video hướng dẫn tết, búi, cột, xem `data/projects/pilot_002/README.md`.
+>
+> **Cuối ngày 24/12 (sai yêu cầu):** đã dựng 3 video thử từ 3 phim Public Domain, xem `data/projects/pilot_001/README.md`. Các mục 1–7 bên dưới là kết quả truy tìm trước khi dựng.
 
 **Kết luận:** không tìm thấy dữ liệu hay kết quả chạy nào của dự án ở những nơi đã kiểm. Chưa có video đầu ra. Chưa thể dựng vì thiếu 3 video nguồn. Một số nơi chưa kiểm tra được (mục 2), nên chưa thể kết luận dự án chưa từng tồn tại.
 
@@ -91,8 +93,8 @@ Mặc định sẽ dùng nếu CEO không nói khác (đề xuất mới, không
 
 ## 8. Exact checkpoint for the next session
 
-- **Trạng thái:** bản thử đã DONE đủ 5 bước với nguồn thay thế; `remix.py qa` PASS 3/3. Chờ CEO đánh giá.
-- **Bản video Trung Quốc:** chưa bắt đầu dựng. Ba ứng viên ở `SOURCE_CANDIDATES.md`, chưa tải; chờ tác giả cho phép và file gốc.
+- **Yêu cầu đúng:** video hướng dẫn từng bước tết bím, búi, cột tóc. `pilot_001` (video khoe kiểu tóc) làm sai yêu cầu.
+- **Trạng thái:** `data/projects/pilot_002` có 3 video hướng dẫn hoạt hình tự vẽ, 9 kiểu. Chờ CEO đánh giá.
+- **Bản trộn từ 3 video người thật:** chưa làm. Cần 3 file video hướng dẫn được phép dùng; ứng viên ở `SOURCE_CANDIDATES.md`.
+- **Đã thử ngày 26/12:** Wikimedia Commons vẫn chặn (429); kho video mở trên Hugging Face chỉ có 1 cảnh cột tóc rõ thao tác trong 13 cảnh đã xem.
 - **Nhánh:** `claude/optimistic-mendel-p4udtb` của `ai-factory`.
-- **Khi có file mới:** `remix.py probe`, `sheet`, `cuts` để tìm mốc; viết `plan.json` mới; `render`; `qa`.
-- **Không cần tìm lại** các nguồn ở bảng "Đã kiểm".
