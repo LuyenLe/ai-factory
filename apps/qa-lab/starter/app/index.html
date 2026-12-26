@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ShopLab</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:16px}
+nav{display:flex;gap:16px;align-items:center;border-bottom:1px solid #ccc;padding-bottom:12px}
+li{margin:12px 0}button,input{font:inherit;padding:8px 12px}label{display:block;margin-top:12px}
+</style>
+</head>
+<body>
+<nav><a href="#/">ShopLab</a><a href="#/cart">Giỏ hàng <span data-testid="cart-count">0</span></a><span id="who"><a href="#/login">Đăng nhập</a></span></nav>
+<main id="main"></main>
+<script>
+const BUG = new Set(__BUG__), main = document.querySelector('#main'), vnd = n => n.toLocaleString('vi-VN') + ' ₫';
+let cart = [], me = null, token = '';
+const api = (path, opt = {}) => fetch('/api' + path, { ...opt, headers: { 'content-type': 'application/json', ...(token && { authorization: 'Bearer ' + token }) }, body: opt.body && JSON.stringify(opt.body) }).then(async r => ({ status: r.status, body: await r.json() }));
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const count = () => document.querySelector('[data-testid=cart-count]').textContent = BUG.has('cart') ? Math.min(1, cart.length) : cart.reduce((s, c) => s + c.qty, 0);
+const views = {
+  async '#/'() {
+    const box = el('input', { id: 'q', type: 'search' }), list = el('ul'), status = el('p'); status.setAttribute('role', 'status');
+    const load = async () => {
+      status.textContent = 'Đang tải…';
+      const { body } = await api('/products?q=' + encodeURIComponent(box.value)); list.innerHTML = '';
+      status.textContent = body.total ? `Có ${body.total} sản phẩm` : 'Không tìm thấy sản phẩm phù hợp';
+      for (const p of body.items) {
+        const add = el('button', { textContent: 'Thêm vào giỏ', disabled: !p.stock, onclick() { const c = cart.find(x => x.id === p.id); c ? c.qty++ : cart.push({ ...p, qty: 1 }); count(); } });
+        const li = el('li', {}, el('b', { textContent: p.name }), ` ${vnd(p.price)} `, p.stock ? '' : 'Hết hàng ', add); li.dataset.testid = 'product'; list.append(li);
+      }
+    };
+    const form = el('form', { onsubmit(e) { e.preventDefault(); load(); } }, el('label', { htmlFor: 'q', textContent: 'Tìm sản phẩm' }), box, el('button', { textContent: 'Tìm' }));
+    main.replaceChildren(el('h1', { textContent: 'Sản phẩm' }), form, status, list); await load();
+  },
+  '#/login'() {
+    const email = el('input', { id: 'email', type: 'email' }), pw = el('input', { id: 'pw', type: 'password' }), err = el('p'); err.setAttribute('role', 'alert');
+    const form = el('form', { noValidate: true, async onsubmit(e) {
+      e.preventDefault(); const r = await api('/login', { method: 'POST', body: { email: email.value, password: pw.value } });
+      if (r.status !== 200) return err.textContent = r.body.error;
+      token = r.body.token; me = r.body.user; const n = el('span', { textContent: me.name }); n.dataset.testid = 'user-name'; document.querySelector('#who').replaceChildren(n); location.hash = '#/';
+    } }, el('label', { htmlFor: 'email', textContent: 'Email' }), email, el('label', { htmlFor: 'pw', textContent: 'Mật khẩu' }), pw, el('p', {}, el('button', { textContent: 'Đăng nhập' })), err);
+    main.replaceChildren(el('h1', { textContent: 'Đăng nhập' }), form);
+  },
+  '#/cart'() {
+    if (!cart.length) return main.replaceChildren(el('h1', { textContent: 'Giỏ hàng' }), el('p', { textContent: 'Giỏ hàng đang trống' }));
+    const total = el('b', { textContent: vnd(cart.reduce((s, c) => s + c.price * c.qty, 0)) }); total.dataset.testid = 'total';
+    const msg = el('p'); msg.setAttribute('role', 'status');
+    const buy = el('button', { textContent: 'Đặt hàng', async onclick() {
+      if (!me) return location.hash = '#/login';
+      const r = await api('/orders', { method: 'POST', body: { items: cart.map(c => ({ productId: c.id, qty: c.qty })) } });
+      if (r.status !== 201) return msg.textContent = r.body.error; cart = []; count();
+      main.replaceChildren(el('h1', { textContent: 'Giỏ hàng' }), Object.assign(msg, { textContent: `Đặt hàng thành công. Mã đơn ${r.body.id}, tổng ${vnd(r.body.total)}` }));
+    } });
+    main.replaceChildren(el('h1', { textContent: 'Giỏ hàng' }), el('ul', {}, ...cart.map(c => el('li', { textContent: `${c.name} × ${c.qty}` }))), el('p', {}, 'Tổng cộng ', total), buy, msg);
+  },
+};
+const go = () => (views[location.hash] || views['#/'])(); addEventListener('hashchange', go); go();
+</script>
+</body>
+</html>
