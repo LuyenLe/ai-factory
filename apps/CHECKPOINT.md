@@ -1,0 +1,16 @@
+# Checkpoint
+
+| App | Trạng thái | Link |
+|---|---|---|
+| Tiếng Trung công sở | Chưa bắt đầu | – |
+| QA nâng cao | Chưa bắt đầu | – |
+
+## Việc kế tiếp
+1. Lát cắt trọn vẹn của `chinese-work` (một bài có tiếng, chạy trên link).
+2. Lát cắt trọn vẹn của `qa-lab` (một bài SQL chạy truy vấn thật).
+
+## Quyết định còn mở (không chặn việc)
+- Các mục (mặc định) trong `PLAN.md`.
+
+## Nhật ký
+- 26/12/2026: lập kế hoạch, chưa viết mã.
