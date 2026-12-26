@@ -2,6 +2,7 @@
 import { Server } from './server.js';
 import { Shop } from './shop.js';
 import { all } from './db.js';
+import { signJwt } from './server.js';
 const WAIT = 2000, sleep = t => new Promise(r => setTimeout(r, t)), show = v => { try { return typeof v === 'string' ? JSON.stringify(v) : v instanceof RegExp ? String(v) : JSON.stringify(v) ?? String(v); } catch { return String(v); } };
 class Fail extends Error {}
 const norm = s => String(s ?? '').replace(/\s+/g, ' ').trim();
@@ -112,7 +113,9 @@ export async function runTests(code, { flags = [], seed = 1, stage, pace = 0, wa
   const res = []; for (const t of tests) {
     if (t.skip || (only && !t.only)) { res.push({ title: t.t, skip: true, ok: true }); continue; } const sv = new Server(flags, seed), host = stage || box, shop = new Shop(host, sv), steps = [], pend = new Set(); host.innerHTML = ''; let dead = false; run.asserts = 0; run.slept = 0;
     run.op = (name, f) => { const s = { name, ok: null }; steps.push(s); onStep?.(s); const p = (async () => { if (dead) return; try { const v = await f(); s.ok = true; return v; } catch (e) { s.ok = false; throw e; } finally { pend.delete(p2); } })(); const p2 = p; pend.add(p); p.catch(() => {}); return p; };
-    const ctx = { page: makePage(run, shop), request: makeRequest(run, sv), db: { query: async (q, a) => all(sv.db, q, a) }, browserName: 'chromium' }; ctx.context = { request: ctx.request, clearCookies: async () => {}, route: ctx.page.route }; const t0 = Date.now(); let err = null; const mine = k => hooks.filter(h => h.k === k && (!h.id || t.h.includes(h.id)));
+    const ctx = { page: makePage(run, shop), request: makeRequest(run, sv), db: { query: async (q, a) => all(sv.db, q, a) }, browserName: 'chromium',
+      taoToken: ({ sub = 2, role = 'customer', exp, alg = 'HS256' } = {}) => signJwt({ sub, role, jti: 1, exp: exp ?? Math.floor(sv.now / 1000) + 3600 }, sv.secret, { alg, typ: 'JWT' }),
+      guiCungLuc: async (reqs) => sv.together(reqs.map(r => ({ ...r, path: String(r.path).replace(/^\/api(?=\/)/, ''), body: r.body !== undefined && typeof r.body !== 'string' ? JSON.stringify(r.body) : r.body }))).map(r => ({ status: r.status, body: r.body })) }; ctx.context = { request: ctx.request, clearCookies: async () => {}, route: ctx.page.route }; const t0 = Date.now(); let err = null; const mine = k => hooks.filter(h => h.k === k && (!h.id || t.h.includes(h.id)));
     try { let tm; await Promise.race([(async () => { for (const h of [...mine('beforeAll'), ...mine('beforeEach')]) await h.f(ctx); await t.f(ctx); if (pend.size) throw new Fail(`Test kết thúc khi "${steps.find(s => s.ok === null)?.name}" chưa xong. Bạn quên chữ await ở dòng đó.`); for (const h of mine('afterEach')) await h.f(ctx); })(), new Promise((_, no) => { tm = setTimeout(() => no(new Fail('Bài test chạy quá lâu nên bị dừng.')), limit); })]).finally(() => clearTimeout(tm)); } catch (e) { err = explainJs(e); }
     dead = true; res.push({ title: t.t, ok: !err, error: err, steps, asserts: run.asserts, slept: run.slept, ms: Date.now() - t0 }); if (!stage || t !== tests.at(-1)) shop.destroy(); else shop.tick++; await sleep(0); sv.close();
   } return done({ tests: res });

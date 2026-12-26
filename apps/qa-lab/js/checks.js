@@ -3,6 +3,7 @@ import { freshDb, table, sameRows, explainSqlError } from './db.js';
 import { Server } from './server.js';
 import { gradeTests, runTests, runJs } from './runner.js';
 import { load } from '../vendor/js-yaml.js';
+import { signJwt } from './server.js';
 const fn = (args, x) => new Function(...args, '"use strict";return (' + x + ')');
 const CODE = s => s.replace(/--[^\n]*/g, '');
 export function checkSql(e, sql) {
@@ -23,7 +24,7 @@ export class ApiSession {
     const headers = {}; for (const l of this.fill(q.headers).split('\n')) { const i = l.indexOf(':'); if (i > 0) headers[l.slice(0, i).trim()] = l.slice(i + 1).trim(); } const body = this.fill(q.body); let path = this.fill(q.path).trim().replace(/^https?:\/\/[^/]+/, ''); if (path && path[0] !== '/') path = '/' + path; return { method: q.method, path, headers, body: body.trim() ? body : undefined };
   }
   send(q, times = 1) {
-    const req = this.parse(q), rs = times > 1 ? this.sv.together(Array(times).fill(req)) : [this.sv.handle(req)]; for (const r of rs) { this.log.push({ q: { ...req, body: tryJson(req.body) }, r }); if (/\/login$/.test(req.path) && r.body?.token) { this.vars.token = r.body.token; this.vars['token_' + (r.body.user?.email || '').split('@')[0]] = r.body.token; } }
+    const req = this.parse(q), rs = times > 1 ? this.sv.together(Array(times).fill(req)) : [this.sv.handle(req)]; for (const r of rs) { this.log.push({ q: { ...req, body: tryJson(req.body) }, r }); if (/\/login$/.test(req.path) && r.body?.token) { this.vars.token = r.body.token; this.vars['token_' + (r.body.user?.email || '').split('@')[0]] = r.body.token; const u = r.body.user; if (u) { this.vars.forged = signJwt({ sub: u.id, role: 'admin', exp: 9999999999 }, '', { alg: 'none', typ: 'JWT' }); this.vars.hethan = signJwt({ sub: u.id, role: u.role, exp: 1000 }, this.sv.secret); } } }
     const { q: Q, r } = this.log.at(-1); this.e.goal.forEach((g, i) => { if (!this.hit[i]) try { this.hit[i] = !!fn(['q', 'r', 'log', 'rs'], g.x)(Q, r, this.log, rs); } catch { } }); return rs;
   }
   get ok() { return this.hit.every(Boolean); }
