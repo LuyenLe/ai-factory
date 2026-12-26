@@ -15,3 +15,4 @@
 ## Nhật ký
 - 26/12/2026: lập kế hoạch, chưa viết mã.
 - 26/12/2026: người dùng yêu cầu bổ sung năng lực test ATTT cho app QA; đã thêm thành phần 7 trong `PLAN.md`, dự án cuối thành phần 8.
+- 26/12/2026: người dùng yêu cầu tách ATTT thành hai chặng: 7A nền tảng đủ đi làm, 7B chuyên sâu, học xong 7A mới học 7B.

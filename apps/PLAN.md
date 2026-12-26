@@ -51,7 +51,9 @@ Lộ trình:
 4. Playwright: locator, auto-wait, assertion, fixture, page object, mock mạng, API testing, trace, xử lý test chập chờn
 5. Đối chiếu Cypress và Selenium: cùng một test viết ba cách, khi nào chọn gì
 6. CI/CD: GitHub Actions, chạy song song, shard, retry, báo cáo, artifact, secrets, cổng chất lượng
-7. Test an toàn thông tin (ATTT) cho QA:
+7. Test an toàn thông tin (ATTT), tách thành hai chặng riêng biệt, học xong 7A mới mở 7B.
+
+   **7A. Nền tảng: đủ kiến thức để đi làm**
    - Tư duy rủi ro: tài sản, vai trò, điểm vào; đọc yêu cầu và viết ca kiểm thử ATTT; OWASP Top 10 và OWASP API Security Top 10
    - Phân quyền: xem/sửa dữ liệu của người khác (IDOR/BOLA), vượt vai trò, gọi thẳng API bỏ qua giao diện
    - Đăng nhập và phiên: khóa khi thử sai nhiều lần, hết hạn phiên, đăng xuất, đặt lại mật khẩu, JWT, cờ cookie
@@ -60,6 +62,19 @@ Lộ trình:
    - Công cụ: DevTools, proxy (OWASP ZAP, giới thiệu Burp), quét thư viện và secrets, đưa kiểm tra ATTT vào CI
    - Viết báo cáo lỗi ATTT: bước tái hiện, ảnh hưởng, mức độ (CVSS cơ bản), cách sửa, kiểm lại sau sửa
    - Đạo đức và pháp lý, dạy ngay bài đầu: chỉ test hệ thống được cho phép bằng văn bản, đúng phạm vi, không lấy dữ liệu thật
+   - Bài kiểm tra cuối chặng: tự tìm, chứng minh, báo cáo và viết test cho các lỗi trong một ứng dụng giả lập. Đạt thì mở 7B; chưa đạt thì chỉ rõ bài cần học lại
+
+   **7B. Chuyên sâu** (chỉ mở sau khi đạt bài kiểm tra 7A)
+   - Phương pháp: OWASP WSTG và ASVS, mô hình hóa mối đe dọa (STRIDE), lập phạm vi và kế hoạch kiểm thử xâm nhập được cho phép
+   - Phân quyền phức tạp: ma trận vai trò, nhiều khách hàng dùng chung hệ thống, tự động hóa kiểm tra phân quyền
+   - Xác thực nâng cao: lỗi triển khai JWT, OAuth 2.0/OIDC, SSO, MFA
+   - Lỗi máy chủ: SSRF, XXE, path traversal, deserialization, các dạng injection nâng cao
+   - Lỗi logic nghiệp vụ và race condition: giá, khuyến mãi, số dư, gửi trùng yêu cầu
+   - Trình duyệt và API hiện đại: DOM XSS, CSP, CORS nâng cao, GraphQL, WebSocket
+   - Đọc mã tìm lỗi, SAST/DAST/SCA, viết luật quét, fuzzing API, giảm báo động giả
+   - Hạ tầng cơ bản cho người test: container, cấu hình cloud sai, chuỗi cung ứng phần mềm, bảo mật pipeline
+   - Nối nhiều lỗi nhỏ thành một kịch bản ảnh hưởng, viết báo cáo pentest, trao đổi cách sửa với dev, kiểm lại
+   - Dự án chuyên sâu: đánh giá trọn vẹn một ứng dụng giả lập và nộp báo cáo; kèm hướng dẫn tự dựng OWASP Juice Shop/WebGoat trên máy để luyện tiếp
 8. Dự án cuối: một hệ thống có lỗi cài sẵn (cả lỗi chức năng và lỗi ATTT), người học tìm bằng API + UI + SQL rồi đưa test vào CI
 
 Mỗi bài: ví dụ mẫu có giải thích → bài có khung sẵn → bài tự làm, có chấm và gợi ý theo lỗi.
@@ -68,13 +83,16 @@ Kèm bộ dự án mẫu tải về (`apps/qa-lab/starter/`) có test Playwright
 Thực hành ATTT chỉ chạy trên hệ thống giả lập có lỗi cài sẵn trong app hoặc trên máy người học; không có bài nào nhắm vào trang web thật.
 Mỗi lỗi ATTT dạy đủ ba việc: nhận ra, chứng minh ở mức tối thiểu, và viết test chống tái phát sau khi sửa.
 
-Đủ để giao khi: cả 8 phần có bài học và bài tập chấm được; mọi đáp án mẫu được chạy và đạt;
+Hai chặng hiển thị tách riêng trong app, có tiến độ riêng; 7B bị khóa thì vẫn xem được mục lục và điều kiện mở. Dự án cuối (phần 8) chỉ cần kiến thức 7A.
+
+Đủ để giao khi: cả 8 phần (gồm 7A và 7B) có bài học và bài tập chấm được; mọi đáp án mẫu được chạy và đạt;
 đáp án sai điển hình bị bắt; dự án mẫu cài và chạy được từ đầu.
 
 ## Thứ tự làm
 
 1. Mỗi app một lát cắt trọn vẹn (một bài hoàn chỉnh chạy trên link), kiểm trên trình duyệt ở cỡ điện thoại và máy tính.
 2. Mở rộng nội dung, xen kẽ hai app để không app nào bị bỏ dở.
+   Với ATTT: xong 7A và các phần 1–6, 8 rồi mới làm 7B. Nếu thiếu thời gian thì 7B ghi rõ là chưa xong, không làm qua loa.
 3. Kiểm nội dung, kiểm trên trình duyệt, sửa lỗi, hoàn thiện giao diện.
 4. Báo cáo cuối.
 
