@@ -51,12 +51,24 @@ Lộ trình:
 4. Playwright: locator, auto-wait, assertion, fixture, page object, mock mạng, API testing, trace, xử lý test chập chờn
 5. Đối chiếu Cypress và Selenium: cùng một test viết ba cách, khi nào chọn gì
 6. CI/CD: GitHub Actions, chạy song song, shard, retry, báo cáo, artifact, secrets, cổng chất lượng
-7. Dự án cuối: một hệ thống có lỗi cài sẵn, người học tìm bằng API + UI + SQL rồi đưa test vào CI
+7. Test an toàn thông tin (ATTT) cho QA:
+   - Tư duy rủi ro: tài sản, vai trò, điểm vào; đọc yêu cầu và viết ca kiểm thử ATTT; OWASP Top 10 và OWASP API Security Top 10
+   - Phân quyền: xem/sửa dữ liệu của người khác (IDOR/BOLA), vượt vai trò, gọi thẳng API bỏ qua giao diện
+   - Đăng nhập và phiên: khóa khi thử sai nhiều lần, hết hạn phiên, đăng xuất, đặt lại mật khẩu, JWT, cờ cookie
+   - Dữ liệu đầu vào: SQL injection, XSS, tải tệp lên, kiểm tra ở máy chủ thay vì chỉ ở giao diện; CSRF
+   - Lộ thông tin: thông báo lỗi, log, phản hồi API thừa trường, header bảo mật, CORS, secrets trong mã
+   - Công cụ: DevTools, proxy (OWASP ZAP, giới thiệu Burp), quét thư viện và secrets, đưa kiểm tra ATTT vào CI
+   - Viết báo cáo lỗi ATTT: bước tái hiện, ảnh hưởng, mức độ (CVSS cơ bản), cách sửa, kiểm lại sau sửa
+   - Đạo đức và pháp lý, dạy ngay bài đầu: chỉ test hệ thống được cho phép bằng văn bản, đúng phạm vi, không lấy dữ liệu thật
+8. Dự án cuối: một hệ thống có lỗi cài sẵn (cả lỗi chức năng và lỗi ATTT), người học tìm bằng API + UI + SQL rồi đưa test vào CI
 
 Mỗi bài: ví dụ mẫu có giải thích → bài có khung sẵn → bài tự làm, có chấm và gợi ý theo lỗi.
 Kèm bộ dự án mẫu tải về (`apps/qa-lab/starter/`) có test Playwright chạy thật và workflow CI mẫu.
 
-Đủ để giao khi: cả 7 phần có bài học và bài tập chấm được; mọi đáp án mẫu được chạy và đạt;
+Thực hành ATTT chỉ chạy trên hệ thống giả lập có lỗi cài sẵn trong app hoặc trên máy người học; không có bài nào nhắm vào trang web thật.
+Mỗi lỗi ATTT dạy đủ ba việc: nhận ra, chứng minh ở mức tối thiểu, và viết test chống tái phát sau khi sửa.
+
+Đủ để giao khi: cả 8 phần có bài học và bài tập chấm được; mọi đáp án mẫu được chạy và đạt;
 đáp án sai điển hình bị bắt; dự án mẫu cài và chạy được từ đầu.
 
 ## Thứ tự làm
