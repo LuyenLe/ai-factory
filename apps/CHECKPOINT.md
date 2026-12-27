@@ -1,6 +1,6 @@
 # Checkpoint
 
-Cập nhật: 27/12/2026, khoảng 02:30 giờ Việt Nam.
+Cập nhật: 27/12/2026, khoảng 08:30 giờ Việt Nam.
 
 | App | Trạng thái | Link riêng tư |
 |---|---|---|
@@ -10,21 +10,24 @@ Cập nhật: 27/12/2026, khoảng 02:30 giờ Việt Nam.
 Hai link để **riêng tư** (chỉ chủ tài khoản mở được). Khi nào muốn chia sẻ thì tự bật trong menu Share.
 
 ## App 1: Tiếng Trung công sở
-- 12 chủ đề, 37 bài: phát âm, chào hỏi, phỏng vấn, nhận việc, báo tiến độ, họp, nhắn tin, nhà xưởng, số liệu, văn hóa.
-- Mỗi câu có chữ Hán, pinyin, nghĩa và **âm thanh** (846 đoạn, tự tạo, đã kiểm bằng nhận dạng tiếng nói).
+- 15 chủ đề, 46 bài. Nền tảng (0–11): phát âm, chào hỏi, phỏng vấn, nhận việc, báo tiến độ, họp, nhắn tin, nhà xưởng, số liệu, văn hóa. **Nâng cao (12–14)**: nói chuyện trôi chảy (từ nối, phản hồi, chuyện phiếm), nêu ý kiến và thương lượng, viết công việc bằng máy tính (gõ pinyin, chọn chữ đồng âm, viết thông báo/báo cáo).
+- Mỗi câu có chữ Hán, pinyin, nghĩa. Bài nền tảng có **âm thanh** ghi sẵn (846 đoạn, đã kiểm bằng nhận dạng tiếng nói). Bài nâng cao (12–14) **chưa có âm thanh ghi sẵn**: app đọc bằng giọng tổng hợp của thiết bị (trình duyệt), nên vẫn nghe được trên đa số máy; chưa có file ghi vì công cụ TTS dùng cho bài nền tảng không gọi được từ môi trường này.
 - Nghe mẫu, Hiểu, Nói theo (ghi âm so với mẫu), Luyện, Đóng vai; ôn từ ngắt quãng; trò chuyện tự do với Claude; sổ tay có xuất/nhập tiến độ.
-- Đã kiểm: đi hết 37 bài ở cỡ điện thoại, không lỗi; âm thanh đủ và có tiếng; giao diện sáng và tối.
+- Bài nâng cao ưu tiên **gõ bằng máy tính**: thêm dạng bài "gõ pinyin cả câu" theo nghĩa tiếng Việt, không có viết tay.
+- Đã kiểm: đi hết 46 bài ở cỡ điện thoại, không lỗi console; pinyin đúng; dạng bài mới chấm đúng; giao diện sáng và tối. Bài nền tảng âm thanh đủ và có tiếng.
 
 ## App 2: QA nâng cao
-- 9 phần, 61 bài học, hơn 230 bài tập chấm ngay trong trang trên cửa hàng giả lập ShopLab (có lỗi cài sẵn):
-  1. SQL cho tester, 2. API, 3. JavaScript, 4. Playwright, 5. Cypress và Selenium, 6. CI/CD,
-  7A. Bảo mật nền tảng (đủ đi làm), 7B. Bảo mật chuyên sâu (mở sau khi đạt bài kiểm tra 7A), 8. Dự án cuối khóa.
+- 13 phần, 87 bài học, 317 bài tập chấm ngay trong trang trên cửa hàng giả lập ShopLab (có lỗi cài sẵn):
+  1. SQL cho tester, 2A. API, **2B. API chuyên sâu**, 3. JavaScript, 4A. Playwright, **4B. Automation chuyên sâu**, 5. Cypress và Selenium, 6. CI/CD,
+  7A. Bảo mật nền tảng, 7B. Bảo mật chuyên sâu, **8A. Test hiệu năng nền tảng**, **8B. Test hiệu năng chuyên sâu**, 9. Dự án cuối khóa.
+- Mô hình chung: phần nền tảng (đủ đi làm) + phần chuyên sâu mở sau khi đạt bài kiểm tra cuối phần nền tảng. Áp dụng cho API (2A→2B), Automation (4A→4B), Bảo mật (7A→7B), Hiệu năng (8A→8B).
+- **Mô-đun hiệu năng mới**: engine mô phỏng tải ngay trong trang (perf.js, mô hình hàng đợi đóng, tất định) đo throughput, p50/p90/p95/p99, tỉ lệ lỗi; có dạng bài "perf" chạy thật và chấm theo mục tiêu (điều người học chỉnh số người ảo, think time, số luồng để đạt SLO). Dạy đo lường, loại test tải, nút thắt, SLO/ngưỡng, mô hình tải thực tế, điểm bão hòa, hồi quy hiệu năng, cổng hiệu năng trong CI.
 - Phần phỏng vấn: 49 câu hỏi thường gặp kèm câu trả lời mẫu, luyện từng câu và phỏng vấn thử.
-- Bộ dự án mẫu tải về (starter.zip): cửa hàng nhỏ, 13 test Playwright (API, giao diện, bảo mật), workflow GitHub Actions. Đã chạy thật từ bản cài sạch: bản đúng 13/13 đạt; bật từng lỗi cài sẵn đều có test đỏ.
-- Đã kiểm: mọi đáp án mẫu chạy đạt, đáp án sai điển hình bị bắt, ví dụ chạy được, cấu trúc đủ (chạy tự động qua `qaver.js`). Kiểm giao diện sáng/tối ở cỡ điện thoại và máy tính. Khóa 7B hoạt động đúng.
+- Bộ dự án mẫu tải về (starter.zip): cửa hàng nhỏ, 13 test Playwright, workflow GitHub Actions. Bản đúng 13/13 đạt; bật từng lỗi cài sẵn đều có test đỏ.
+- Đã kiểm: toàn bộ 13 phần chạy tự động qua `qaver.js` — mọi đáp án mẫu đạt, đáp án sai điển hình bị bắt, ví dụ/mô phỏng chạy được, 0 lỗi. ATTT và hiệu năng chỉ chạy trên ShopLab giả lập, không nhắm hệ thống thật.
 
 ## Việc đã xong
-- Cả hai app đạt tiêu chí "Đủ để giao" trong PLAN.md.
+- Cả hai app đạt tiêu chí "Đủ để giao" trong PLAN.md, nay có thêm các phần nâng cao người dùng yêu cầu.
 - Đã commit và đẩy toàn bộ mã lên nhánh claude/compassionate-bell-n38deq.
 - Đã tạo bản riêng tư cho cả hai app, khai báo quyền (lưu tiến độ, ghi âm, tải tệp).
 
@@ -34,11 +37,12 @@ Hai link để **riêng tư** (chỉ chủ tài khoản mở được). Khi nào
 - Người học QA mặc định: tester thủ công muốn lên automation.
 
 ## Còn có thể làm thêm nếu có thời gian (không bắt buộc)
+- Ghi âm cho 9 bài nâng cao tiếng Trung (12–14) bằng đúng công cụ TTS đã dùng cho bài nền tảng, khi gọi được công cụ đó (môi trường này chặn: edge-tts cần websocket, host Google bị chặn).
 - Bản tiếng Anh cho bộ câu hỏi phỏng vấn.
-- Bộ câu hỏi phỏng vấn cho app tiếng Trung.
 - Tinh chỉnh vài đoạn âm thanh đọc liền số (ví dụ "yìqiānwǔbǎi").
 
 ## Nhật ký
 - 26/12: lập kế hoạch; dựng khung hai app.
 - 26/12: thêm ATTT cho app QA; tách 7A nền tảng và 7B chuyên sâu; soạn 49 câu phỏng vấn.
-- 27/12 (đêm): hoàn tất âm thanh app tiếng Trung; viết và kiểm phần 1–6, 7A, 8, 7B của app QA; chạy thật bộ dự án mẫu; tạo bản riêng tư cho cả hai app; cập nhật checkpoint.
+- 27/12 (đêm): hoàn tất âm thanh app tiếng Trung; viết và kiểm phần 1–6, 7A, 8, 7B của app QA; chạy thật bộ dự án mẫu; tạo bản riêng tư cho cả hai app.
+- 27/12 (sáng): QA thêm API chuyên sâu (2B) và Automation chuyên sâu (4B); thêm mô-đun test hiệu năng nền tảng và chuyên sâu (8A/8B) kèm engine mô phỏng tải; chạy lại toàn bộ 13 phần đạt sạch. Tiếng Trung thêm phần nâng cao (12–14: giao tiếp trôi chảy và viết bằng máy tính), thêm dạng bài gõ cả câu, có giọng đọc dự phòng trên thiết bị. Đẩy mã; cập nhật checkpoint.
