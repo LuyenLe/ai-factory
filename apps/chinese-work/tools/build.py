@@ -8,7 +8,7 @@ from pypinyin.contrib.tone_convert import to_tone3
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HAN=re.compile(r'[\u4e00-\u9fff]')
 VOICE={'小阮':'ruan','李静':'li','王经理':'wang','小林':'lin','张工':'zhang','陈总':'chen','客户':'khach','供应商':'khach','司机':'chen',
-'妈妈':'li','爸爸':'chen','老师':'wang','店员':'li','服务员':'zhang','朋友':'lin','医生':'chen','邻居':'wang'}
+'妈妈':'li','爸爸':'chen','老师':'wang','店员':'li','服务员':'zhang','朋友':'lin','医生':'chen','邻居':'wang','路人':'wang','售票员':'li','师傅':'chen'}
 WORDS='''人事部 技术部 越南人 越南盾 越南文 小阮 小林 李静 李姐 张工 陈总 王经理 新来的 说一遍 一下 一点儿 有点儿 早点儿 快点儿 慢一点儿 没听懂 听不懂 听清楚 听不清楚
 看不清楚 看清楚 来不了 去不了 连不上 找不到 打不开 做不完 来得及 来不及 还可以 不好意思 没问题 没关系 没错 怎么样 怎么回事 自我介绍 试用期 百分之 贵公司 月薪 工程师 总经理
 销售数据 会议室 会议记录 截止日期 会后 下班前 下个月 上个月 下周 上周 下周一 下周四 下下周 星期一 星期二 星期三 星期四 星期五 星期天 星期日 半个小时 安全帽 工作服 不良率

@@ -1,0 +1,81 @@
+#T 22 | Đi lại và giao thông | Đi taxi, tàu điện ngầm, mua vé | HSK 2
+## 22.1 | Đi taxi | Lên taxi và nói điểm đến
+~ Tiểu Nguyễn bắt taxi đi công ty.
+小阮: 师傅，去科技园，知道怎么走吗？ = Bác tài, tới khu công nghệ, biết đường không ạ?
+师傅: 知道，上车吧。有点儿堵，可能慢一点儿。 = Biết, lên xe đi. Hơi tắc, có thể hơi chậm.
+小阮: 没关系，不着急。大概多少钱？ = Không sao, không vội. Khoảng bao nhiêu tiền ạ?
+师傅: 三十块左右。 = Khoảng 30 tệ.
+小阮: 好的。到了麻烦您说一声。 = Vâng. Tới nơi phiền bác nói một tiếng.
+师傅: 行。到了，一共二十八。 = Được. Tới rồi, tổng cộng 28.
+小阮: 给您扫码。谢谢师傅！ = Em quét mã cho bác. Cảm ơn bác!
++ 师傅 ^ sư phụ = bác tài (gọi tài xế, thợ)
++ 上车 ^ thượng xa = lên xe ; 下车 xuống xe
++ 堵 ^ đổ = tắc (đường) ; 堵车 kẹt xe
++ 左右 ^ tả hữu = khoảng, xấp xỉ (đặt sau số)
++ 到了 ^ đáo liễu = tới nơi rồi
++ 说一声 ^ thuyết nhất thanh = nói một tiếng, báo một câu
++ 麻烦您 ^ ma phiền nâm = phiền anh/chị (nhờ lịch sự)
+* Số + 左右: khoảng chừng. || 三十块左右。 = Khoảng 30 tệ. || 十点左右。 = Khoảng 10 giờ.
+* 麻烦您 + việc: nhờ ai đó lịch sự. || 麻烦您开一下发票。 = Phiền anh xuất giúp hóa đơn.
+* 到了 báo "đã tới". || 到了叫我。 = Tới nơi thì gọi tôi.
+? Gọi tài xế taxi cho đúng? :: *师傅，去科技园。 = Đúng; 师傅 là cách gọi tài xế. :: 司机，去科技园。 = Hiểu được nhưng gọi trực diện 师傅 lịch sự hơn. :: 喂，去科技园。 = 喂 hơi trống không khi gọi người.
+? "Khoảng 30 tệ" nói sao? :: *三十块左右。 = Đúng. :: 左右三十块。 = Sai trật tự; 左右 đặt sau số. :: 大概三十块左右。 = Thừa; 大概 và 左右 trùng nghĩa, chọn một.
+! Ở Trung Quốc rất hay gọi xe qua app (滴滴) và trả bằng quét mã. Lên xe cứ xác nhận điểm đến cho chắc.
+## 22.2 | Tàu điện ngầm | Mua vé và hỏi tuyến
+~ Tiểu Nguyễn đi tàu điện ngầm lần đầu, hỏi nhân viên bán vé.
+小阮: 你好，去人民广场坐几号线？ = Chào, tới Quảng trường Nhân Dân đi tuyến số mấy ạ?
+售票员: 坐二号线，在市中心站换一号线。 = Đi tuyến 2, tới ga trung tâm đổi tuyến 1.
+小阮: 要换乘啊。车票多少钱？ = Phải chuyển tuyến à. Vé bao nhiêu tiền ạ?
+售票员: 四块，也可以刷手机。 = 4 tệ, cũng quẹt điện thoại được.
+小阮: 从这儿到那儿要多久？ = Từ đây tới đó mất bao lâu ạ?
+售票员: 大概四十分钟。 = Khoảng 40 phút.
+小阮: 明白了，谢谢您！ = Hiểu rồi, cảm ơn chị!
++ 号线 ^ hào tuyến = tuyến số (tàu điện)
++ 换乘 ^ hoán thừa = chuyển tuyến, đổi tàu
++ 市中心 ^ thị trung tâm = trung tâm thành phố
++ 车票 ^ xa phiếu = vé xe
++ 刷 ^ xoát = quẹt (thẻ, điện thoại)
++ 站 ^ trạm = ga, bến
++ 从 ^ tùng = từ (điểm xuất phát)
++ 多久 ^ đa cửu = bao lâu
+* 坐 + phương tiện: đi bằng… || 坐地铁 = đi tàu điện. || 坐公交 = đi xe buýt.
+* 从 A 到 B: từ A đến B. || 从家到公司要半个小时。 = Từ nhà tới công ty mất nửa tiếng.
+* 几号线 / 几路: hỏi tuyến tàu / tuyến buýt. || 去火车站坐几路车？ = Tới ga tàu đi xe buýt tuyến mấy?
+? "Tới đó đi tuyến số mấy?" :: *坐几号线？ = Đúng. :: 坐什么号线？ = Không tự nhiên; dùng 几号线. :: 几号线坐？ = Sai trật tự.
+? "Từ đây tới đó mất bao lâu?" :: *从这儿到那儿要多久？ = Đúng. :: 这儿那儿要多久？ = Thiếu 从…到. :: 多久从这儿到那儿？ = Sai trật tự.
+! 刷手机 / 刷卡 ở ga rất tiện. Lần đầu nên hỏi nhân viên tuyến nào, đổi ở đâu, đỡ đi nhầm.
+## 22.3 | Lỡ chuyến và hỏi giúp | Xử lý khi đi nhầm hoặc lỡ xe
+~ Tiểu Nguyễn lên nhầm hướng tàu, nhờ nhân viên giúp.
+小阮: 不好意思，我好像坐错方向了。 = Xin lỗi, hình như em đi nhầm hướng rồi.
+售票员: 您要去哪儿？ = Anh muốn đi đâu ạ?
+小阮: 我要去机场，可是越坐越远。 = Em muốn ra sân bay, mà càng đi càng xa.
+售票员: 您在下一站下车，到对面坐回去。 = Anh xuống ga sau, sang bên đối diện đi ngược lại.
+小阮: 那我还赶得上飞机吗？ = Vậy em còn kịp chuyến bay không ạ?
+售票员: 应该来得及，别慌，还有两个小时。 = Chắc kịp, đừng cuống, còn hai tiếng.
+小阮: 太谢谢您了，我这就下车。 = Cảm ơn chị nhiều, em xuống xe ngay đây.
++ 好像 ^ hảo tượng = hình như
++ 坐错 ^ tọa thác = đi nhầm (xe, hướng)
++ 越…越… ^ việt…việt… = càng … càng …
++ 下一站 ^ hạ nhất trạm = ga kế tiếp
++ 对面 ^ đối diện = phía đối diện
++ 赶得上 ^ cản đắc thượng = kịp (chuyến) ; 赶不上 không kịp
++ 来得及 ^ lai đắc cập = còn kịp
++ 慌 ^ hoảng = cuống, hoảng
+* 越 A 越 B: càng A càng B. || 越走越累。 = Càng đi càng mệt.
+* 赶得上 / 赶不上: kịp / không kịp. || 赶不上这班车。 = Không kịp chuyến xe này.
+* 这就 + động từ: làm ngay bây giờ. || 我这就去。 = Tôi đi ngay đây.
+? "Hình như em đi nhầm hướng" :: *我好像坐错方向了。 = Đúng. :: 我坐错好像方向了。 = Sai trật tự. :: 我方向坐错好像。 = Sai trật tự.
+? "Càng đi càng xa" :: *越坐越远。 = Đúng, cấu trúc 越…越… :: 坐越远越。 = Sai trật tự. :: 很坐很远。 = Sai; không dùng 很…很….
+$ Đi nhầm tàu, nhờ giúp | Nêu tình huống, nghe hướng dẫn, giữ bình tĩnh
+> 售票员: 您好，有什么需要帮忙的？ = Xin chào, cần giúp gì không ạ?
+- * 你好，我可能上错车了，想去火车站。 = Chào, em có thể lên nhầm xe rồi, muốn ra ga tàu. -> Nêu vấn đề rõ ràng, lịch sự.
+- ~ 火车站！ = Ga tàu! -> Cộc, nên nói rõ tình huống.
+- x 你们的地铁太乱了！ = Tàu bên các người loạn quá! -> Trách móc vô ích, không giải quyết gì.
+> 售票员: 您坐反了，下一站下车换方向。 = Anh đi ngược rồi, ga sau xuống đổi hướng.
+- * 好的，那我在下一站下，谢谢提醒。 = Vâng, vậy em xuống ga sau, cảm ơn chị nhắc. -> Tiếp thu và cảm ơn, rất tốt.
+- * 换方向在对面上车，对吗？ = Đổi hướng thì lên xe bên đối diện, đúng không ạ? -> Hỏi lại cho chắc, thông minh.
+- x 为什么这么麻烦？ = Sao phiền phức thế? -> Than phiền không giúp ích gì.
+> 售票员: 时间还早，别着急。 = Còn sớm, đừng vội.
+- * 好，谢谢您，我注意看站名。 = Vâng, cảm ơn chị, em sẽ chú ý xem tên ga. -> Bình tĩnh và rút kinh nghiệm.
+- ~ 嗯，谢谢。 = Vâng, cảm ơn. -> Được, ngắn gọn.
+- x 希望别再错了。 = Mong đừng nhầm nữa. -> Hơi tiêu cực; nên chủ động xem kỹ bảng ga.

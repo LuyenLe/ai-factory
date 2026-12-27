@@ -1,0 +1,80 @@
+#T 20 | Thời tiết và mùa | Nói về thời tiết, mùa và kế hoạch theo thời tiết | HSK 1
+## 20.1 | Hôm nay trời thế nào | Nói thời tiết trong ngày
+~ Buổi sáng, Lâm và Tiểu Nguyễn nói chuyện trước khi vào làm.
+小林: 今天天气怎么样？ = Hôm nay thời tiết thế nào?
+小阮: 今天很冷，还下着小雨。 = Hôm nay rất lạnh, lại đang mưa nhỏ.
+小林: 你带伞了吗？ = Cậu mang ô chưa?
+小阮: 带了。听说下午会晴。 = Mang rồi. Nghe nói chiều sẽ nắng.
+小林: 那就好。昨天太热了，今天凉快多了。 = Vậy thì tốt. Hôm qua nóng quá, hôm nay mát hơn nhiều.
+小阮: 是啊，这种天气最舒服。 = Ừ, kiểu thời tiết này dễ chịu nhất.
++ 天气 ^ thiên khí = thời tiết
++ 冷 ^ lãnh = lạnh ; 热 nóng
++ 下雨 ^ hạ vũ = mưa ; 下雪 tuyết rơi
++ 伞 ^ tản = ô, dù
++ 听说 ^ thính thuyết = nghe nói
++ 晴 ^ tình = nắng, trời quang ; 阴 u ám
++ 凉快 ^ lương khoái = mát mẻ
++ 舒服 ^ thư phục = dễ chịu, thoải mái
+* 怎么样 hỏi tình hình chung. || 今天天气怎么样？ = Hôm nay thời tiết thế nào?
+* 着 chỉ trạng thái đang tiếp diễn. || 外面下着雨。 = Ngoài trời đang mưa.
+* Tính từ + 多了: … hơn nhiều. || 今天凉快多了。 = Hôm nay mát hơn nhiều.
+? "Hôm nay thời tiết thế nào?" :: *今天天气怎么样？ = Đúng. :: 今天天气什么？ = Sai; hỏi tình hình dùng 怎么样. :: 今天怎么天气？ = Sai trật tự.
+? "Nghe nói chiều sẽ nắng" :: *听说下午会晴。 = Đúng, 听说 = nghe nói, 会 chỉ tương lai. :: 我说下午晴。 = Nghĩa thành "tôi nói"; sai ý. :: 下午晴听说。 = Sai trật tự.
+! Chào hỏi bằng thời tiết là cách bắt chuyện an toàn, hợp cả với sếp lẫn khách: 今天真冷啊！
+## 20.2 | Bốn mùa | Nói về mùa và sở thích theo mùa
+~ Chị Lý hỏi Tiểu Nguyễn thích mùa nào.
+李静: 你喜欢哪个季节？ = Em thích mùa nào?
+小阮: 我最喜欢秋天，不冷不热。 = Em thích nhất mùa thu, không lạnh không nóng.
+李静: 我也是。北方的冬天太冷了。 = Chị cũng vậy. Mùa đông miền Bắc lạnh quá.
+小阮: 越南没有冬天，一年到头都很热。 = Việt Nam không có mùa đông, quanh năm đều nóng.
+李静: 那你来中国要多穿点儿。 = Vậy em sang Trung Quốc phải mặc ấm hơn.
+小阮: 是的，我已经买了厚外套。 = Vâng, em đã mua áo khoác dày rồi.
++ 季节 ^ quý tiết = mùa
++ 秋天 ^ thu thiên = mùa thu ; 春天 xuân, 夏天 hạ, 冬天 đông
++ 不冷不热 ^ bất lãnh bất nhiệt = không lạnh không nóng
++ 北方 ^ bắc phương = miền Bắc ; 南方 miền Nam
++ 一年到头 ^ nhất niên đáo đầu = quanh năm
++ 多穿点儿 ^ đa xuyên điểm nhi = mặc ấm hơn chút
++ 厚 ^ hậu = dày ; 薄 mỏng
++ 外套 ^ ngoại sáo = áo khoác
+* 不A不B: không … không … (vừa phải). || 不多不少 = không nhiều không ít.
+* 多/少 + động từ + 点儿: làm nhiều/ít hơn chút. || 多喝点儿水。 = Uống nhiều nước hơn chút.
+* 已经…了: đã … rồi. || 我已经吃了。 = Tôi ăn rồi.
+? "Em thích mùa nào?" :: *你喜欢哪个季节？ = Đúng. :: 你喜欢什么季节？ = Hiểu được nhưng chọn trong nhóm dùng 哪个 tự nhiên hơn. :: 你哪个季节喜欢？ = Sai trật tự.
+? Khuyên ai mặc ấm hơn? :: *多穿点儿。 = Đúng. :: 穿多。 = Không tự nhiên. :: 穿厚衣服多。 = Sai trật tự.
+! Miền Bắc Trung Quốc mùa đông rất lạnh và có sưởi (暖气); miền Nam ẩm. Chuẩn bị quần áo theo vùng mình đến.
+## 20.3 | Đổi kế hoạch vì thời tiết | Bàn việc theo dự báo thời tiết
+~ Cuối tuần trời xấu, Tiểu Nguyễn và bạn bàn lại kế hoạch.
+朋友: 天气预报说周末有大雨。 = Dự báo nói cuối tuần có mưa to.
+小阮: 真的吗？那我们的爬山计划怎么办？ = Thật à? Vậy kế hoạch leo núi của mình tính sao?
+朋友: 要不改天吧，下雨爬山太危险。 = Hay đổi hôm khác đi, mưa mà leo núi nguy hiểm lắm.
+小阮: 也对。那我们去看电影，怎么样？ = Cũng đúng. Vậy mình đi xem phim nhé?
+朋友: 好主意，室内暖和，还不怕淋雨。 = Ý hay, trong nhà ấm, lại không sợ ướt.
+小阮: 就这么定了，到时候联系。 = Chốt vậy nhé, đến lúc đó liên lạc.
++ 天气预报 ^ thiên khí dự báo = dự báo thời tiết
++ 大雨 ^ đại vũ = mưa to ; 小雨 mưa nhỏ
++ 爬山 ^ ba sơn = leo núi
++ 怎么办 ^ chẩm ma biện = tính sao, làm sao
++ 要不 ^ yếu bất = hay là (đề xuất)
++ 改天 ^ cải thiên = đổi hôm khác
++ 危险 ^ nguy hiểm = nguy hiểm
++ 暖和 ^ noãn hòa = ấm áp
++ 淋雨 ^ lâm vũ = bị dính mưa, ướt mưa
+* 怎么办？: hỏi cách giải quyết. || 下雨了怎么办？ = Mưa rồi tính sao?
+* 要不 + đề xuất: hay là… || 要不改天？ = Hay đổi hôm khác?
+* 不怕 + việc: không sợ… || 不怕淋雨。 = Không sợ ướt mưa.
+? "Trời mưa rồi, tính sao?" :: *下雨了，怎么办？ = Đúng. :: 下雨了，什么办？ = Sai; dùng 怎么办. :: 下雨办怎么？ = Sai trật tự.
+? Đề xuất đổi hôm khác cho khéo? :: *要不改天吧？ = Đúng, nhẹ nhàng. :: 必须改天。 = Cứng nhắc. :: 不去了。 = Cắt luôn, chưa bàn thêm.
+$ Bàn lại kế hoạch cuối tuần vì mưa | Nêu vấn đề, đề xuất phương án, chốt lại
+> 朋友: 周末下大雨，公园去不了了。 = Cuối tuần mưa to, không đi công viên được rồi.
+- * 没关系，我们可以改去室内的地方。 = Không sao, mình có thể đổi sang chỗ trong nhà. -> Bình tĩnh và đưa hướng giải quyết.
+- ~ 那算了。 = Vậy thôi. -> Bỏ cuộc hơi nhanh; nên đề xuất phương án khác.
+- x 为什么下雨？ = Sao lại mưa? -> Than trời vô ích, không giải quyết gì.
+> 朋友: 去咖啡馆还是去看电影？ = Đi quán cà phê hay đi xem phim?
+- * 看电影吧，看完还能一起吃饭。 = Xem phim đi, xem xong còn đi ăn cùng được. -> Chọn rõ và thêm lý do, tự nhiên.
+- * 都行，你决定，我都喜欢。 = Sao cũng được, cậu quyết, mình đều thích. -> Linh hoạt, dễ chịu.
+- x 我不知道。 = Mình không biết. -> Nên nêu ý kiến để cùng chốt.
+> 朋友: 那就下午两点电影院见。 = Vậy 2 giờ chiều gặp ở rạp nhé.
+- * 好，要是有变化我提前告诉你。 = Ừ, nếu có thay đổi mình báo trước cho cậu. -> Chốt và chủ động phòng thay đổi, rất chu đáo.
+- ~ 行，到时候见。 = Ừ, hẹn gặp. -> Được, gọn gàng.
+- x 可能吧。 = Chắc vậy. -> Mơ hồ, dễ làm bạn không yên tâm.

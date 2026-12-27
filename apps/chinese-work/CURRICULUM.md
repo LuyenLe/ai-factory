@@ -15,12 +15,12 @@ Dây chuyền: viết `content/src/NN.txt` → `tools/build.py` → `tools/tts.p
 
 ## Cần làm tiếp (gợi ý, đánh số nối tiếp từ 19)
 ### HSK 1 (đời sống cơ bản còn thiếu)
-- [ ] Hỏi đường & phương hướng (左/右/一直走/地铁/公交)
-- [ ] Thời tiết & mùa (冷/热/下雨/天气预报)
-- [ ] Sở thích & rảnh rỗi (运动/看电影/喜欢/爱好)
+- [x] 19 Hỏi đường & phương hướng (左/右/一直走/地铁/公交)
+- [x] 20 Thời tiết & mùa (冷/热/下雨/天气预报)
+- [x] 21 Sở thích & rảnh rỗi (运动/看电影/喜欢/爱好)
 
 ### HSK 2
-- [ ] Đi lại & giao thông (打车/地铁/买票/堵车)
+- [x] 22 Đi lại & giao thông (打车/地铁/买票/堵车)
 - [ ] Gọi điện & hẹn (打电话/喂/占线/改时间)
 - [ ] Ở khách sạn (订房/入住/退房/发票)
 - [ ] Ngân hàng & thủ tục (开户/取钱/办卡/密码)

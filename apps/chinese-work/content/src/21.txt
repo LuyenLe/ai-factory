@@ -1,0 +1,80 @@
+#T 21 | Sở thích và rảnh rỗi | Nói về sở thích, thể thao và thời gian rảnh | HSK 1
+## 21.1 | Sở thích của bạn | Nói mình thích làm gì
+~ Giờ nghỉ, Lâm hỏi Tiểu Nguyễn lúc rảnh làm gì.
+小林: 你平时有什么爱好？ = Bình thường cậu có sở thích gì?
+小阮: 我喜欢看书，也喜欢听音乐。 = Mình thích đọc sách, cũng thích nghe nhạc.
+小林: 你喜欢什么样的音乐？ = Cậu thích loại nhạc nào?
+小阮: 我喜欢轻音乐，听了很放松。 = Mình thích nhạc nhẹ, nghe xong rất thư giãn.
+小林: 周末你一般做什么？ = Cuối tuần cậu thường làm gì?
+小阮: 在家休息，有时候出去走走。 = Ở nhà nghỉ, thỉnh thoảng ra ngoài đi dạo.
++ 平时 ^ bình thời = bình thường, ngày thường
++ 爱好 ^ ái hiếu = sở thích
++ 看书 ^ khán thư = đọc sách
++ 音乐 ^ âm nhạc = âm nhạc
++ 什么样的 ^ thập ma dạng đích = loại nào, kiểu gì
++ 轻音乐 ^ khinh âm nhạc = nhạc nhẹ
++ 放松 ^ phóng tùng = thư giãn
++ 走走 ^ tẩu tẩu = đi dạo (lặp để nói nhẹ)
+* 有什么爱好？: hỏi sở thích. || 你有什么爱好？ = Bạn có sở thích gì?
+* 什么样的 + danh từ: loại … nào. || 你喜欢什么样的电影？ = Bạn thích loại phim nào?
+* Động từ lặp (走走, 看看, 听听): làm một chút, nghe nhẹ nhàng. || 出去走走。 = Ra ngoài đi dạo.
+? "Bạn có sở thích gì?" :: *你有什么爱好？ = Đúng. :: 你爱好什么有？ = Sai trật tự. :: 你什么爱好？ = Thiếu 有.
+? "Thích loại phim nào?" :: *你喜欢什么样的电影？ = Đúng. :: 你喜欢电影什么样？ = Sai trật tự. :: 你喜欢怎么电影？ = Sai.
+! Hỏi sở thích là cách làm quen rất tự nhiên với đồng nghiệp mới. Nói thêm một câu vì sao thích sẽ dễ bắt chuyện hơn.
+## 21.2 | Thể thao | Rủ nhau chơi thể thao
+~ Lâm rủ Tiểu Nguyễn tập thể thao.
+小林: 你喜欢运动吗？ = Cậu thích vận động không?
+小阮: 喜欢，我常常跑步，偶尔打羽毛球。 = Thích, mình hay chạy bộ, thỉnh thoảng đánh cầu lông.
+小林: 太好了！这周末一起打球吧？ = Hay quá! Cuối tuần này cùng đánh cầu nhé?
+小阮: 好啊，不过我打得不太好。 = Được chứ, nhưng mình đánh không giỏi lắm.
+小林: 没关系，重在锻炼身体。 = Không sao, quan trọng là rèn luyện sức khỏe.
+小阮: 说得对，那约几点？ = Đúng vậy, vậy hẹn mấy giờ?
+小林: 早上九点，体育馆见。 = 9 giờ sáng, gặp ở nhà thi đấu.
++ 运动 ^ vận động = vận động, thể thao
++ 跑步 ^ bào bộ = chạy bộ
++ 偶尔 ^ ngẫu nhĩ = thỉnh thoảng
++ 打球 ^ đả cầu = chơi bóng (đánh bóng)
++ 羽毛球 ^ vũ mao cầu = cầu lông
++ 得 ^ đắc = (trợ từ nối động từ với mức độ)
++ 锻炼 ^ đoán luyện = rèn luyện
++ 体育馆 ^ thể dục quán = nhà thi đấu
+* Động từ + 得 + mức độ: nói làm việc gì tốt/kém ra sao. || 他说得很好。 = Anh ấy nói rất tốt. || 我打得不好。 = Tôi đánh không giỏi.
+* 常常 / 偶尔: thường / thỉnh thoảng (tần suất). || 我偶尔加班。 = Tôi thỉnh thoảng tăng ca.
+* 重在 + việc: quan trọng là… || 重在参与。 = Quan trọng là tham gia.
+? "Tôi đánh (bóng) không giỏi lắm" :: *我打得不太好。 = Đúng, dùng 得 nối mức độ. :: 我不太好打。 = Sai; nghĩa lệch. :: 我打不太好得。 = Sai trật tự.
+? Rủ chơi bóng cuối tuần? :: *周末一起打球吧？ = Đúng. :: 周末打球一起吧？ = Sai trật tự. :: 打球周末吗？ = Lủng củng.
+! 重在锻炼 / 重在参与 là câu động viên hay dùng khi mình chơi chưa giỏi: cốt ở rèn luyện, tham gia, không phải thắng thua.
+## 21.3 | Rủ đi chơi cuối tuần | Rủ, thống nhất hoạt động và thời gian
+~ Một người bạn rủ Tiểu Nguyễn cuối tuần đi chơi.
+朋友: 这周末你想做什么？ = Cuối tuần này cậu muốn làm gì?
+小阮: 我想出去逛逛，顺便拍点儿照片。 = Mình muốn ra ngoài dạo chút, tiện thể chụp ít ảnh.
+朋友: 那去公园吧，现在花开得正好。 = Vậy đi công viên đi, giờ hoa đang nở đẹp.
+小阮: 好啊！我们还可以带点儿吃的，野餐。 = Được đó! Mình còn có thể mang ít đồ ăn, dã ngoại.
+朋友: 太棒了！我带相机，你带零食。 = Tuyệt! Mình mang máy ảnh, cậu mang đồ ăn vặt.
+小阮: 没问题，期待周末！ = Không vấn đề, mong tới cuối tuần!
++ 逛 ^ cuống = dạo (phố, chợ)
++ 顺便 ^ thuận tiện = tiện thể
++ 拍照片 ^ phách chiếu phiến = chụp ảnh
++ 公园 ^ công viên = công viên
++ 开 ^ khai = nở (hoa)
++ 野餐 ^ dã xan = dã ngoại, picnic
++ 相机 ^ tương cơ = máy ảnh
++ 零食 ^ linh thực = đồ ăn vặt
+* 顺便 + việc: tiện thể làm gì. || 出门顺便买点儿菜。 = Ra ngoài tiện thể mua ít rau.
+* 想 + động từ: muốn làm gì. || 我想去公园。 = Tôi muốn đi công viên.
+* 还可以 + động từ: còn có thể… || 我们还可以野餐。 = Mình còn có thể dã ngoại.
+? "Tiện thể chụp ít ảnh" :: *顺便拍点儿照片。 = Đúng. :: 便顺拍照片。 = Sai từ. :: 拍照片顺便。 = Sai trật tự.
+? "Tôi muốn đi công viên" :: *我想去公园。 = Đúng. :: 我去想公园。 = Sai trật tự. :: 我想公园去。 = Sai trật tự.
+$ Rủ bạn đi công viên | Đề xuất hoạt động, phân công, chốt hẹn
+> 朋友: 周末天气好，出去玩儿吧？ = Cuối tuần thời tiết đẹp, đi chơi nhé?
+- * 好啊，去哪儿？我想去户外走走。 = Được đó, đi đâu? Mình muốn ra ngoài trời đi dạo. -> Nhận lời và nêu mong muốn, mở ra bàn bạc.
+- ~ 行，随便。 = Ừ, sao cũng được. -> Được nhưng nên nêu một ý cho dễ chốt.
+- x 我很忙。 = Mình bận lắm. -> Nếu bận nên nói rõ và hẹn lần khác.
+> 朋友: 那去公园野餐怎么样？ = Vậy đi công viên dã ngoại thế nào?
+- * 好主意！需要我准备什么？ = Ý hay! Cần mình chuẩn bị gì không? -> Đồng ý và chủ động phân công.
+- * 可以，不过我有点儿怕晒，带把伞吧。 = Được, nhưng mình hơi sợ nắng, mang cây ô nhé. -> Đồng ý kèm lưu ý thực tế.
+- x 公园没意思。 = Công viên chán lắm. -> Chê thẳng mà không đề xuất gì khác.
+> 朋友: 你带吃的，我带垫子，上午十点见。 = Cậu mang đồ ăn, mình mang tấm trải, 10 giờ sáng gặp nhé.
+- * 没问题，我再带点儿水，到时候见！ = Không vấn đề, mình mang thêm ít nước, hẹn gặp! -> Nhận phần việc và bổ sung chu đáo.
+- ~ 好，十点见。 = Ừ, 10 giờ gặp. -> Được, gọn gàng.
+- x 你准备就行。 = Cậu chuẩn bị là được. -> Đẩy hết việc cho bạn, không hay.

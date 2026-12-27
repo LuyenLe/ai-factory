@@ -1,0 +1,87 @@
+#T 19 | Hỏi đường | Hỏi và chỉ đường, nói phương hướng | HSK 1
+## 19.1 | Hỏi đường cơ bản | Hỏi chỗ nào đó ở đâu
+~ Tiểu Nguyễn tìm nhà vệ sinh trong tòa nhà công ty, hỏi một người đi ngang.
+小阮: 请问，洗手间在哪儿？ = Cho hỏi, nhà vệ sinh ở đâu ạ?
+路人: 在那边，电梯旁边。 = Ở đằng kia, cạnh thang máy.
+小阮: 在几楼？ = Ở tầng mấy ạ?
+路人: 就在这层，往前走就到。 = Ngay tầng này, đi thẳng là tới.
+小阮: 谢谢！离这儿远吗？ = Cảm ơn! Có xa đây không ạ?
+路人: 不远，走两步就到。 = Không xa, đi mấy bước là tới.
+小阮: 太感谢了！ = Cảm ơn nhiều ạ!
+路人: 不客气。 = Không có gì.
++ 请问 ^ thỉnh vấn = cho hỏi (mở đầu lịch sự)
++ 洗手间 ^ tẩy thủ gian = nhà vệ sinh
++ 在 ^ tại = ở (chỉ vị trí)
++ 那边 ^ na biên = đằng kia ; 这边 đằng này
++ 旁边 ^ bàng biên = bên cạnh
++ 层 ^ tằng = tầng (như 楼)
++ 往前走 ^ vãng tiền tẩu = đi thẳng về phía trước
++ 离 ^ ly = cách (dùng đo khoảng cách)
++ 远 ^ viễn = xa ; 近 gần
+* 请问 + câu hỏi: cách mở đầu lịch sự khi hỏi người lạ. || 请问，地铁站在哪儿？ = Cho hỏi, ga tàu điện ở đâu?
+* A 在哪儿？: hỏi vị trí. Trả lời: A 在 + nơi chốn. || 洗手间在那边。 = Nhà vệ sinh ở đằng kia.
+* 离 + mốc + 远/近: cách … xa/gần. || 公司离这儿很近。 = Công ty cách đây rất gần.
+? Hỏi nhà vệ sinh ở đâu cho lịch sự? :: *请问，洗手间在哪儿？ = Đúng, mở đầu bằng 请问. :: 洗手间！ = Cộc lốc, bất lịch sự. :: 哪儿洗手间？ = Sai trật tự.
+? "Công ty cách đây có xa không?" :: *公司离这儿远吗？ = Đúng, dùng 离 đo khoảng cách. :: 公司这儿远吗？ = Thiếu 离. :: 公司远这儿吗？ = Sai trật tự.
+! 请问 và 谢谢 là hai câu cửa miệng khi hỏi đường. Người Trung thường rất sẵn lòng chỉ, cứ mạnh dạn hỏi.
+## 19.2 | Phương hướng | Rẽ trái, rẽ phải, đi thẳng
+~ Tiểu Nguyễn hỏi đường tới ga tàu điện ngầm.
+小阮: 请问，到地铁站怎么走？ = Cho hỏi, tới ga tàu điện đi thế nào ạ?
+路人: 一直往前走，到路口往右拐。 = Đi thẳng, tới ngã tư rẽ phải.
+小阮: 往右拐以后呢？ = Rẽ phải xong thì sao ạ?
+路人: 过一个红绿灯，就在左边。 = Qua một đèn giao thông, nó ở bên trái.
+小阮: 走路大概要几分钟？ = Đi bộ khoảng mấy phút ạ?
+路人: 差不多十分钟。 = Khoảng 10 phút.
+小阮: 好的，谢谢您指路！ = Vâng, cảm ơn chú đã chỉ đường!
+路人: 不客气，一路顺风。 = Không có gì, đi đường bình an.
++ 怎么走 ^ chẩm ma tẩu = đi thế nào
++ 一直 ^ nhất trực = thẳng, liên tục
++ 路口 ^ lộ khẩu = ngã tư, đầu đường
++ 拐 ^ quải = rẽ ; 往右拐 rẽ phải, 往左拐 rẽ trái
++ 红绿灯 ^ hồng lục đăng = đèn giao thông
++ 左边 ^ tả biên = bên trái ; 右边 bên phải
++ 大概 ^ đại khái = khoảng, đại khái
++ 指路 ^ chỉ lộ = chỉ đường
+* 往 + hướng + 拐/走: rẽ/đi về hướng nào. || 往左拐。 = Rẽ trái. || 往前走。 = Đi thẳng.
+* …以后: sau khi… || 过马路以后往右。 = Sau khi qua đường thì rẽ phải.
+* 大概/差不多 + số lượng: khoảng chừng. || 差不多十分钟。 = Khoảng 10 phút.
+? "Tới ngã tư rẽ phải" nói sao? :: *到路口往右拐。 = Đúng. :: 到路口右边拐。 = Thiếu 往; dùng 往右拐. :: 到路口拐右。 = Sai trật tự.
+? Hỏi đi bộ mất bao lâu? :: *走路大概要几分钟？ = Đúng. :: 走路几分钟要？ = Sai trật tự. :: 走路多少时间？ = Hiểu được nhưng 几分钟 tự nhiên hơn.
+! 一路顺风 / 一路平安 là lời chúc đi đường bình an, nói khi ai đó sắp lên đường.
+## 19.3 | Khi bị lạc | Nói mình bị lạc và nhờ giúp
+~ Tiểu Nguyễn đi tìm một quán cà phê nhưng bị lạc.
+小阮: 不好意思，我迷路了，想找这家咖啡馆。 = Xin lỗi, em bị lạc, muốn tìm quán cà phê này.
+路人: 我看看。哦，你走反了。 = Để tôi xem. À, cậu đi ngược rồi.
+小阮: 啊？那我应该怎么走？ = Hả? Vậy em nên đi thế nào ạ?
+路人: 往回走，到十字路口往左。 = Đi ngược lại, tới ngã tư rẽ trái.
+小阮: 我用手机导航一下，您能指给我看吗？ = Em dùng bản đồ điện thoại chút, chú chỉ giúp em được không?
+路人: 可以，就是这个方向。 = Được, chính hướng này.
+小阮: 明白了，非常感谢！ = Hiểu rồi, cảm ơn chú nhiều!
+路人: 不用谢，慢走。 = Không cần cảm ơn, đi cẩn thận.
++ 迷路 ^ mê lộ = lạc đường
++ 找 ^ trảo = tìm
++ 走反了 ^ tẩu phản liễu = đi ngược rồi
++ 应该 ^ ứng cai = nên, phải
++ 往回走 ^ vãng hồi tẩu = đi ngược trở lại
++ 十字路口 ^ thập tự lộ khẩu = ngã tư
++ 导航 ^ đạo hàng = dẫn đường, bản đồ chỉ đường
++ 方向 ^ phương hướng = hướng
++ 慢走 ^ mạn tẩu = đi thong thả (lời tiễn)
+* 迷路了: đã bị lạc. 走反了: đi nhầm hướng. || 我迷路了。 = Tôi bị lạc rồi.
+* 应该 + động từ: nên làm gì. || 我应该往哪儿走？ = Tôi nên đi hướng nào?
+* 能…吗？: nhờ vả lịch sự. || 您能帮我看看吗？ = Chú xem giúp cháu được không?
+? Nói "tôi bị lạc rồi"? :: *我迷路了。 = Đúng. :: 我丢了。 = 丢 là "mất đồ/mất tích", không dùng cho lạc đường. :: 我没有路。 = Không phải tiếng Trung tự nhiên.
+? Nhờ người chỉ giúp cho lịch sự? :: *您能指给我看吗？ = Đúng, dùng 能…吗. :: 你指！ = Ra lệnh, bất lịch sự. :: 指我。 = Cộc, thiếu ngữ cảnh.
+$ Hỏi đường tới ga tàu | Hỏi lịch sự, nghe hướng và cảm ơn
+> 路人: 你好，需要帮忙吗？ = Chào cậu, cần giúp gì không?
+- * 您好，请问去火车站怎么走？ = Chào chú, cho hỏi tới ga tàu đi thế nào ạ? -> Mở đầu 请问, hỏi rõ ràng, lịch sự.
+- ~ 火车站在哪儿？ = Ga tàu ở đâu? -> Hiểu được nhưng nên thêm 请问 cho lịch sự.
+- x 火车站！ = Ga tàu! -> Cộc lốc, dễ khiến người ta khó chịu.
+> 路人: 一直走，到第二个路口往左拐。 = Đi thẳng, tới ngã rẽ thứ hai thì rẽ trái.
+- * 一直走，第二个路口往左，对吗？ = Đi thẳng, ngã rẽ thứ hai rẽ trái, đúng không ạ? -> Nhắc lại để xác nhận, rất tốt.
+- * 好的，往左拐，大概要走多久？ = Vâng, rẽ trái, đi khoảng bao lâu ạ? -> Nhận lời và hỏi thêm thời gian.
+- x 太复杂了，算了。 = Phức tạp quá, thôi vậy. -> Bỏ cuộc sớm; nên hỏi lại cho rõ.
+> 路人: 大概走十分钟就到了。 = Đi khoảng 10 phút là tới.
+- * 明白了，太谢谢您了！ = Hiểu rồi, cảm ơn chú nhiều ạ! -> Cảm ơn rõ ràng, kết thúc đẹp.
+- ~ 好，谢谢。 = Vâng, cảm ơn. -> Được, ngắn gọn.
+- x 哦。 = Ờ. -> Thiếu lời cảm ơn khi người ta vừa giúp.
