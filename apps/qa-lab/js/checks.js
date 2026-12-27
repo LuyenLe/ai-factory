@@ -4,6 +4,7 @@ import { Server } from './server.js';
 import { gradeTests, runTests, runJs } from './runner.js';
 import { load } from '../vendor/js-yaml.js';
 import { signJwt } from './server.js';
+import { loadTest, parseScenario } from './perf.js';
 const fn = (args, x) => new Function(...args, '"use strict";return (' + x + ')');
 const CODE = s => s.replace(/--[^\n]*/g, '');
 export function checkSql(e, sql) {
@@ -38,8 +39,15 @@ export function checkYaml(e, src) {
 }
 export const checkDesign = (e, list) => { const parts = e.part.map(p => { const f = fn(['v', 'n'], p.x); return { ...p, by: list.filter(t => { try { return f(t.v, t.v.trim() === '' ? NaN : Number(t.v)); } catch { return false; } }) }; }); const mis = list.filter(t => { const p = parts.find(p => p.by.includes(t)); return p && p.ok !== t.ok; }); return { parts, mis, ok: parts.every(p => p.by.length) && !mis.length, msg: mis.length ? `Kết quả mong đợi của "${mis[0].v}" chưa đúng: theo quy định, giá trị này ${mis[0].ok ? 'phải bị từ chối' : 'được chấp nhận'}.` : parts.some(p => !p.by.length) ? `Còn ${parts.filter(p => !p.by.length).length} nhóm chưa có ca kiểm thử nào.` : '' }; };
 export const checkText = (e, t) => { const c = e.check.map(r => ({ ...r, ok: !!fn(['t'], r.x)(t) })); return { ok: c.every(x => x.ok), checks: c }; };
+export function checkPerf(e, text) {
+  let s; try { s = parseScenario(text); } catch (x) { return { ok: false, msg: x.message, goals: [] }; }
+  const m = loadTest({ ...s, seed: 1 });
+  const goals = e.goal.map(g => { let ok = false; try { ok = !!fn(['m'], g.x)(m); } catch { } return { ...g, ok }; });
+  const bad = goals.find(g => !g.ok);
+  return { ok: !bad && e.goal.length > 0, m, goals, msg: bad ? (bad.h || `Chưa đạt: ${bad.d}.`) : '' };
+}
 export async function check(e, a, opt = {}) {
   if (e.type === 'sql') return checkSql(e, a); if (e.type === 'js') return runJs(a, e.test); if (e.type === 'pw' || e.type === 'apitest') { for (const m of e.must) if (!eval(m.d).test(a.replace(/\/\/[^\n]*/g, ''))) return { ok: false, msg: m.x }; for (const m of e.check) if (eval(m.d).test(a.replace(/\/\/[^\n]*/g, ''))) return { ok: false, msg: m.x }; return gradeTests(a, e.bug, { flags: e.flags, ...opt }); }
-  if (e.type === 'yaml') return checkYaml(e, a); if (e.type === 'spot') { const w = e.line.filter(l => !/^không/i.test(l.d)).map(l => l.n).sort().join(); return { ok: [...a].sort().join() === w }; } if (e.type === 'design') return checkDesign(e, a); if (e.type === 'write') return checkText(e, a);
+  if (e.type === 'yaml') return checkYaml(e, a); if (e.type === 'perf') return checkPerf(e, a); if (e.type === 'spot') { const w = e.line.filter(l => !/^không/i.test(l.d)).map(l => l.n).sort().join(); return { ok: [...a].sort().join() === w }; } if (e.type === 'design') return checkDesign(e, a); if (e.type === 'write') return checkText(e, a);
 }
 export { runTests, runJs };
