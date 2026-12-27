@@ -1,5 +1,5 @@
-# 2 | Test API | Gửi yêu cầu, đọc phản hồi và tìm lỗi trước khi có giao diện
-## 2.1 API nói chuyện thế nào | Đọc được một yêu cầu, một phản hồi và mã trạng thái | 15
+# 2A | Test API | Gửi yêu cầu, đọc phản hồi và tìm lỗi trước khi có giao diện
+## 2A.1 API nói chuyện thế nào | Đọc được một yêu cầu, một phản hồi và mã trạng thái | 15
 Khi bạn bấm "Tìm" trên web, trình duyệt gửi một **yêu cầu** (request) tới máy chủ và nhận về một **phản hồi** (response). API là cánh cửa đó. Test thẳng vào API nhanh hơn, ổn định hơn và tìm được lỗi mà giao diện che đi.
 
 ```api run
@@ -82,7 +82,7 @@ Khách thường gọi `GET /api/admin/users` với token hợp lệ của họ.
 - 401 :: 401 là khi chưa biết bạn là ai. Ở đây đã đăng nhập rồi.
 - 200 với danh sách rỗng :: Che giấu kiểu này làm người dùng và tester hiểu nhầm là không có dữ liệu.
 :::
-## 2.2 Đăng nhập và token | Lấy token và dùng nó để gọi API cần đăng nhập | 15
+## 2A.2 Đăng nhập và token | Lấy token và dùng nó để gọi API cần đăng nhập | 15
 Máy chủ không nhớ bạn là ai giữa hai lần gọi. Sau khi đăng nhập, nó đưa bạn một **token**, giống vòng tay ở khu vui chơi. Mỗi lần gọi sau, bạn chìa token ra.
 
 ```api run
@@ -189,7 +189,7 @@ Authorization: Bearer {{token}}
 ```
 why: Token vẫn dùng được sau khi đăng xuất. Nếu ai đó lấy được token trên máy công cộng, đăng xuất không cứu được bạn. Báo lỗi này ở mức cao.
 :::
-## 2.3 Test có hệ thống, không đoán mò | Thiết kế ca kiểm thử theo nhóm giá trị và biên | 20
+## 2A.3 Test có hệ thống, không đoán mò | Thiết kế ca kiểm thử theo nhóm giá trị và biên | 20
 Mã giảm giá `GIAM10` yêu cầu đơn tối thiểu 700.000. Bạn sẽ thử những con số nào? Thử bừa vài số là cách làm nghiệp dư. Tester dùng hai kỹ thuật.
 
 #### Phân nhóm tương đương
@@ -287,7 +287,7 @@ Authorization: Bearer {{token}}
 ```
 why: Lỗi do code viết `tong > muc_toi_thieu` thay vì `>=`. Nếu chỉ thử 1 triệu và 100 nghìn, bạn sẽ không bao giờ thấy.
 :::
-## 2.4 Viết test API tự động | Dùng Playwright để gọi API và kiểm tra bằng expect | 25
+## 2A.4 Viết test API tự động | Dùng Playwright để gọi API và kiểm tra bằng expect | 25
 Gửi tay mỗi lần phát hành là quá chậm. Viết thành test để máy chạy lại trong vài giây. Playwright gọi được API mà không cần mở trình duyệt.
 
 ```pw run
@@ -454,7 +454,7 @@ test('vượt tồn kho bị từ chối', async ({ request }) => {
 });
 ```
 :::
-## 2.5 Kiểm tra cấu trúc và dữ liệu lưu xuống | Kiểm tra kiểu dữ liệu phản hồi và đối chiếu với cơ sở dữ liệu | 20
+## 2A.5 Kiểm tra cấu trúc và dữ liệu lưu xuống | Kiểm tra kiểu dữ liệu phản hồi và đối chiếu với cơ sở dữ liệu | 20
 Ứng dụng di động trông chờ `price` là số. Một hôm API trả về chuỗi `"890000"`, app cộng tiền thành `"890000350000"`. Mã vẫn 200, test chỉ xem mã sẽ không thấy gì.
 
 #### Kiểm tra cấu trúc
@@ -598,7 +598,7 @@ API trả 200 và body `{"error": "Không tìm thấy"}`. Nhận xét nào đún
 - Không sao vì nội dung đã nói rõ :: Mọi chương trình gọi API sẽ phải đọc chữ để đoán lỗi. Đó là nguồn lỗi lâu dài.
 - Phải là 500 :: 500 là máy chủ hỏng. Không tìm thấy là tình huống bình thường.
 :::
-## 2.6 Kiểm tra phần API @kiemtra | Tự thiết kế và viết test cho một API | 30
+## 2A.6 Kiểm tra phần API @kiemtra | Tự thiết kế và viết test cho một API | 30
 ### Tự làm
 :::quiz
 Gọi API sửa hồ sơ khi không gửi token. Mã nào đúng?

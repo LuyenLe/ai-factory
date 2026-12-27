@@ -1,5 +1,5 @@
-# 4 | Playwright | Viết test giao diện chạy ổn định, bắt được lỗi thật
-## 4.1 Bài test giao diện đầu tiên | Mở trang, bấm nút và kiểm tra kết quả | 20
+# 4A | Playwright | Viết test giao diện chạy ổn định, bắt được lỗi thật
+## 4A.1 Bài test giao diện đầu tiên | Mở trang, bấm nút và kiểm tra kết quả | 20
 Playwright điều khiển trình duyệt thay bạn: mở trang, gõ, bấm, rồi kiểm tra điều nhìn thấy. Bấm "Chạy thử" và nhìn cửa hàng tự chuyển động.
 
 ```pw run
@@ -107,7 +107,7 @@ test('đăng nhập', async ({ page }) => {
 - Thiếu thời gian chờ :: Chờ thêm cũng không kiểm tra gì.
 - Phải dùng mật khẩu sai :: Mật khẩu nào cũng vậy, test không nhìn kết quả.
 :::
-## 4.2 Tìm đúng phần tử | Chọn locator bền, xử lý khi khớp nhiều phần tử | 20
+## 4A.2 Tìm đúng phần tử | Chọn locator bền, xử lý khi khớp nhiều phần tử | 20
 Test hỏng nhiều nhất vì tìm phần tử bằng cách dễ vỡ. So sánh:
 
 | Cách tìm | Khi nào vỡ |
@@ -213,7 +213,7 @@ Trang có hai nút "Xóa", mỗi dòng giỏ hàng một nút. Bạn cần xóa 
 - Playwright không tìm được nút tiếng Việt :: Tiếng Việt chạy bình thường.
 - Phải chờ thêm 5 giây :: Playwright đã tự chờ rồi.
 :::
-## 4.3 Kiểm tra và tự chờ | Dùng expect có tự chờ thay cho chờ cứng | 20
+## 4A.3 Kiểm tra và tự chờ | Dùng expect có tự chờ thay cho chờ cứng | 20
 Trang web cần thời gian tải. Người mới thường viết `waitForTimeout(3000)`. Đó là nguồn chậm và chập chờn số một.
 
 Playwright **tự chờ** ở hai chỗ:
@@ -315,7 +315,7 @@ Muốn kiểm tra sau khi xóa thì dòng "Cáp sạc" biến mất. Cách nào 
 - `expect(await page.getByText('Cáp sạc').isVisible()).toBe(false)` :: isVisible trả lời ngay lập tức, không chờ, nên dễ trượt oan khi trang chưa kịp cập nhật.
 - `await page.waitForTimeout(2000)` rồi kiểm tra :: Chờ cứng: máy nhanh thì phí thời gian, máy chậm thì vẫn trượt.
 :::
-## 4.4 Gọn gàng với beforeEach và dữ liệu | Tách phần lặp, chạy một test với nhiều bộ dữ liệu | 20
+## 4A.4 Gọn gàng với beforeEach và dữ liệu | Tách phần lặp, chạy một test với nhiều bộ dữ liệu | 20
 #### Phần lặp đưa vào beforeEach
 ```pw run
 test.describe('Trang đăng nhập', () => {
@@ -452,7 +452,7 @@ Bộ 200 test đăng nhập bằng giao diện ở đầu mỗi bài, mỗi lầ
 - Gộp 200 test thành một test dài :: Trượt ở giữa là mất hết phần sau, và không chạy song song được.
 - Bỏ hẳn test đăng nhập :: Đăng nhập là luồng quan trọng nhất, vẫn cần được kiểm tra.
 :::
-## 4.5 Giả lập phản hồi mạng | Dùng page.route để dựng tình huống khó tạo | 20
+## 4A.5 Giả lập phản hồi mạng | Dùng page.route để dựng tình huống khó tạo | 20
 Làm sao test "máy chủ hỏng thì trang báo gì"? Không thể nhờ ai tắt máy chủ. `page.route` chặn yêu cầu và trả về thứ bạn muốn.
 
 ```pw run
@@ -539,7 +539,7 @@ Việc nào KHÔNG nên giả lập?
 - Cổng thanh toán của bên thứ ba báo lỗi :: Rất nên giả lập: bạn không điều khiển được họ, và tình huống lỗi khó tạo.
 - Máy chủ trả 500 :: Nên giả lập, đây là lý do chính công cụ này tồn tại.
 :::
-## 4.6 Page Object | Gom thao tác của một trang vào một lớp để dễ sửa | 20
+## 4A.6 Page Object | Gom thao tác của một trang vào một lớp để dễ sửa | 20
 Có 30 bài test đăng nhập, rồi nút "Đăng nhập" đổi tên thành "Vào". Bạn sửa 30 chỗ, hoặc sửa một chỗ nếu đã dùng Page Object.
 
 ```pw run
@@ -691,7 +691,7 @@ test('đổi số lượng', async ({ page }) => {
 - Rất tốt, càng gọn càng hay :: Gọn nhưng hàm không dùng lại được, và người đọc test không thấy điều đang kiểm tra.
 - Page Object không được phép có bất kỳ await nào :: Thao tác trang nào cũng cần await.
 :::
-## 4.7 Test chập chờn và cách gỡ | Tìm nguyên nhân test lúc xanh lúc đỏ và sửa tận gốc | 20
+## 4A.7 Test chập chờn và cách gỡ | Tìm nguyên nhân test lúc xanh lúc đỏ và sửa tận gốc | 20
 Test chập chờn (flaky) nguy hiểm hơn không có test: cả đội quen với màu đỏ và bỏ qua luôn lỗi thật.
 
 | Nguyên nhân | Dấu hiệu | Cách sửa |
@@ -771,7 +771,7 @@ Trong báo cáo có một test ghi "flaky": lần đầu trượt, thử lại t
 - Bỏ qua vì cuối cùng đã qua :: Đây là cách lỗi thật lọt ra ngoài.
 - Test viết sai chắc chắn :: Chưa chắc. Phải xem trace mới biết.
 :::
-## 4.8 Kiểm tra phần Playwright @kiemtra | Tự viết bộ test giao diện nhỏ | 35
+## 4A.8 Kiểm tra phần Playwright @kiemtra | Tự viết bộ test giao diện nhỏ | 35
 ### Tự làm
 :::pw
 Viết test trọn luồng mua hàng: đăng nhập bằng Lan (`lan@shoplab.test` / `matkhau1`), thêm Webcam 1080p, mở giỏ, bấm "Đặt hàng", thấy thông báo "Đặt hàng thành công".
