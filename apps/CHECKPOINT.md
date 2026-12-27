@@ -1,6 +1,6 @@
 # Checkpoint
 
-Cập nhật: 27/12/2026, khoảng 08:30 giờ Việt Nam.
+Cập nhật: 27/12/2026, khoảng 15:00 giờ Việt Nam.
 
 | App | Trạng thái | Link riêng tư |
 |---|---|---|
@@ -11,7 +11,7 @@ Hai link để **riêng tư** (chỉ chủ tài khoản mở được). Khi nào
 
 ## App 1: Tiếng Trung công sở
 - 15 chủ đề, 46 bài. Nền tảng (0–11): phát âm, chào hỏi, phỏng vấn, nhận việc, báo tiến độ, họp, nhắn tin, nhà xưởng, số liệu, văn hóa. **Nâng cao (12–14)**: nói chuyện trôi chảy (từ nối, phản hồi, chuyện phiếm), nêu ý kiến và thương lượng, viết công việc bằng máy tính (gõ pinyin, chọn chữ đồng âm, viết thông báo/báo cáo).
-- Mỗi câu có chữ Hán, pinyin, nghĩa. Bài nền tảng có **âm thanh** ghi sẵn (846 đoạn, đã kiểm bằng nhận dạng tiếng nói). Bài nâng cao (12–14) **chưa có âm thanh ghi sẵn**: app đọc bằng giọng tổng hợp của thiết bị (trình duyệt), nên vẫn nghe được trên đa số máy; chưa có file ghi vì công cụ TTS dùng cho bài nền tảng không gọi được từ môi trường này.
+- Mỗi câu có chữ Hán, pinyin, nghĩa và **âm thanh** ghi sẵn. Bài nền tảng (0–11): 846 đoạn (đã kiểm bằng nhận dạng tiếng nói). Bài nâng cao (12–14): 187 đoạn tạo offline bằng piper (một giọng nền, dịch cao độ để phân biệt 5 nhân vật) — nghe rõ, phân biệt được người nói, nhưng không trùng khít bộ giọng neural của bài nền tảng. Nếu thiếu một đoạn, app tự đọc bằng giọng của thiết bị. Công cụ tạo giọng để ở tools/tts.py (chạy lại một lệnh).
 - Nghe mẫu, Hiểu, Nói theo (ghi âm so với mẫu), Luyện, Đóng vai; ôn từ ngắt quãng; trò chuyện tự do với Claude; sổ tay có xuất/nhập tiến độ.
 - Bài nâng cao ưu tiên **gõ bằng máy tính**: thêm dạng bài "gõ pinyin cả câu" theo nghĩa tiếng Việt, không có viết tay.
 - Đã kiểm: đi hết 46 bài ở cỡ điện thoại, không lỗi console; pinyin đúng; dạng bài mới chấm đúng; giao diện sáng và tối. Bài nền tảng âm thanh đủ và có tiếng.
@@ -37,7 +37,7 @@ Hai link để **riêng tư** (chỉ chủ tài khoản mở được). Khi nào
 - Người học QA mặc định: tester thủ công muốn lên automation.
 
 ## Còn có thể làm thêm nếu có thời gian (không bắt buộc)
-- Ghi âm cho 9 bài nâng cao tiếng Trung (12–14) bằng đúng công cụ TTS đã dùng cho bài nền tảng, khi gọi được công cụ đó (môi trường này chặn: edge-tts cần websocket, host Google bị chặn).
+- Nếu muốn giọng khớp hệt bài nền tảng: chạy lại bằng đúng bộ giọng neural gốc (edge-tts) ở môi trường cho phép websocket (máy người dùng), thay cho giọng piper hiện tại.
 - Bản tiếng Anh cho bộ câu hỏi phỏng vấn.
 - Tinh chỉnh vài đoạn âm thanh đọc liền số (ví dụ "yìqiānwǔbǎi").
 
@@ -45,4 +45,5 @@ Hai link để **riêng tư** (chỉ chủ tài khoản mở được). Khi nào
 - 26/12: lập kế hoạch; dựng khung hai app.
 - 26/12: thêm ATTT cho app QA; tách 7A nền tảng và 7B chuyên sâu; soạn 49 câu phỏng vấn.
 - 27/12 (đêm): hoàn tất âm thanh app tiếng Trung; viết và kiểm phần 1–6, 7A, 8, 7B của app QA; chạy thật bộ dự án mẫu; tạo bản riêng tư cho cả hai app.
-- 27/12 (sáng): QA thêm API chuyên sâu (2B) và Automation chuyên sâu (4B); thêm mô-đun test hiệu năng nền tảng và chuyên sâu (8A/8B) kèm engine mô phỏng tải; chạy lại toàn bộ 13 phần đạt sạch. Tiếng Trung thêm phần nâng cao (12–14: giao tiếp trôi chảy và viết bằng máy tính), thêm dạng bài gõ cả câu, có giọng đọc dự phòng trên thiết bị. Đẩy mã; cập nhật checkpoint.
+- 27/12 (sáng): QA thêm API chuyên sâu (2B) và Automation chuyên sâu (4B); thêm mô-đun test hiệu năng nền tảng và chuyên sâu (8A/8B) kèm engine mô phỏng tải; chạy lại toàn bộ 13 phần đạt sạch. Tiếng Trung thêm phần nâng cao (12–14: giao tiếp trôi chảy và viết bằng máy tính), thêm dạng bài gõ cả câu. Đẩy mã; cập nhật cả hai bản app.
+- 27/12 (trưa): tạo âm thanh offline (piper) cho 9 bài tiếng Trung nâng cao — 187 đoạn, phân biệt 5 nhân vật bằng cao độ; gộp vào audio/index.json, không đụng bài cũ; bỏ giọng thiết bị, bài nâng cao giờ dùng âm thanh ghi sẵn. Thêm công cụ tools/tts.py để tạo lại. Kiểm trên trình duyệt: bài 12.1 phát mp3 (200), không lỗi.

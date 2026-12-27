@@ -19,8 +19,7 @@ export function makeExercises(L, topic) {
     return out.map((e, i) => ({ ...e, id: i }));
   }
   const dl = L.dialog.filter(x => han(x).length > 1);
-  const adv = topic.id >= 12; // chủ đề nâng cao chưa có âm thanh ghi sẵn: cho đọc câu thay vì nghe
-  for (const x of pick(dl, 3)) out.push({ k: 'choose', ask: adv ? 'Đọc câu rồi chọn nghĩa đúng' : 'Nghe rồi chọn nghĩa đúng', ...(adv ? { zh: x } : { play: x.a }), after: x, opts: four(x, [...dl, ...lines].filter(y => like(x, y) < .5), y => y.vi).map(y => ({ tx: y.vi, ok: y.vi === x.vi })) });
+  for (const x of pick(dl, 3)) out.push({ k: 'choose', ask: 'Nghe rồi chọn nghĩa đúng', play: x.a, after: x, opts: four(x, [...dl, ...lines].filter(y => like(x, y) < .5), y => y.vi).map(y => ({ tx: y.vi, ok: y.vi === x.vi })) });
   for (const v of pick(V, 2)) out.push({ k: 'choose', ask: `Từ nào nghĩa là "${v.vi}"?`, opts: four(v, all, x => x.t).map(x => ({ zh: x, vi: x.vi, ok: x.t === v.t })), sound: v.a, why: `${v.t} (${v.hv})${v.note ? ': ' + v.note : ''}` });
   const cz = shuffle(V).map(v => ({ v, s: lines.find(x => x.w.some(w => w[0] === v.t) && han(x).length > 2) })).filter(x => x.s).slice(0, 2);
   for (const { v, s } of cz) out.push({ k: 'choose', ask: 'Chọn từ điền vào chỗ trống', gap: { s, w: v.t }, vi: s.vi, after: s, sound: s.a, opts: four(v, V, x => x.t).map(x => ({ zh: x, vi: x.vi, ok: x.t === v.t })) });

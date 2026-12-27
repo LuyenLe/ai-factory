@@ -11,8 +11,7 @@ const HO = { 阮: ['Ruǎn', 'Nguyễn'], 陈: ['Chén', 'Trần'], 黎: ['Lí', 
 const RANK = [[0, '实习生', 'Thực tập sinh'], [4, '试用期员工', 'Nhân viên thử việc'], [10, '正式员工', 'Nhân viên chính thức'], [18, '组长', 'Tổ trưởng'], [27, '主管', 'Trưởng nhóm quản lý'], [37, '经理', 'Giám đốc bộ phận']];
 let index = [], topics = new Map(), dict = null;
 const topicOf = id => +id.split('.')[0];
-// Các chủ đề nâng cao (12 trở lên) chưa có tệp âm thanh ghi sẵn; khi thiếu, app đọc bằng giọng tổng hợp của thiết bị.
-const NOAUDIO = id => topicOf(id) >= 12;
+// Mọi bài đều có tệp âm thanh ghi sẵn. Nếu thiếu một đoạn, playOr tự đọc bằng giọng tổng hợp của thiết bị.
 const zhText = new Map();
 const indexZh = T => { const add = o => { if (o && o.a && o.t) zhText.set(o.a, o.t); }; for (const l of T.lessons) { (l.dialog || []).forEach(add); (l.vocab || []).forEach(add); (l.points || []).forEach(p => (p.ex || []).forEach(add)); (l.pairs || []).forEach(p => { add(p.a); add(p.b); }); if (l.play) l.play.turns.forEach(t => { add(t); (t.o || []).forEach(add); }); } };
 async function topic(n) { if (!topics.has(n)) topics.set(n, fetch(`content/t${String(n).padStart(2, '0')}.json`).then(r => r.json()).then(T => { indexZh(T); return T; }).catch(e => { topics.delete(n); throw e; })); return topics.get(n); }
@@ -54,7 +53,7 @@ function lessons() { app.innerHTML = `<section class="band"><div class="in"><h1>
 /* ---------- bài học ---------- */
 async function lesson(id, step) {
   const T = await topic(topicOf(id)), L = T.lessons.find(l => l.id === id); if (!L) return home();
-  const me = ++view; curLesson = id; if (!NOAUDIO(id)) au.preload(id).catch(() => say('Chưa tải được âm thanh. Kiểm tra mạng rồi mở lại bài.')); allVocab();
+  const me = ++view; curLesson = id; au.preload(id).catch(() => say('Chưa tải được âm thanh. Kiểm tra mạng rồi mở lại bài.')); allVocab();
   const steps = L.pairs ? [['hieu', 'Hiểu'], ['noi', 'Nói theo'], ['luyen', 'Luyện']] : [['nghe', 'Nghe mẫu'], ['hieu', 'Hiểu'], ['noi', 'Nói theo'], ['luyen', 'Luyện'], ['vai', 'Đóng vai']];
   const names = steps.map(s => s[0]); let cur = names.includes(step) ? step : S().step[id]?.s && names.includes(S().step[id].s) && !S().done[id] ? S().step[id].s : names[0];
   const passed = new Set(S().step[id]?.ok || []); let score = S().done[id]?.sc ?? 100;
