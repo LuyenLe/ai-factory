@@ -21,9 +21,10 @@ Dây chuyền: viết `content/src/NN.txt` → `tools/build.py` → `tools/tts.p
 
 ### HSK 2
 - [x] 22 Đi lại & giao thông (打车/地铁/买票/堵车)
-- [ ] Gọi điện & hẹn (打电话/喂/占线/改时间)
-- [ ] Ở khách sạn (订房/入住/退房/发票)
-- [ ] Ngân hàng & thủ tục (开户/取钱/办卡/密码)
+- [x] 23 Gọi điện & hẹn (打电话/喂/占线/改时间)
+- [x] 24 Ở khách sạn (订房/入住/退房/发票)
+- [x] 25 Ngân hàng & thủ tục (开户/取钱/办卡/密码)
+- [x] 26 Thuê nhà (租房/房东/押金/水电费/合同)
 
 ### HSK 3
 - [ ] Kể chuyện quá khứ (了/过/以前/后来)

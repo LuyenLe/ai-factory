@@ -1,0 +1,82 @@
+#T 23 | Gọi điện thoại | Gọi, nghe, nhắn lại và đổi hẹn qua điện thoại | HSK 2
+## 23.1 | Gọi điện cơ bản | Gọi và xưng danh
+~ Tiểu Nguyễn gọi điện cho giám đốc Vương để báo việc.
+小阮: 喂，您好，是王经理吗？ = Alô, chào anh, có phải giám đốc Vương không ạ?
+王经理: 是我，哪位？ = Tôi đây, ai đấy?
+小阮: 我是小阮。现在方便讲话吗？ = Em là Tiểu Nguyễn. Giờ anh tiện nói chuyện không ạ?
+王经理: 方便，你说。 = Tiện, em nói đi.
+小阮: 报告做好了，我发到您邮箱了。 = Báo cáo xong rồi, em gửi vào hòm thư của anh rồi.
+王经理: 好，我看一下，谢谢。 = Được, để tôi xem, cảm ơn.
+小阮: 那不打扰您了，再见。 = Vậy em không làm phiền anh nữa, tạm biệt.
++ 喂 ^ vị = alô (bắt máy)
++ 哪位 ^ na vị = ai đấy (hỏi lịch sự qua điện thoại)
++ 方便 ^ phương tiện = tiện, thuận tiện
++ 讲话 ^ giảng thoại = nói chuyện
++ 报告 ^ báo cáo = báo cáo
++ 邮箱 ^ bưu tương = hòm thư (email)
++ 打扰 ^ đả nhiễu = làm phiền
++ 再见 ^ tái kiến = tạm biệt
+* 喂 + 您好 + xác nhận người nghe: mở đầu cuộc gọi. || 喂，您好，是李经理吗？ = Alô, chào anh, giám đốc Lý phải không?
+* 现在方便…吗？: hỏi có tiện không trước khi nói việc. || 现在方便讲话吗？ = Giờ anh tiện nói chuyện không?
+* 不打扰您了: câu kết thúc cuộc gọi lịch sự. || 那我不打扰您了。 = Vậy tôi không làm phiền anh nữa.
+? Bắt máy gọi sếp, mở đầu sao cho đúng? :: *喂，您好，是王经理吗？ = Đúng, xác nhận người nghe rồi vào việc. :: 喂，王经理！说吧。 = Cộc, thiếu lịch sự. :: 你是谁？ = Người gọi lại hỏi ngược là sai vai.
+? Hỏi người ta có tiện nói không? :: *现在方便讲话吗？ = Đúng. :: 你现在忙吗快说。 = Hối thúc, bất lịch sự. :: 说话可以吗现在？ = Sai trật tự.
+! 喂 đọc là wèi khi bắt máy. Gọi người lớn tuổi hay cấp trên, nên xác nhận đúng người rồi mới nói việc.
+## 23.2 | Gọi nhầm và nhắn lại | Xử lý khi gọi nhầm hoặc máy bận
+~ Tiểu Nguyễn gọi một số nhưng gọi nhầm, rồi gọi lại chỗ cần tìm.
+小阮: 喂，请问张工在吗？ = Alô, cho hỏi anh Trương kỹ sư có đó không ạ?
+对方: 你打错了，这儿没有张工。 = Anh gọi nhầm rồi, ở đây không có anh Trương.
+小阮: 不好意思，打扰了。 = Xin lỗi, làm phiền anh.
+小阮: 喂，李姐，张工的电话一直占线。 = Alô, chị Lý, số anh Trương cứ bận máy mãi.
+李静: 他可能在开会，你给他发个消息吧。 = Chắc anh ấy đang họp, em nhắn tin cho anh ấy đi.
+小阮: 好，那我留言让他回电。 = Vâng, vậy em nhắn lại nhờ anh ấy gọi lại.
+李静: 可以，有急事就先找我。 = Được, có việc gấp thì cứ tìm chị trước.
++ 打错 ^ đả thác = gọi nhầm (số)
++ 占线 ^ chiêm tuyến = máy bận (đang bận đường dây)
++ 开会 ^ khai hội = đang họp
++ 发消息 ^ phát tiêu tức = nhắn tin
++ 留言 ^ lưu ngôn = để lại lời nhắn
++ 回电 ^ hồi điện = gọi lại
++ 急事 ^ cấp sự = việc gấp
++ 一直 ^ nhất trực = cứ, liên tục
+* 打错了: gọi nhầm số. Trả lời nhầm: 你打错了。 || 不好意思，我打错了。 = Xin lỗi, tôi gọi nhầm.
+* 占线 = máy bận; 关机 = tắt máy; 没人接 = không ai nghe. || 他的电话占线。 = Máy anh ấy đang bận.
+* 让 + người + làm gì: nhờ/bảo ai làm gì. || 让他回个电话。 = Nhờ anh ấy gọi lại.
+? Người ta gọi nhầm số bạn, bạn nói? :: *你打错了，这儿没有这个人。 = Đúng. :: 你错电话。 = Sai cách nói. :: 没有，再见！ = Cúp vội, hơi cộc.
+? "Số anh ấy đang bận máy" :: *他的电话占线。 = Đúng. :: 他的电话忙。 = 忙 không dùng cho máy bận. :: 他的电话满了。 = Sai nghĩa.
+! Nếu không gọi được, cách lịch sự là 发消息 (nhắn tin) hoặc 留言 (nhắn lại) rồi chờ 回电 (gọi lại), đừng gọi dồn dập.
+## 23.3 | Đổi lịch hẹn qua điện thoại | Báo bận và dời hẹn lịch sự
+~ Tiểu Nguyễn gọi cho khách để xin dời cuộc hẹn.
+小阮: 喂，您好，是关于明天见面的事。 = Alô, chào anh, là về việc gặp ngày mai ạ.
+客户: 嗯，怎么了？ = Ừ, có chuyện gì thế?
+小阮: 真不好意思，我临时有急事，能改到后天吗？ = Thật ngại quá, em có việc gấp đột xuất, đổi sang ngày kia được không ạ?
+客户: 后天上午我有空，十点可以吗？ = Sáng ngày kia tôi rảnh, 10 giờ được không?
+小阮: 十点正合适，非常感谢您的理解。 = 10 giờ hợp lắm ạ, cảm ơn anh đã thông cảm.
+客户: 没事，到时候见。 = Không sao, hẹn gặp.
+小阮: 好的，给您添麻烦了。 = Vâng, làm phiền anh rồi.
++ 关于 ^ quan vu = về, liên quan đến
++ 见面 ^ kiến diện = gặp mặt
++ 临时 ^ lâm thời = đột xuất, tạm thời
++ 改到 ^ cải đáo = dời sang (thời điểm)
++ 后天 ^ hậu thiên = ngày kia ; 前天 hôm kia
++ 理解 ^ lý giải = thông cảm, hiểu cho
++ 添麻烦 ^ thiêm ma phiền = làm phiền, gây phiền
++ 没事 ^ một sự = không sao
+* 关于 + việc: về việc gì (mở đầu nêu chủ đề). || 关于会议的时间… = Về giờ họp thì…
+* 能改到 + thời điểm + 吗？: xin dời sang lúc khác. || 能改到下午吗？ = Dời sang chiều được không?
+* 给您添麻烦了: câu xin lỗi vì làm phiền, rất lịch sự. || 不好意思，给您添麻烦了。 = Xin lỗi đã làm phiền anh.
+? Xin dời hẹn cho lịch sự? :: *真不好意思，能改到后天吗？ = Đúng, có xin lỗi và đề xuất thời gian mới. :: 我明天不去了。 = Hủy ngang, không đề xuất lại. :: 换时间。 = Cộc, thiếu lịch sự.
+? Cảm ơn vì được thông cảm? :: *谢谢您的理解。 = Đúng. :: 谢谢你理解我的问题。 = Dài dòng, kém tự nhiên. :: 你理解就好。 = Nghe trịch thượng.
+$ Gọi điện xin dời cuộc hẹn | Xưng danh, nêu lý do, đề xuất giờ mới
+> 客户: 喂，你好。 = Alô, chào anh.
+- * 您好，我是小阮，关于明天的会面想跟您说一下。 = Chào anh, em là Tiểu Nguyễn, về buổi gặp mai em muốn thưa với anh một chút. -> Xưng danh và nêu chủ đề rõ ràng.
+- ~ 是我，小阮。 = Em đây, Tiểu Nguyễn. -> Được, nhưng nên nói luôn chủ đề cuộc gọi.
+- x 喂，有事。 = Alô, có việc. -> Trống không, người nghe khó nắm.
+> 客户: 明天的会面有什么问题吗？ = Buổi gặp mai có vấn đề gì à?
+- * 我临时有急事，想问能不能改到后天。 = Em có việc gấp đột xuất, muốn hỏi có thể dời sang ngày kia không ạ. -> Nêu lý do và đề xuất cụ thể.
+- * 实在抱歉，明天我可能来不了。 = Em thành thật xin lỗi, mai em có thể không tới được. -> Xin lỗi thật lòng rồi sẽ bàn giờ mới.
+- x 明天我不想去了。 = Mai em không muốn đi nữa. -> 不想 nghe thiếu nghiêm túc với khách.
+> 客户: 那就后天上午十点吧。 = Vậy sáng ngày kia 10 giờ nhé.
+- * 好的，十点我一定准时到，谢谢您理解。 = Vâng, 10 giờ em nhất định đến đúng giờ, cảm ơn anh thông cảm. -> Xác nhận, hứa đúng giờ, cảm ơn.
+- ~ 行，十点。 = Được, 10 giờ. -> Được nhưng nên cảm ơn.
+- x 应该可以吧。 = Chắc là được. -> Mơ hồ, làm khách không yên tâm.

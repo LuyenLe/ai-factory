@@ -1,0 +1,82 @@
+#T 24 | Ở khách sạn | Đặt phòng, nhận phòng, trả phòng và nhờ hỗ trợ | HSK 2
+## 24.1 | Đặt phòng | Hỏi phòng và giá
+~ Tiểu Nguyễn gọi khách sạn đặt phòng công tác.
+小阮: 你好，请问还有空房吗？ = Chào, cho hỏi còn phòng trống không ạ?
+前台: 有，您要单人间还是标准间？ = Có, anh cần phòng đơn hay phòng tiêu chuẩn?
+小阮: 单人间，住三晚，多少钱一晚？ = Phòng đơn, ở ba đêm, bao nhiêu một đêm ạ?
+前台: 三百八一晚，含早餐。 = 380 một đêm, gồm bữa sáng.
+小阮: 可以。我要订一间，后天入住。 = Được. Em đặt một phòng, ngày kia nhận phòng.
+前台: 好的，请问您贵姓？ = Vâng, cho hỏi anh họ gì ạ?
+小阮: 我姓阮，电话一会儿发给您。 = Em họ Nguyễn, số điện thoại lát em gửi cho chị.
++ 空房 ^ không phòng = phòng trống
++ 单人间 ^ đơn nhân gian = phòng đơn ; 标准间 phòng tiêu chuẩn (2 giường)
++ 住 ^ trú = ở, lưu lại
++ 晚 ^ vãn = đêm (lượng từ đếm đêm nghỉ)
++ 含 ^ hàm = gồm, bao gồm
++ 早餐 ^ tảo xan = bữa sáng
++ 订 ^ đính = đặt (phòng, vé)
++ 入住 ^ nhập trú = nhận phòng (check-in)
+* 还有…吗？: còn … không. || 还有空房吗？ = Còn phòng trống không?
+* 住 + số + 晚: ở mấy đêm. || 住两晚。 = Ở hai đêm.
+* 含 / 不含 + món: có kèm / không kèm. || 含早餐。 = Có kèm bữa sáng.
+? Hỏi còn phòng trống không? :: *还有空房吗？ = Đúng. :: 有房空吗？ = Sai trật tự. :: 房间还空吗？ = Không tự nhiên.
+? "Ở ba đêm" nói sao? :: *住三晚 = Đúng. :: 住三个晚 = Thừa 个; dùng 三晚. :: 三晚住 = Sai trật tự.
+! Ở Trung Quốc nhận phòng thường cần giấy tờ (hộ chiếu với người nước ngoài) và đặt cọc. Hỏi trước: 需要押金吗？
+## 24.2 | Nhận phòng | Làm thủ tục và hỏi tiện nghi
+~ Tiểu Nguyễn tới quầy lễ tân nhận phòng.
+小阮: 你好，我订了一间单人间，姓阮。 = Chào, em có đặt một phòng đơn, họ Nguyễn.
+前台: 请出示一下证件。 = Anh cho xem giấy tờ một chút ạ.
+小阮: 这是我的护照。 = Đây là hộ chiếu của em.
+前台: 好的，房间在八楼，这是房卡。 = Vâng, phòng ở tầng 8, đây là thẻ phòng.
+小阮: 请问无线网密码是多少？ = Cho hỏi mật khẩu wifi là gì ạ?
+前台: 密码贴在桌子上。早餐在一楼，七点开始。 = Mật khẩu dán trên bàn. Bữa sáng ở tầng 1, 7 giờ bắt đầu.
+小阮: 明白了，谢谢。 = Hiểu rồi, cảm ơn chị.
++ 出示 ^ xuất thị = xuất trình, cho xem
++ 证件 ^ chứng kiện = giấy tờ tùy thân
++ 护照 ^ hộ chiếu = hộ chiếu
++ 房卡 ^ phòng ca = thẻ phòng
++ 无线网 ^ vô tuyến võng = wifi, mạng không dây
++ 密码 ^ mật mã = mật khẩu
++ 贴 ^ thiếp = dán
++ 楼 ^ lâu = tầng
+* 请出示 + giấy tờ: câu lễ tân hay dùng. || 请出示身份证。 = Cho xem chứng minh thư.
+* …是多少？: hỏi con số (mật khẩu, số phòng, giá). || 密码是多少？ = Mật khẩu là gì (số mấy)?
+* 在 + nơi + 上/里: ở trên/trong đâu. || 贴在桌子上。 = Dán trên bàn.
+? Hỏi mật khẩu wifi? :: *无线网密码是多少？ = Đúng. :: 无线网密码什么？ = Thiếu 是; kém tự nhiên. :: 密码在哪儿是多少？ = Lủng củng.
+? Lễ tân bảo cho xem giấy tờ, bạn đưa hộ chiếu, nói? :: *这是我的护照。 = Đúng. :: 我护照这。 = Sai trật tự. :: 护照给。 = Cộc.
+! 房卡 (thẻ phòng) thường dùng để mở cửa và bật điện trong phòng; ra ngoài nhớ mang theo.
+## 24.3 | Trả phòng và nhờ giúp | Check-out và xử lý sự cố nhỏ
+~ Sáng rời đi, Tiểu Nguyễn trả phòng và nhờ lễ tân.
+小阮: 你好，我要退房，房间是八零六。 = Chào, em muốn trả phòng, phòng 806.
+前台: 好的，您有消费需要结吗？ = Vâng, anh có khoản gì cần thanh toán không ạ?
+小阮: 昨天喝了一瓶水，其他没有。 = Hôm qua uống một chai nước, còn lại không.
+前台: 一共三百八十二，给您开发票吗？ = Tổng cộng 382, xuất hóa đơn cho anh nhé?
+小阮: 要发票。对了，能帮我叫辆车吗？ = Cần hóa đơn ạ. À, nhờ chị gọi giúp một chiếc xe được không?
+前台: 可以，您去哪儿？我帮您叫。 = Được, anh đi đâu? Em gọi giúp.
+小阮: 去机场，谢谢您！ = Ra sân bay, cảm ơn chị!
++ 退房 ^ thoái phòng = trả phòng (check-out)
++ 消费 ^ tiêu phí = khoản chi tiêu (trong khách sạn)
++ 结 ^ kết = thanh toán, tính
++ 其他 ^ kỳ tha = (cái) khác, còn lại
++ 开发票 ^ khai phát phiếu = xuất hóa đơn
++ 对了 ^ đối liễu = à, suýt quên (chuyển ý)
++ 叫车 ^ khiếu xa = gọi xe
++ 辆 ^ lượng = chiếc (lượng từ cho xe)
+* 要退房: muốn trả phòng. Báo số phòng kèm theo. || 我要退房，房间是五零八。 = Tôi trả phòng, phòng 508.
+* 对了 chen giữa câu để nhớ ra, thêm ý. || 对了，能帮我叫车吗？ = À, nhờ gọi giúp xe được không?
+* 能帮我 + việc + 吗？: nhờ giúp lịch sự. || 能帮我拿一下吗？ = Nhờ cầm giúp một chút được không?
+? Nói muốn trả phòng? :: *我要退房。 = Đúng. :: 我要出房间。 = Sai nghĩa (ra khỏi phòng). :: 我不住了房间。 = Lủng củng.
+? Nhờ gọi giúp xe? :: *能帮我叫辆车吗？ = Đúng, 辆 là lượng từ cho xe. :: 能帮我叫个车吗？ = Khẩu ngữ chấp nhận được, nhưng 辆 chuẩn hơn. :: 叫车给我。 = Cộc.
+$ Nhận và trả phòng khách sạn | Làm thủ tục, hỏi tiện nghi, nhờ giúp
+> 前台: 您好，有什么可以帮您？ = Xin chào, cần em giúp gì ạ?
+- * 你好，我订了房间，想办入住，姓阮。 = Chào, em có đặt phòng, muốn làm nhận phòng, họ Nguyễn. -> Nêu rõ việc và họ, mạch lạc.
+- ~ 入住。 = Nhận phòng. -> Cộc, nên nói rõ đã đặt và họ gì.
+- x 房间呢？ = Phòng đâu? -> Trống không, thiếu lịch sự.
+> 前台: 这是房卡，还有什么需要吗？ = Đây là thẻ phòng, cần gì nữa không ạ?
+- * 请问几点退房？早餐在哪儿？ = Cho hỏi mấy giờ trả phòng? Bữa sáng ở đâu ạ? -> Hỏi đúng những thứ cần biết.
+- * 无线网密码是多少？ = Mật khẩu wifi là gì ạ? -> Câu hỏi thực tế, rất hay cần.
+- x 没事了，走了。 = Không cần, đi đây. -> Bỏ lỡ thông tin quan trọng (giờ trả phòng, ăn sáng).
+> 前台: 退房前请检查一下有没有落东西。 = Trước khi trả phòng xin kiểm tra có bỏ quên gì không ạ.
+- * 好的，我检查一下，谢谢提醒。 = Vâng, em kiểm tra lại, cảm ơn chị nhắc. -> Tiếp thu và cảm ơn.
+- ~ 嗯，好。 = Ừ, được. -> Được nhưng nên cảm ơn lời nhắc.
+- x 不用，肯定没有。 = Không cần, chắc chắn không có. -> Chủ quan; kiểm tra lại vẫn hơn.

@@ -1,0 +1,82 @@
+#T 25 | Ở ngân hàng | Mở thẻ, rút tiền, đổi tiền và hỏi thủ tục | HSK 2
+## 25.1 | Mở thẻ ngân hàng | Làm thẻ và hỏi giấy tờ
+~ Tiểu Nguyễn tới ngân hàng mở thẻ để nhận lương.
+小阮: 你好，我想办一张银行卡。 = Chào, em muốn làm một cái thẻ ngân hàng.
+工作人员: 好的，请出示您的护照。 = Vâng, anh cho xem hộ chiếu ạ.
+小阮: 给您。办卡要收费吗？ = Đây ạ. Làm thẻ có mất phí không?
+工作人员: 工本费十块。请填一下这张表。 = Phí làm thẻ 10 tệ. Anh điền vào tờ phiếu này.
+小阮: 好。请问需要设密码吗？ = Vâng. Cho hỏi có cần đặt mật khẩu không ạ?
+工作人员: 需要，请在这里输入六位密码。 = Có, anh nhập mật khẩu 6 số ở đây.
+小阮: 好的，办好了告诉我一声。 = Vâng, xong thì báo em một tiếng.
++ 办 ^ biện = làm (thủ tục)
++ 银行卡 ^ ngân hàng ca = thẻ ngân hàng
++ 收费 ^ thu phí = thu phí
++ 工本费 ^ công bản phí = phí làm thẻ
++ 填表 ^ điền biểu = điền phiếu, điền mẫu
++ 设密码 ^ thiết mật mã = đặt mật khẩu
++ 输入 ^ thâu nhập = nhập (vào)
++ 位 ^ vị = chữ số (đếm số của mật khẩu, số)
+* 办 + một 张 + thẻ/giấy tờ: làm một cái thẻ/tờ. || 办一张卡。 = Làm một cái thẻ.
+* …要收费吗？: có mất phí không. || 这个要收费吗？ = Cái này có mất phí không?
+* 请 + động từ: lời đề nghị lịch sự (nhân viên hay dùng). || 请填一下表。 = Mời anh điền phiếu.
+? "Em muốn làm một cái thẻ" :: *我想办一张银行卡。 = Đúng; thẻ dùng 张. :: 我想做一个银行卡。 = 做 và 个 đều kém chuẩn ở đây. :: 我要银行卡办。 = Sai trật tự.
+? Hỏi có mất phí không? :: *办卡要收费吗？ = Đúng. :: 办卡有钱吗？ = Sai nghĩa. :: 办卡钱吗？ = Thiếu động từ.
+! Đặt mật khẩu (密码) và giữ bí mật; nhân viên sẽ để bạn tự nhập. Không đọc to mật khẩu cho ai.
+## 25.2 | Rút và gửi tiền | Giao dịch cơ bản
+~ Tiểu Nguyễn tới quầy rút tiền mặt.
+小阮: 你好，我想取一千块钱。 = Chào, em muốn rút một nghìn tệ.
+工作人员: 好的，请输入密码。您要大钞还是小钞？ = Vâng, mời nhập mật khẩu. Anh lấy tờ to hay tờ nhỏ?
+小阮: 要几张小的，方便付钱。 = Lấy vài tờ nhỏ, tiện trả tiền.
+工作人员: 没问题。您卡里还有余额两千三。 = Không vấn đề. Trong thẻ anh còn 2300.
+小阮: 好的。顺便问一下，手机怎么绑卡？ = Vâng. Tiện hỏi, điện thoại liên kết thẻ thế nào ạ?
+工作人员: 下载银行的手机软件，按提示操作就行。 = Tải phần mềm điện thoại của ngân hàng, làm theo hướng dẫn là được.
+小阮: 谢谢您的帮助！ = Cảm ơn chị đã giúp!
++ 取 ^ thủ = rút (tiền) ; 存 gửi
++ 大钞 ^ đại sao = tiền tờ mệnh giá lớn ; 小钞 tờ nhỏ
++ 余额 ^ dư ngạch = số dư
++ 顺便 ^ thuận tiện = tiện thể
++ 绑卡 ^ bảng ca = liên kết thẻ
++ 下载 ^ hạ tái = tải (ứng dụng)
++ 提示 ^ đề thị = gợi ý, hướng dẫn
++ 操作 ^ thao tác = thao tác, làm theo
+* 取 / 存 + số tiền: rút / gửi bao nhiêu. || 我想存五百。 = Tôi muốn gửi 500.
+* A 还是 B: câu hỏi lựa chọn. || 要大钞还是小钞？ = Lấy tờ to hay tờ nhỏ?
+* 按 + cái + 操作: làm theo cái gì. || 按提示操作。 = Làm theo hướng dẫn.
+? "Em muốn rút một nghìn tệ" :: *我想取一千块。 = Đúng; rút tiền dùng 取. :: 我想拿一千块。 = 拿 chung chung, không chuẩn cho ngân hàng. :: 我要一千块出来。 = Lủng củng.
+? Hỏi số dư trong thẻ? :: *卡里还有多少余额？ = Đúng. :: 卡有多少钱在里？ = Sai trật tự. :: 卡钱多少？ = Cộc, thiếu chuẩn.
+! Rất nhiều việc giờ làm trên app ngân hàng: chuyển khoản (转账), xem số dư (查余额). Lần đầu cứ nhờ nhân viên chỉ.
+## 25.3 | Hỏi thủ tục và sự cố | Hỏi phí, đổi tiền, xử lý khi gặp trục trặc
+~ Tiểu Nguyễn hỏi về chuyển tiền về Việt Nam và một sự cố thẻ.
+小阮: 你好，我想往越南汇款，手续费怎么算？ = Chào, em muốn chuyển tiền về Việt Nam, phí tính thế nào ạ?
+工作人员: 跨境汇款要填单子，手续费按金额算。 = Chuyển tiền quốc tế phải điền phiếu, phí tính theo số tiền.
+小阮: 大概几天能到？ = Khoảng mấy ngày thì tới ạ?
+工作人员: 一般两到三个工作日。 = Thường 2 đến 3 ngày làm việc.
+小阮: 好。还有个问题，我的卡昨天在取款机上取不出钱。 = Vâng. Còn một việc, thẻ của em hôm qua rút ở cây ATM không ra tiền.
+工作人员: 可能是网络问题，我帮您查一下有没有扣款。 = Có thể do mạng, để em kiểm tra có bị trừ tiền không.
+小阮: 麻烦您了，谢谢！ = Làm phiền chị, cảm ơn ạ!
++ 汇款 ^ hối khoản = chuyển tiền (gửi tiền đi)
++ 手续费 ^ thủ tục phí = phí dịch vụ
++ 跨境 ^ khóa cảnh = xuyên biên giới, quốc tế
++ 金额 ^ kim ngạch = số tiền
++ 工作日 ^ công tác nhật = ngày làm việc
++ 取款机 ^ thủ khoản cơ = máy ATM
++ 扣款 ^ khấu khoản = bị trừ tiền
++ 查 ^ tra = kiểm tra, tra cứu
+* 怎么算？: tính thế nào. || 手续费怎么算？ = Phí tính thế nào?
+* 按 + căn cứ + 算: tính theo cái gì. || 按金额算。 = Tính theo số tiền.
+* 取不出 / 打不开: không rút ra được / không mở được (động từ + 不 + kết quả). || 钱取不出来。 = Tiền rút không ra.
+? Hỏi phí dịch vụ tính thế nào? :: *手续费怎么算？ = Đúng. :: 手续费多少算？ = Kém tự nhiên. :: 手续费怎么钱？ = Sai.
+? "ATM rút không ra tiền" :: *取款机取不出钱。 = Đúng, cấu trúc 取不出. :: 取款机不取钱。 = Sai nghĩa. :: 取款机没钱给我。 = Kém chuẩn.
+$ Hỏi thủ tục ở ngân hàng | Nêu nhu cầu, hỏi phí và thời gian, xử lý sự cố
+> 工作人员: 您好，请问办理什么业务？ = Xin chào, anh cần làm nghiệp vụ gì ạ?
+- * 你好，我想咨询一下跨境汇款的手续。 = Chào, em muốn hỏi về thủ tục chuyển tiền quốc tế. -> Nêu rõ nhu cầu, lịch sự.
+- ~ 汇款。 = Chuyển tiền. -> Cộc, nên nói rõ hơn.
+- x 你们能转钱到越南吗？ = Bên các người chuyển tiền sang Việt Nam được không? -> 你们 hơi xa cách; nên hỏi về thủ tục.
+> 工作人员: 需要填单子，手续费按金额收。 = Cần điền phiếu, phí thu theo số tiền.
+- * 好的，大概要多久能到账？ = Vâng, khoảng bao lâu thì tiền vào tài khoản ạ? -> Hỏi tiếp thông tin cần thiết.
+- * 那请问最低手续费是多少？ = Vậy cho hỏi phí tối thiểu là bao nhiêu ạ? -> Hỏi chi tiết thực tế.
+- x 太麻烦了，算了。 = Phiền quá, thôi vậy. -> Bỏ cuộc sớm, chưa nắm đủ thông tin.
+> 工作人员: 还有别的需要帮忙吗？ = Còn cần giúp gì nữa không ạ?
+- * 对了，我的卡取钱有点儿问题，能帮我查查吗？ = À, thẻ em rút tiền hơi trục trặc, nhờ chị kiểm tra giúp được không? -> Nhân tiện nêu sự cố và nhờ giúp đúng cách.
+- ~ 没有了，谢谢。 = Hết rồi, cảm ơn. -> Được, nhưng nếu có sự cố nên nói luôn.
+- x 你自己看着办。 = Chị tự xem mà làm. -> Thiếu lịch sự, đẩy việc.

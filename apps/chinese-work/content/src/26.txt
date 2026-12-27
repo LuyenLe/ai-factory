@@ -1,0 +1,83 @@
+#T 26 | Thuê nhà | Xem nhà, hỏi giá, bàn hợp đồng và báo hỏng | HSK 2
+## 26.1 | Xem nhà | Hỏi về căn phòng cho thuê
+~ Tiểu Nguyễn đi xem một phòng trọ gần công ty, gặp chủ nhà.
+小阮: 您好，我想看看出租的房子。 = Chào bác, cháu muốn xem căn phòng cho thuê.
+房东: 来，就是这间，朝南，很亮。 = Vào đi, chính phòng này, hướng Nam, rất sáng.
+小阮: 房间挺干净的。有家具吗？ = Phòng khá sạch. Có nội thất không ạ?
+房东: 有床、桌子和空调，拎包就能住。 = Có giường, bàn và điều hòa, xách vali vào là ở được.
+小阮: 离地铁站远吗？ = Có xa ga tàu điện không ạ?
+房东: 走路五分钟，很方便。 = Đi bộ 5 phút, rất tiện.
+小阮: 不错，我挺满意的。 = Được đấy, cháu khá ưng.
++ 出租 ^ xuất tô = cho thuê
++ 房子 ^ phòng tử = nhà, căn nhà
++ 朝南 ^ triều nam = hướng Nam
++ 亮 ^ lượng = sáng (sủa)
++ 干净 ^ can tịnh = sạch sẽ
++ 家具 ^ gia cụ = nội thất, đồ đạc
++ 空调 ^ không điều = điều hòa
++ 满意 ^ mãn ý = hài lòng, ưng
+* 想看看 + đối tượng: muốn xem thử. || 我想看看房子。 = Tôi muốn xem nhà.
+* 挺 + tính từ + 的: khá … (khẩu ngữ). || 挺干净的。 = Khá sạch.
+* 离 + mốc + 远/近: cách … xa/gần (nhắc lại từ bài hỏi đường). || 离公司很近。 = Cách công ty rất gần.
+? "Cháu muốn xem phòng cho thuê" :: *我想看看出租的房子。 = Đúng. :: 我想看房子出租。 = Sai trật tự. :: 我要租看房子。 = Lủng củng.
+? Khen phòng khá sạch? :: *房间挺干净的。 = Đúng. :: 房间很干净了。 = 很…了 không tự nhiên. :: 房间干净挺的。 = Sai trật tự.
+! 拎包入住 (xách vali vào ở ngay) nghĩa là nhà đủ đồ, không cần sắm thêm. Đây là điểm cộng khi tìm phòng.
+## 26.2 | Bàn giá và hợp đồng | Hỏi tiền thuê, cọc và điều khoản
+~ Tiểu Nguyễn bàn với chủ nhà về giá và hợp đồng.
+小阮: 这间房租金一个月多少？ = Phòng này tiền thuê một tháng bao nhiêu ạ?
+房东: 两千五一个月，押一付三。 = 2500 một tháng, cọc một trả ba.
+小阮: 水电费怎么算？包物业费吗？ = Tiền điện nước tính sao? Có gồm phí quản lý không ạ?
+房东: 水电按用量算，物业费我来付。 = Điện nước tính theo lượng dùng, phí quản lý bác trả.
+小阮: 可以签一年的合同吗？ = Ký hợp đồng một năm được không ạ?
+房东: 可以，签一年，到期可以续。 = Được, ký một năm, hết hạn có thể gia hạn.
+小阮: 那我们什么时候签？ = Vậy khi nào mình ký ạ?
+房东: 你准备好证件，明天来签就行。 = Cháu chuẩn bị giấy tờ, mai tới ký là được.
++ 租金 ^ tô kim = tiền thuê
++ 押一付三 ^ áp nhất phó tam = cọc 1 tháng, trả trước 3 tháng
++ 水电费 ^ thủy điện phí = tiền điện nước
++ 物业费 ^ vật nghiệp phí = phí quản lý (chung cư)
++ 用量 ^ dụng lượng = lượng sử dụng
++ 签合同 ^ thiêm hợp đồng = ký hợp đồng
++ 到期 ^ đáo kỳ = hết hạn
++ 续 ^ tục = gia hạn
+* …怎么算？ / 包…吗？: hỏi cách tính và có bao gồm không. || 水电费怎么算？包网费吗？ = Điện nước tính sao? Có gồm phí mạng không?
+* 押一付三: cọc 1 trả 3 — cách nói tiền cọc và trả trước khi thuê nhà. || 押一付三，可以商量吗？ = Cọc 1 trả 3, thương lượng được không?
+* 到期 + 续/退: hết hạn thì gia hạn/trả. || 合同到期再续。 = Hết hạn hợp đồng rồi gia hạn.
+? Hỏi tiền thuê một tháng? :: *租金一个月多少？ = Đúng. :: 租金多少一个月吗？ = Thừa 吗. :: 一个月租金什么？ = Sai.
+? "Ký hợp đồng một năm được không?" :: *可以签一年的合同吗？ = Đúng. :: 可以签合同一年吗？ = Kém tự nhiên. :: 一年合同签可以吗？ = Sai trật tự.
+! Thuê nhà nên xem kỹ hợp đồng: tiền thuê, cọc, ai trả phí quản lý, điều khoản trả nhà. Giữ một bản hợp đồng và biên lai đóng tiền.
+## 26.3 | Báo hỏng và nhờ sửa | Gọi chủ nhà khi có sự cố
+~ Ở được ít hôm, Tiểu Nguyễn gọi chủ nhà báo hỏng.
+小阮: 房东您好，卫生间的水管漏水了。 = Chào bác chủ nhà, đường ống nhà vệ sinh bị rò nước ạ.
+房东: 漏得厉害吗？ = Rò nhiều không?
+小阮: 有点儿厉害，地上都是水。 = Hơi nhiều ạ, sàn toàn nước.
+房东: 我马上联系师傅过去修。 = Bác gọi thợ sang sửa ngay.
+小阮: 太好了。空调好像也不太冷。 = Tốt quá. Điều hòa hình như cũng không mát lắm.
+房东: 一起让师傅看看，今天下午行吗？ = Để thợ xem luôn, chiều nay được không?
+小阮: 行，我下午在家，谢谢您！ = Được, chiều cháu ở nhà, cảm ơn bác!
++ 卫生间 ^ vệ sinh gian = nhà vệ sinh
++ 水管 ^ thủy quản = đường ống nước
++ 漏水 ^ lậu thủy = rò nước, chảy nước
++ 厉害 ^ lệ hại = nặng, dữ (mức độ)
++ 联系 ^ liên hệ = liên hệ
++ 修 ^ tu = sửa
++ 师傅 ^ sư phụ = thợ (gọi thợ, bác tài)
++ 好像 ^ hảo tượng = hình như
+* Chủ ngữ + bộ phận + hỏng: báo sự cố. || 空调坏了。 = Điều hòa hỏng rồi. || 水管漏水了。 = Ống nước bị rò.
+* …得 + 厉害: … dữ, nặng. || 漏得厉害。 = Rò dữ lắm.
+* 让 + người + 动词: nhờ/bảo ai làm. || 让师傅来修。 = Nhờ thợ tới sửa.
+? Báo "điều hòa hỏng rồi"? :: *空调坏了。 = Đúng. :: 空调不好了。 = Mơ hồ. :: 空调有问题坏。 = Lủng củng.
+? "Ống nước rò dữ lắm" :: *水管漏得厉害。 = Đúng, cấu trúc 得 + mức độ. :: 水管很漏厉害。 = Sai. :: 水管漏厉害得。 = Sai trật tự.
+$ Gọi chủ nhà báo hỏng và hẹn sửa | Nêu sự cố rõ ràng, nhờ sửa, hẹn giờ
+> 房东: 喂，小阮，有什么事吗？ = Alô, Tiểu Nguyễn, có việc gì không?
+- * 房东您好，厨房的灯坏了，想麻烦您找人修一下。 = Chào bác, đèn bếp hỏng rồi, muốn nhờ bác gọi người sửa giúp. -> Nêu rõ chỗ hỏng và nhờ đúng cách.
+- ~ 灯坏了。 = Đèn hỏng. -> Nên nói rõ chỗ nào và nhờ sửa.
+- x 你的房子有问题！ = Nhà của bác có vấn đề! -> Quy lỗi, dễ làm căng.
+> 房东: 好，我找师傅。师傅什么时候去方便？ = Được, bác gọi thợ. Thợ sang lúc nào thì tiện?
+- * 我周末都在家，您让师傅周六上午来吧。 = Cuối tuần cháu đều ở nhà, bác bảo thợ sáng thứ Bảy tới nhé. -> Cho khung giờ cụ thể, chủ động.
+- * 您定时间就行，提前告诉我一声。 = Bác chọn giờ là được, báo cháu trước một tiếng ạ. -> Linh hoạt và lịch sự.
+- x 越快越好，现在就来。 = Càng nhanh càng tốt, tới ngay đi. -> Hối thúc quá mức, khó cho người ta.
+> 房东: 那就周六上午，修好我让他跟你结。 = Vậy sáng thứ Bảy nhé, sửa xong bác bảo họ tính với cháu.
+- * 好的，到时候我在家等，谢谢您！ = Vâng, lúc đó cháu ở nhà đợi, cảm ơn bác! -> Xác nhận và cảm ơn, gọn đẹp.
+- ~ 行，周六。 = Được, thứ Bảy. -> Được nhưng nên cảm ơn.
+- x 修理费应该你出吧？ = Phí sửa đáng ra bác trả chứ? -> Đòi hỏi ngay dễ gây khó chịu; xem hợp đồng rồi bàn.
