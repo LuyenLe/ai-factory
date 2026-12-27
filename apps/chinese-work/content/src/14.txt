@@ -1,0 +1,80 @@
+#T 14 | Viết công việc bằng máy tính | Gõ nhanh, chọn đúng chữ và soạn văn bản gọn rõ
+## 14.1 | Gõ nhanh và chọn đúng chữ | Gõ cả câu và phân biệt chữ đồng âm
+~ Bạn hỏi Lâm cách gõ nhanh và tránh chọn nhầm chữ.
+小阮: 我打字老是选错字，怎么办？ = Mình gõ hay chọn nhầm chữ, làm sao đây?
+小林: 尽量打整句，输入法会根据上下文选字。 = Cố gõ cả câu, bộ gõ sẽ chọn chữ theo ngữ cảnh.
+小阮: 原来整句比一个一个打准。 = Hóa ra gõ cả câu chính xác hơn gõ từng chữ.
+小林: 对。常用词还可以加到词库里。 = Đúng. Từ hay dùng còn có thể thêm vào kho từ.
+小阮: 那同音字呢？比如在和再。 = Thế chữ đồng âm thì sao? Ví dụ 在 và 再.
+小林: 看意思选：正在用在，又一次用再。 = Nhìn nghĩa mà chọn: đang thì dùng 在, lại lần nữa thì dùng 再.
++ 老是 ^ lão thị = cứ hay, suốt
++ 选错字 ^ tuyển thác tự = chọn nhầm chữ
++ 尽量 ^ tận lượng = cố hết sức
++ 整句 ^ chỉnh cú = cả câu
++ 上下文 ^ thượng hạ văn = ngữ cảnh
++ 词库 ^ từ khố = kho từ của bộ gõ
++ 同音字 ^ đồng âm tự = chữ đồng âm
++ 看意思 ^ khán ý tư = xem theo nghĩa
+* Gõ cả câu rồi mới chọn: bộ gõ dựa vào ngữ cảnh nên ít nhầm. || 我今天在公司。 = Hôm nay tôi ở công ty. || 我们明天再说。 = Mai chúng ta nói tiếp.
+* Vài cặp đồng âm hay nhầm khi gõ: 在 và 再, 做 và 作, 的 得 地. || 他做得很好。 = Anh ấy làm rất tốt.
+* Thêm từ hay dùng vào kho từ, như tên công ty hay thuật ngữ, để gõ một lần ra ngay. || 把公司名字加到词库。 = Thêm tên công ty vào kho từ.
+? Gõ hay bị nhầm chữ, cách nào tốt nhất? :: *Gõ cả câu để bộ gõ chọn chữ theo ngữ cảnh = Đúng. :: Gõ từng chữ thật chậm = Dễ nhầm hơn vì thiếu ngữ cảnh. :: Đoán bừa rồi gửi = Dễ sai nghĩa.
+? Trong "我们明天 zài 说", nên là chữ nào? :: *再 (lại, lần nữa) = Đúng, "mai nói tiếp". :: 在 (đang, ở) = Sai nghĩa ở đây. :: 载 = Không liên quan.
+! Trước khi gửi tin quan trọng, đọc lại một lượt để bắt lỗi chọn nhầm chữ đồng âm. Lỗi này bộ gõ không gạch chân báo như tiếng Anh.
+## 14.2 | Viết thông báo ngắn | Soạn một thông báo nội bộ đủ ý, dễ đọc
+~ Chị Lý nhờ bạn viết một thông báo nội bộ ngắn.
+李静: 帮我写个通知，明天下午两点开会。 = Giúp chị viết một thông báo, hai giờ chiều mai họp.
+小阮: 好的。标题写会议通知可以吗？ = Vâng. Tiêu đề ghi "Thông báo họp" được không?
+李静: 可以。把时间、地点、参加的人写清楚。 = Được. Ghi rõ thời gian, địa điểm, người tham gia.
+小阮: 要不要写开会的内容？ = Có cần ghi nội dung họp không?
+李静: 写一句主题就行，别太长。 = Ghi một câu chủ đề là đủ, đừng dài quá.
+小阮: 明白，我写完发群里。 = Hiểu rồi, viết xong em gửi vào nhóm.
++ 通知 ^ thông tri = thông báo
++ 标题 ^ tiêu đề = tiêu đề
++ 地点 ^ địa điểm = địa điểm
++ 参加 ^ tham gia = tham gia
++ 内容 ^ nội dung = nội dung
++ 主题 ^ chủ đề = chủ đề, tiêu đề chính
++ 群里 ^ quần lý = trong nhóm chat
++ 写清楚 ^ tả thanh sở = viết cho rõ
+* Thông báo ngắn gồm: tiêu đề, rồi thời gian và địa điểm, rồi ai tham gia, rồi một câu chủ đề. || 会议通知：明天下午两点，在三楼会议室，请项目组参加。 = Thông báo họp: 2 giờ chiều mai, tại phòng họp tầng 3, mời tổ dự án tham gia.
+* 把…写清楚: nhấn mạnh phải ghi cho rõ. || 把截止日期写清楚。 = Ghi rõ hạn chót.
+* Trên nhóm chat, viết mỗi ý một dòng cho dễ đọc trên điện thoại.
+? Một thông báo họp tốt cần có gì? :: *Thời gian, địa điểm, người tham gia và một câu chủ đề = Đúng, đủ mà gọn. :: Chỉ cần ghi 开会 = Thiếu thông tin, người đọc phải hỏi lại. :: Một đoạn văn thật dài = Khó đọc, dễ bỏ sót.
+? Nên trình bày thông báo trên nhóm chat thế nào? :: *Ngắn, mỗi ý một dòng = Đúng, dễ đọc trên điện thoại. :: Viết liền thành một đoạn dài = Khó nắm. :: Dùng thật nhiều biểu tượng cảm xúc = Không chuyên nghiệp.
+! Lưu lại một mẫu thông báo, lần sau chỉ đổi thời gian và chủ đề là xong, vừa nhanh vừa không sót mục.
+## 14.3 | Viết báo cáo và đề xuất ngắn | Soạn báo cáo tuần có bố cục, đúng trọng tâm
+~ Bạn đọc to đoạn báo cáo tuần mình vừa gõ cho chị Lý nghe.
+小阮: 本周工作总结：完成了报价单，还在跟进两个客户。 = Tổng kết công việc tuần: đã hoàn thành bảng báo giá, đang theo hai khách hàng.
+小阮: 遇到的问题是物流有点慢。 = Vấn đề gặp phải là khâu giao vận hơi chậm.
+小阮: 下周计划：跟进订单，联系新供应商。 = Kế hoạch tuần sau: theo đơn hàng, liên hệ nhà cung cấp mới.
+李静: 结构很清楚。建议加一句你需要什么支持。 = Bố cục rất rõ. Nên thêm một câu bạn cần hỗ trợ gì.
+小阮: 好，那我加一句希望协调物流。 = Vâng, em thêm câu "mong được phối hợp khâu giao vận".
+李静: 这样老板一看就知道重点。 = Thế thì sếp nhìn là biết trọng điểm ngay.
++ 总结 ^ tổng kết = tổng kết
++ 完成 ^ hoàn thành = hoàn thành
++ 跟进 ^ cân tiến = theo sát, đôn đốc
++ 遇到 ^ ngộ đáo = gặp phải
++ 计划 ^ kế hoạch = kế hoạch
++ 支持 ^ chi trì = hỗ trợ
++ 协调 ^ hiệp điều = phối hợp, điều phối
++ 结构 ^ kết cấu = bố cục, cấu trúc
+* Báo cáo tuần có ba phần: đã làm gì, vướng gì, kế hoạch và cần hỗ trợ gì. || 本周完成报价，问题是物流慢，下周联系新供应商。 = Tuần này xong báo giá, vấn đề là giao vận chậm, tuần sau liên hệ nhà cung cấp mới.
+* Mỗi mục một câu, có số liệu thì càng tốt. || 完成了百分之八十。 = Đã xong 80%.
+* Nêu "cần hỗ trợ gì" giúp sếp ra quyết định, đừng chỉ báo cáo suông. || 希望增加一个人手。 = Mong thêm một người làm cùng.
+? Báo cáo tuần nên gồm ba phần nào? :: *Đã làm, vướng mắc, kế hoạch và cần hỗ trợ = Đúng. :: Chỉ kể đã làm gì = Thiếu vấn đề và hướng đi. :: Chỉ than khó khăn = Thiếu kết quả và kế hoạch.
+? Vì sao nên ghi "cần hỗ trợ gì"? :: *Để sếp biết và ra quyết định giúp = Đúng. :: Để báo cáo dài hơn = Không phải mục đích. :: Không cần, tự lo hết = Bỏ lỡ cơ hội được giúp.
+! Giữ một mẫu báo cáo tuần cố định rồi mỗi tuần điền vào: viết nhanh, đọc nhanh và cho thấy bạn làm việc có hệ thống.
+$ Viết tin nhắn báo cáo nhanh cho sếp | Báo tiến độ gọn, rõ, đúng trọng tâm qua chat
+> 陈总: 项目进行得怎么样了？ = Dự án tiến triển thế nào rồi?
+- * 陈总您好，目前完成百分之七十，预计周五可以交。 = Chào anh Trần, hiện đã xong 70%, dự kiến thứ Sáu nộp được. -> Có số liệu và mốc thời gian, rất rõ.
+- ~ 快好了。 = Sắp xong rồi. -> Mơ hồ, sếp vẫn phải hỏi tiếp.
+- x 在做。 = Đang làm. -> Quá cụt, không có thông tin.
+> 陈总: 有什么困难吗？ = Có khó khăn gì không?
+- * 有一个：供应商回复慢，希望能帮忙催一下。 = Có một việc: nhà cung cấp trả lời chậm, mong anh giúp hối một chút. -> Nêu vấn đề kèm đề nghị cụ thể.
+- ~ 有一点小问题。 = Có chút vấn đề nhỏ. -> Chưa nói rõ là gì.
+- x 没有。 = Không có. -> Nếu thật ra có mà giấu thì sau này vỡ ra còn tệ hơn.
+> 陈总: 好，我来协调。 = Được, để tôi phối hợp.
+- * 谢谢陈总，我这边继续推进，有进展随时汇报。 = Cảm ơn anh Trần, bên em tiếp tục đẩy, có tiến triển sẽ báo ngay. -> Cảm ơn và cam kết cập nhật.
+- ~ 谢谢。 = Cảm ơn. -> Lịch sự nhưng chưa cam kết bước tiếp.
+- x 嗯。 = Ừ. -> Lạnh nhạt với cấp trên.

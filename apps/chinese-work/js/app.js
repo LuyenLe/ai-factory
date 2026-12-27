@@ -11,13 +11,19 @@ const HO = { 阮: ['Ruǎn', 'Nguyễn'], 陈: ['Chén', 'Trần'], 黎: ['Lí', 
 const RANK = [[0, '实习生', 'Thực tập sinh'], [4, '试用期员工', 'Nhân viên thử việc'], [10, '正式员工', 'Nhân viên chính thức'], [18, '组长', 'Tổ trưởng'], [27, '主管', 'Trưởng nhóm quản lý'], [37, '经理', 'Giám đốc bộ phận']];
 let index = [], topics = new Map(), dict = null;
 const topicOf = id => +id.split('.')[0];
-async function topic(n) { if (!topics.has(n)) topics.set(n, fetch(`content/t${String(n).padStart(2, '0')}.json`).then(r => r.json()).catch(e => { topics.delete(n); throw e; })); return topics.get(n); }
+// Các chủ đề nâng cao (12 trở lên) chưa có tệp âm thanh ghi sẵn; khi thiếu, app đọc bằng giọng tổng hợp của thiết bị.
+const NOAUDIO = id => topicOf(id) >= 12;
+const zhText = new Map();
+const indexZh = T => { const add = o => { if (o && o.a && o.t) zhText.set(o.a, o.t); }; for (const l of T.lessons) { (l.dialog || []).forEach(add); (l.vocab || []).forEach(add); (l.points || []).forEach(p => (p.ex || []).forEach(add)); (l.pairs || []).forEach(p => { add(p.a); add(p.b); }); if (l.play) l.play.turns.forEach(t => { add(t); (t.o || []).forEach(add); }); } };
+async function topic(n) { if (!topics.has(n)) topics.set(n, fetch(`content/t${String(n).padStart(2, '0')}.json`).then(r => r.json()).then(T => { indexZh(T); return T; }).catch(e => { topics.delete(n); throw e; })); return topics.get(n); }
 async function allVocab() {
   if (!dict) { dict = new Map(); for (const T of await Promise.all(index.map(t => topic(t.id)))) for (const l of T.lessons) for (const v of l.vocab) if (!dict.has(v.t)) dict.set(v.t, { ...v, l: l.id }); }
   return dict;
 }
 const ruby = (o, m = '') => `<span class="${m === 'none' ? 'nopy' : ''} ${m}">${o.w.map(w => w.length > 1 ? `<ruby class="w" data-w="${esc(w[0])}">${esc(w[0])}<rt>${esc(w[1])}</rt></ruby>` : `<span class="han">${esc(w[0])}</span>`).join('')}</span>`;
 const snd = (key, label = '', cls = '') => `<button type="button" class="snd ${label ? '' : 'icon'} ${cls}" data-snd="${key}" aria-label="${label || 'Nghe'}">${label}</button>`;
+// Phát âm thanh ghi sẵn; nếu bài chưa có, đọc câu bằng giọng tổng hợp của thiết bị.
+const playOr = (lid, key, r = 0) => au.play(lid, key, r || rate()).then(async ok => { if (!ok) { const t = zhText.get(key); if (t) await speakZh(t, r && r < 1 ? .6 : .9); } return ok; });
 const active = () => { const d = today(); S().days[d] = (S().days[d] || 0) + 1; };
 const order = () => index.flatMap(t => t.lessons.map(l => ({ ...l, topic: t })));
 const rate = () => S().set.rate || 1;
@@ -48,7 +54,7 @@ function lessons() { app.innerHTML = `<section class="band"><div class="in"><h1>
 /* ---------- bài học ---------- */
 async function lesson(id, step) {
   const T = await topic(topicOf(id)), L = T.lessons.find(l => l.id === id); if (!L) return home();
-  const me = ++view; curLesson = id; au.preload(id).catch(() => say('Chưa tải được âm thanh. Kiểm tra mạng rồi mở lại bài.')); allVocab();
+  const me = ++view; curLesson = id; if (!NOAUDIO(id)) au.preload(id).catch(() => say('Chưa tải được âm thanh. Kiểm tra mạng rồi mở lại bài.')); allVocab();
   const steps = L.pairs ? [['hieu', 'Hiểu'], ['noi', 'Nói theo'], ['luyen', 'Luyện']] : [['nghe', 'Nghe mẫu'], ['hieu', 'Hiểu'], ['noi', 'Nói theo'], ['luyen', 'Luyện'], ['vai', 'Đóng vai']];
   const names = steps.map(s => s[0]); let cur = names.includes(step) ? step : S().step[id]?.s && names.includes(S().step[id].s) && !S().done[id] ? S().step[id].s : names[0];
   const passed = new Set(S().step[id]?.ok || []); let score = S().done[id]?.sc ?? 100;
@@ -76,7 +82,7 @@ async function lesson(id, step) {
       box.innerHTML = tools('<button type="button" class="go" id="all">Nghe cả đoạn</button>') + `<p>${esc(L.scene)}</p>${L.dialog.map((d, i) => `<div class="dl ${d.who === '小阮' ? 'me' : ''}" data-n="${i}"><div class="av">${esc(d.who)}</div>${lineBody(d)}</div>`).join('')}
       <p class="hint" style="margin-top:14px">Nghe cả đoạn hai lần: lần đầu nhìn nghĩa, lần sau tắt nghĩa và thử đoán. Bấm vào từ để xem nghĩa.</p>${nextBtn('Đã nghe, xem cách dùng')}`;
       let run = false; const b = $('#all');
-      b.onclick = async () => { if (run) { run = false; au.stop(); return; } run = true; b.textContent = 'Dừng'; for (const [i, d] of L.dialog.entries()) { if (!run || me !== view || cur !== 'nghe') break; $$('.dl').forEach(x => x.classList.toggle('on', +x.dataset.n === i)); await au.play(id, d.a, rate()); await new Promise(r => setTimeout(r, 350)); } run = false; if (b.isConnected) { b.textContent = 'Nghe cả đoạn'; $$('.dl').forEach(x => x.classList.remove('on')); } };
+      b.onclick = async () => { if (run) { run = false; au.stop(); return; } run = true; b.textContent = 'Dừng'; for (const [i, d] of L.dialog.entries()) { if (!run || me !== view || cur !== 'nghe') break; $$('.dl').forEach(x => x.classList.toggle('on', +x.dataset.n === i)); await playOr(id, d.a); await new Promise(r => setTimeout(r, 350)); } run = false; if (b.isConnected) { b.textContent = 'Nghe cả đoạn'; $$('.dl').forEach(x => x.classList.remove('on')); } };
     }
     if (cur === 'hieu') {
       box.innerHTML = tools() + (L.text ? (id === '0.1' ? toneChart() : '') + L.text.map(t => `<p>${esc(t)}</p>`).join('') : '') + `<h2>Từ cần nhớ</h2><ul class="vocab">${L.vocab.map(v => `<li><span class="han">${ruby(v)}</span><div><p class="vi">${esc(v.vi)}</p><small>${v.hv.startsWith('(') ? '' : 'Hán Việt: ' + esc(v.hv)}${v.note ? `${v.hv.startsWith('(') ? '' : '. '}${esc(v.note.replace(/^./, c => c.toUpperCase()))}` : ''}</small></div>${snd(v.a)}</li>`).join('')}</ul>
@@ -85,7 +91,7 @@ async function lesson(id, step) {
       <div class="tip"><p>${esc(L.tip)}</p></div>${nextBtn('Sang phần nói theo')}`;
     }
     if (cur === 'noi') speak();
-    if (cur === 'luyen') { box.innerHTML = ''; runExercises(box, makeExercises(L, T), { ruby, play: (k, r) => au.play(id, k, r || rate()), done: ({ right, total }) => { score = Math.round(100 * right / total); box.innerHTML = `<h2>Đúng ngay lần đầu ${right}/${total} câu</h2><p>${score >= 80 ? 'Bạn nắm bài chắc rồi.' : score >= 50 ? 'Khá ổn. Những câu sai đã được làm lại, nên ôn từ vào ngày mai để nhớ lâu.' : 'Bài này còn mới với bạn. Nên nghe lại đoạn mẫu một lần rồi luyện lại.'}</p><div class="next"><button class="go" type="button" id="pass">${L.pairs ? 'Hoàn thành bài' : 'Sang đóng vai'}</button><button type="button" id="again">Luyện lại</button></div>`; $('#pass').onclick = pass; $('#again').onclick = draw; } }); }
+    if (cur === 'luyen') { box.innerHTML = ''; runExercises(box, makeExercises(L, T), { ruby, play: (k, r) => playOr(id, k, r), done: ({ right, total }) => { score = Math.round(100 * right / total); box.innerHTML = `<h2>Đúng ngay lần đầu ${right}/${total} câu</h2><p>${score >= 80 ? 'Bạn nắm bài chắc rồi.' : score >= 50 ? 'Khá ổn. Những câu sai đã được làm lại, nên ôn từ vào ngày mai để nhớ lâu.' : 'Bài này còn mới với bạn. Nên nghe lại đoạn mẫu một lần rồi luyện lại.'}</p><div class="next"><button class="go" type="button" id="pass">${L.pairs ? 'Hoàn thành bài' : 'Sang đóng vai'}</button><button type="button" id="again">Luyện lại</button></div>`; $('#pass').onclick = pass; $('#again').onclick = draw; } }); }
     if (cur === 'vai') L.play ? scenario() : roleplay();
     const p = $('#pass'); if (p && cur !== 'luyen') p.onclick = pass;
   }
@@ -104,9 +110,9 @@ async function lesson(id, step) {
         if (on) { on = false; b.classList.remove('live'); b.textContent = 'Ghi lại'; mine = await au.stopRec(); $('#mine').disabled = $('#cmp').disabled = false; msg.textContent = 'Đã ghi. Bấm "So liền nhau" để nghe mẫu rồi đến giọng bạn.'; return; }
         au.stop(); try { await au.startRec(); on = true; b.classList.add('live'); b.textContent = 'Đang ghi, bấm để dừng'; msg.textContent = ''; } catch (e) { noMic = true; msg.textContent = e.name === 'NotFoundError' ? 'Máy này không có micro. Bạn vẫn có thể nói to theo mẫu.' : 'Trang chưa được phép dùng micro ở đây. Nếu vừa bấm cho phép, trang sẽ tải lại; nếu không, hãy nói to theo mẫu, phần ghi âm có thể bỏ qua.'; }
       });
-      $('#mine')?.addEventListener('click', () => mine && au.playUrl(mine)); $('#cmp')?.addEventListener('click', async () => { if (await au.play(id, d.a)) await au.playUrl(mine); });
+      $('#mine')?.addEventListener('click', () => mine && au.playUrl(mine)); $('#cmp')?.addEventListener('click', async () => { if (await playOr(id, d.a)) await au.playUrl(mine); });
       $('#sr')?.addEventListener('click', () => listen(d, msg));
-      au.play(id, d.a, rate());
+      playOr(id, d.a);
     }; one();
   }
   function roleplay() {
@@ -117,11 +123,11 @@ async function lesson(id, step) {
       if (me !== view || cur !== 'vai' || !talk.isConnected) return;
       if (i >= turns.length) { add(`<div class="next"><button class="go" type="button" id="pass">Hoàn thành bài</button><button type="button" id="again">Đóng vai lại</button></div>`); if (n && ok < n) add(`<p class="hint">Nói trôi ${ok}/${n} lượt. Đóng vai lại một lần nữa sẽ thấy khác hẳn.</p>`); $('#pass').onclick = pass; $('#again').onclick = roleplay; return; }
       const d = turns[i++];
-      if (d.who !== '小阮') { add(`<div class="b"><b class="han">${esc(d.who)}</b><div class="zh-line">${ruby(d)}</div><p class="vi">${esc(d.vi)}</p></div>`); await au.play(id, d.a, rate()); return step(); }
+      if (d.who !== '小阮') { add(`<div class="b"><b class="han">${esc(d.who)}</b><div class="zh-line">${ruby(d)}</div><p class="vi">${esc(d.vi)}</p></div>`); await playOr(id, d.a); return step(); }
       n++; add(`<div class="note"><b>Đến lượt bạn:</b> ${esc(d.vi)}<div class="row" style="margin-top:8px"><button type="button" class="h">Gợi ý</button><button type="button" class="go v">Tôi nói rồi, xem mẫu</button></div><p class="hh" style="margin:8px 0 0"></p></div>`);
       const box2 = talk.lastElementChild; let k = 0; const ws = d.w.filter(w => w.length > 1);
       box2.querySelector('.h').onclick = () => { k = Math.min(ws.length, k + Math.max(1, Math.ceil(ws.length / 3))); box2.querySelector('.hh').innerHTML = ws.slice(0, k).map(w => `<ruby style="font-size:20px">${esc(w[0])}<rt style="visibility:visible">${esc(w[1])}</rt></ruby>`).join('') + (k < ws.length ? ' …' : ''); };
-      box2.querySelector('.v').onclick = () => { box2.remove(); add(`<div class="b me"><div class="zh-line">${ruby(d)}</div><p class="vi">${esc(d.vi)}</p></div>`); au.play(id, d.a, rate()); add(`<div class="row" style="justify-content:flex-end"><button type="button" data-g="0">Chưa nói được</button><button type="button" class="go" data-g="1">Tôi nói giống vậy</button></div>`); const r = talk.lastElementChild; r.querySelectorAll('button').forEach(b => b.onclick = () => { ok += +b.dataset.g; r.remove(); step(); }); };
+      box2.querySelector('.v').onclick = () => { box2.remove(); add(`<div class="b me"><div class="zh-line">${ruby(d)}</div><p class="vi">${esc(d.vi)}</p></div>`); playOr(id, d.a); add(`<div class="row" style="justify-content:flex-end"><button type="button" data-g="0">Chưa nói được</button><button type="button" class="go" data-g="1">Tôi nói giống vậy</button></div>`); const r = talk.lastElementChild; r.querySelectorAll('button').forEach(b => b.onclick = () => { ok += +b.dataset.g; r.remove(); step(); }); };
     }; step();
   }
   function scenario() {
@@ -131,11 +137,11 @@ async function lesson(id, step) {
     const step = () => {
       if (!talk.isConnected) return;
       if (i >= P.turns.length) { add(`<div class="note"><b>Xong tình huống.</b> ${miss ? `Có ${miss} lần bạn chọn câu dễ gây hiểu lầm. Xem lại lý do ở trên rồi thử lần nữa.` : 'Bạn chọn câu phù hợp ở mọi lượt.'}</div>`); add(`<div class="next"><button class="go" type="button" id="pass">Hoàn thành bài</button><button type="button" id="again">Làm lại</button><button type="button" id="self">Đóng vai theo hội thoại của bài</button></div>`); $('#pass').onclick = pass; $('#again').onclick = scenario; $('#self').onclick = roleplay; return; }
-      const t = P.turns[i]; add(`<div class="b"><b class="han">${esc(t.who)}</b><div class="zh-line">${ruby(t)}</div><p class="vi">${esc(t.vi)}</p></div>`); au.play(id, t.a, rate());
+      const t = P.turns[i]; add(`<div class="b"><b class="han">${esc(t.who)}</b><div class="zh-line">${ruby(t)}</div><p class="vi">${esc(t.vi)}</p></div>`); playOr(id, t.a);
       const ops = shuffle(t.o); add(`<div class="opts">${ops.map((o, k) => `<button type="button" data-k="${k}"><span class="zh-line">${ruby(o)}</span></button>`).join('')}</div>`); const el = talk.lastElementChild;
       el.querySelectorAll('button').forEach(b => b.onclick = () => {
         const o = ops[b.dataset.k]; if (o.g === 'x') { miss++; b.disabled = true; b.classList.add('no'); b.insertAdjacentHTML('beforeend', `<span class="hint" style="display:block">${esc(o.vi)} ${esc(o.fb)}</span>`); return; }
-        el.remove(); add(`<div class="b me"><div class="zh-line">${ruby(o)}</div><p class="vi">${esc(o.vi)}</p></div>`); if (o.a) au.play(id, o.a, rate());
+        el.remove(); add(`<div class="b me"><div class="zh-line">${ruby(o)}</div><p class="vi">${esc(o.vi)}</p></div>`); if (o.a) playOr(id, o.a);
         const best = t.o.find(x => x.g === '*'); add(`<div class="note ${o.g === '~' ? 'x' : ''}"><b>${o.g === '*' ? 'Rất tốt.' : 'Tạm được.'}</b> ${esc(o.fb)}${o.g === '~' ? `<br>Hay hơn: <span class="han">${esc(best.t)}</span> (${esc(best.vi)}) ${snd(best.a)}` : ''}</div>`);
         add(`<div class="row"><button class="go" type="button">Tiếp</button></div>`); const nx = talk.lastElementChild; nx.querySelector('button').onclick = () => { nx.remove(); i++; step(); };
       });
@@ -164,9 +170,9 @@ async function review() {
     if (!q.length) { app.innerHTML = `<section class="band"><div class="in"><h1>${total ? `Ôn xong ${n} lượt` : 'Chưa có từ nào đến hạn'}</h1><p>${Object.keys(S().srs).length ? 'Từ nhớ tốt sẽ quay lại sau vài ngày, từ quên sẽ quay lại sớm. Mai mở lại là có lượt mới.' : 'Học xong một bài, từ của bài đó sẽ tự vào đây.'}</p><div class="next"><button class="go" type="button" id="h">Về trang chính</button>${dueCards().length ? '<button type="button" id="m">Ôn tiếp</button>' : ''}</div></div></section>`; $('#h').onclick = () => location.hash = 'home'; $('#m')?.addEventListener('click', review); return; }
     const v = D.get(q[0]), c = S().srs[q[0]], back = (c.b || 0) >= 3 && Math.random() < .5; au.preload(v.l).catch(() => {});
     app.innerHTML = `<section class="band"><div class="in"><p class="hint" style="text-align:center;margin-inline:auto">Còn ${q.length} từ. Nói thành tiếng trước khi lật.</p><div class="flip">${back ? `<p>Nghe và nói nghĩa</p>${snd2(v, 'Nghe')}` : `<p class="hint" style="margin-inline:auto">Nói bằng tiếng Trung</p><p class="q" style="margin-inline:auto">${esc(v.vi)}</p>`}<div class="row"><button class="go" type="button" id="f">Lật thẻ</button></div></div></div></section>`;
-    if (back) au.play(v.l, v.a);
+    if (back) playOr(v.l, v.a);
     $('#f').onclick = () => {
-      $('.flip').innerHTML = `<div class="han">${ruby(v)}</div><p class="q" style="margin-inline:auto">${esc(v.vi)}</p><p class="hint" style="margin-inline:auto">${v.hv.startsWith('(') ? '' : 'Hán Việt: ' + esc(v.hv)}${v.note ? '. ' + esc(v.note) : ''}</p>${snd2(v, 'Nghe lại')}<div class="row"><button type="button" data-g="0">Quên</button><button type="button" data-g="1">Hơi khó</button><button type="button" class="go" data-g="2">Nhớ</button></div>`; au.play(v.l, v.a);
+      $('.flip').innerHTML = `<div class="han">${ruby(v)}</div><p class="q" style="margin-inline:auto">${esc(v.vi)}</p><p class="hint" style="margin-inline:auto">${v.hv.startsWith('(') ? '' : 'Hán Việt: ' + esc(v.hv)}${v.note ? '. ' + esc(v.note) : ''}</p>${snd2(v, 'Nghe lại')}<div class="row"><button type="button" data-g="0">Quên</button><button type="button" data-g="1">Hơi khó</button><button type="button" class="go" data-g="2">Nhớ</button></div>`; playOr(v.l, v.a);
       $$('[data-g]').forEach(b => b.onclick = () => { const w = q.shift(), g = +b.dataset.g; S().srs[w] = grade(c, g); if (!g) q.splice(Math.min(4, q.length), 0, w); n++; active(); store.save(); show(); });
     };
   }; show();
@@ -205,7 +211,7 @@ async function chat() {
     f.onsubmit = e => { e.preventDefault(); const t = inp.value.trim(); if (t) { inp.value = ''; ask(t); } }; $('#help').onclick = () => ask('', true); ask('');
   }
 }
-function speakZh(t) { try { const v = speechSynthesis.getVoices().find(v => /^zh[-_]CN/i.test(v.lang)); if (!v) return; const u = new SpeechSynthesisUtterance(t); u.voice = v; u.lang = 'zh-CN'; u.rate = .9; speechSynthesis.speak(u); } catch {} }
+function speakZh(t, rate = .9) { return new Promise(res => { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); const v = speechSynthesis.getVoices().find(v => /^zh[-_]CN/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^zh/i.test(v.lang)); if (v) u.voice = v; u.lang = 'zh-CN'; u.rate = rate; u.onend = u.onerror = () => res(); speechSynthesis.speak(u); setTimeout(res, 6000); } catch { res(); } }); }
 
 /* ---------- sổ tay ---------- */
 const SOS = ['不好意思，我没听懂。', '您能再说一遍吗？'];
@@ -235,7 +241,7 @@ async function route() {
 }
 document.addEventListener('pointerdown', au.unlock, { once: true });
 document.addEventListener('click', async e => {
-  const b = e.target.closest('[data-snd]'); if (b) { au.play(b.dataset.l || curLesson, b.dataset.snd, +b.dataset.r || rate()); return; }
+  const b = e.target.closest('[data-snd]'); if (b) { playOr(b.dataset.l || curLesson, b.dataset.snd, +b.dataset.r || 0); return; }
   const s = e.target.closest('[data-set]'); if (s) { const k = s.dataset.set, st = S().set; if (k === 'rate') st.rate = rate() < 1 ? 1 : .75; else st[k] = st[k] ? 0 : 1; st.t = Date.now(); store.save(); s.setAttribute('aria-pressed', k === 'rate' ? st.rate < 1 : !!st[k]); app.classList.toggle('nopy', !st.py); app.classList.toggle('novi', !st.vi); return; }
   const vi = e.target.closest('.novi .vi'); if (vi) { vi.classList.toggle('show'); return; }
   const w = e.target.closest('.w'); if (w && !w.closest('button')) { if (!e.target.closest('.nopy')) {} const v = (await allVocab()).get(w.dataset.w); say(v ? `<span class="han">${esc(v.t)}</span> ${esc(v.w.map(x => x[1]).join(' '))}<br>${esc(v.vi)}${v.hv.startsWith('(') ? '' : ` · Hán Việt: ${esc(v.hv)}`}` : `<span class="han">${esc(w.dataset.w)}</span> ${esc(w.querySelector('rt')?.textContent)}<br>Từ này chưa có trong danh sách từ của khóa. Xem nghĩa cả câu ở dòng dưới.`); }

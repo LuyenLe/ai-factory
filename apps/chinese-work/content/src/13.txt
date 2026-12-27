@@ -1,0 +1,81 @@
+#T 13 | Nêu ý kiến và thương lượng | Nói lên suy nghĩ, phản bác khéo và thỏa thuận điều kiện
+## 13.1 | Nêu ý kiến trong cuộc họp | Nói quan điểm rõ ràng mà vẫn khiêm tốn
+~ Trong cuộc họp nhóm, bạn nêu ý kiến của mình.
+王经理: 大家对这个方案有什么看法？ = Mọi người thấy phương án này thế nào?
+小阮: 我个人觉得方向是对的。 = Cá nhân em thấy hướng đi là đúng.
+小阮: 不过有一点我想补充。 = Nhưng có một điểm em muốn bổ sung.
+王经理: 你说。 = Em nói đi.
+小阮: 如果时间太紧，质量可能会受影响。 = Nếu thời gian quá gấp, chất lượng có thể bị ảnh hưởng.
+王经理: 有道理。那你建议呢？ = Có lý. Vậy em đề xuất gì?
+小阮: 我建议先做重点的部分。 = Em đề xuất làm phần trọng điểm trước.
++ 看法 ^ khán pháp = cách nhìn, quan điểm
++ 个人 ^ cá nhân = cá nhân
++ 补充 ^ bổ sung = bổ sung
++ 受影响 ^ thụ ảnh hưởng = bị ảnh hưởng
++ 有道理 ^ hữu đạo lý = có lý
++ 建议 ^ kiến nghị = đề xuất, kiến nghị
++ 重点 ^ trọng điểm = trọng điểm
++ 方向 ^ phương hướng = hướng đi
+* Mở đầu ý kiến cho khiêm tốn: 我个人觉得… hoặc 我有一点补充… nghe nhẹ hơn là khẳng định thẳng. || 我个人觉得可以再等等。 = Cá nhân tôi thấy có thể đợi thêm.
+* 如果…可能会…: nêu rủi ro một cách mềm mỏng. || 如果赶得太急，可能会出错。 = Nếu làm gấp quá, có thể sẽ sai sót.
+* 我建议…: đưa đề xuất rõ ràng sau khi đã nêu vấn đề. || 我建议分两步做。 = Tôi đề xuất làm hai bước.
+? Muốn nêu ý kiến mà không nghe áp đặt, nên mở đầu bằng: :: *我个人觉得… = Đúng, khiêm tốn. :: 你们都错了。 = Áp đặt, mất lòng. :: 必须听我的。 = Ra lệnh, không hợp họp nhóm.
+? Sau khi nêu lo ngại, làm gì để ý kiến có ích? :: *Đưa ra đề xuất cụ thể bằng 我建议… = Đúng, nêu vấn đề kèm giải pháp. :: Chỉ than phiền rồi thôi = Không giúp giải quyết. :: Im lặng = Ý kiến không được ghi nhận.
+! Nêu ý kiến trái chiều nên "mềm vỏ cứng ruột": lời lẽ nhẹ nhàng như 有一点、可能, nhưng nội dung rõ ràng.
+## 13.2 | Không đồng ý một cách khéo léo | Phản bác mà vẫn giữ hòa khí
+~ Đồng nghiệp đề xuất một cách làm bạn thấy chưa ổn.
+小林: 我觉得这部分交给小张做就行。 = Mình nghĩ phần này giao cho Trương làm là được.
+小阮: 这个想法不错，不过小张手上已经有两个任务了。 = Ý này hay, nhưng Trương đang có hai việc trong tay rồi.
+小林: 那你觉得呢？ = Vậy bạn thấy sao?
+小阮: 要不我们分一部分给小李？ = Hay là chia một phần cho Lý?
+小林: 也行，我去问问他。 = Cũng được, mình đi hỏi cậu ấy.
+小阮: 这样大家都不会太赶。 = Thế thì ai cũng không quá gấp.
++ 想法 ^ tưởng pháp = ý tưởng
++ 手上 ^ thủ thượng = đang làm, trong tay
++ 任务 ^ nhiệm vụ = nhiệm vụ
++ 要不 ^ yếu bất = hay là
++ 分 ^ phân = chia
++ 也行 ^ dã hành = cũng được
++ 问问 ^ vấn vấn = hỏi thử
++ 赶 ^ cản = gấp, vội
+* Công thức bất đồng khéo: khen ý trước, dùng 不过 nêu vấn đề, rồi 要不… đề xuất khác. || 这个办法可以，不过有点慢，要不试试别的？ = Cách này được, nhưng hơi chậm, hay là thử cách khác?
+* 要不…: "hay là…", đưa đề xuất thay thế rất nhẹ. || 要不改到下午？ = Hay là đổi sang buổi chiều?
+* 也行 và 也可以: đồng ý một cách thoải mái. || 这样也行。 = Thế cũng được.
+? Không đồng ý với đồng nghiệp, cách nào giữ hòa khí nhất? :: *Khen ý trước, rồi 不过… nêu vấn đề, rồi 要不… đề xuất khác = Đúng. :: 这个不行。 = Phủ nhận thẳng, dễ mất lòng. :: 你根本不懂。 = Xúc phạm.
+? "要不我们换个时间？" nghĩa là: :: *Hay là chúng ta đổi giờ? (đề xuất nhẹ) = Đúng. :: Chúng ta bắt buộc đổi giờ = Quá mạnh. :: Chúng ta không đổi giờ = Ngược nghĩa.
+! 要不 là cách biến một lời phản bác thành gợi ý để cùng bàn, rất hữu ích khi giữ hòa khí.
+## 13.3 | Thương lượng thời hạn và điều kiện | Đổi điều kiện hợp lý thay vì từ chối
+~ Sếp giao việc gấp, bạn thương lượng thời hạn.
+陈总: 这份报告明天上午能给我吗？ = Báo cáo này sáng mai đưa tôi được không?
+小阮: 明天上午有点紧，数据还没齐。 = Sáng mai hơi gấp, số liệu chưa đủ.
+陈总: 那你需要多久？ = Vậy cậu cần bao lâu?
+小阮: 如果能到下午三点，我可以做得更准。 = Nếu được đến ba giờ chiều, em có thể làm chính xác hơn.
+陈总: 行，但是不能再晚了。 = Được, nhưng không được muộn hơn nữa.
+小阮: 没问题，我三点前一定交。 = Không vấn đề, trước ba giờ em chắc chắn nộp.
++ 报告 ^ báo cáo = báo cáo
++ 有点紧 ^ hữu điểm khẩn = hơi gấp, sát quá
++ 数据 ^ số cứ = số liệu
++ 齐 ^ tề = đủ, đầy đủ
++ 多久 ^ đa cửu = bao lâu
++ 准 ^ chuẩn = chính xác
++ 一定 ^ nhất định = chắc chắn
++ 交 ^ giao = nộp
+* Thương lượng thời hạn: nêu khó khăn thật như 数据还没齐, rồi đề nghị mốc khả thi như 下午三点. Đừng chỉ nói "không kịp". || 今天做不完，明天中午可以吗？ = Hôm nay không xong, trưa mai được không?
+* 如果…我可以…: đổi thêm điều kiện lấy kết quả tốt hơn. || 如果多给一天，我可以做得更细。 = Nếu cho thêm một ngày, tôi có thể làm kỹ hơn.
+* Khi đã chốt thì cam kết rõ: 我三点前一定交。 || 我下班前发给您。 = Trước giờ tan làm tôi gửi anh.
+? Sếp đòi gấp mà bạn làm không kịp, nên nói gì? :: *Nêu lý do thật và đề nghị một mốc mới khả thi = Đúng, thương lượng có cơ sở. :: 做不了。 = "Không làm được", cụt và bị động. :: Im lặng rồi nộp muộn = Mất uy tín.
+? "如果能到下午三点，我可以做得更准" cho thấy điều gì? :: *Đổi thêm thời gian để lấy chất lượng cao hơn = Đúng, lập luận đôi bên cùng lợi. :: Từ chối làm = Không. :: Hứa rồi không giữ = Không.
+! Thương lượng tốt là cho sếp thấy bạn vẫn muốn làm tốt việc, chỉ cần điều kiện hợp lý, chứ không phải từ chối.
+$ Thương lượng khối lượng công việc | Nhận việc mới khi đang bận mà vẫn hợp tác
+> 王经理: 这个新项目也想请你负责。 = Dự án mới này cũng muốn nhờ cậu phụ trách.
+- * 谢谢您信任我。不过我手上还有两个项目，怕顾不过来。 = Cảm ơn anh tin tưởng. Nhưng em đang có hai dự án, sợ lo không xuể. -> Cảm ơn trước, nêu khó khăn thật.
+- ~ 我试试吧。 = Để em thử xem. -> Nhận mà không nói rõ tải, dễ quá sức.
+- x 我太忙了，不行。 = Em bận lắm, không được. -> Cụt, nghe như từ chối thẳng.
+> 王经理: 那你觉得怎么安排好？ = Vậy cậu thấy sắp xếp sao thì ổn?
+- * 要不等这周的项目收尾，下周一我全力做新的？ = Hay là đợi dự án tuần này xong, thứ Hai tới em dồn sức làm cái mới? -> Đề xuất mốc cụ thể, vẫn nhận việc.
+- ~ 您决定吧。 = Anh quyết định đi. -> Đẩy hết về sếp, chưa chủ động.
+- x 随便安排。 = Sắp xếp sao cũng được. -> Hờ hững, dễ bị dồn việc.
+> 王经理: 可以，那就下周一开始。 = Được, vậy thứ Hai tới bắt đầu.
+- * 好的，这周我先把需求了解一下，下周就能直接上手。 = Vâng, tuần này em tìm hiểu yêu cầu trước, tuần sau vào việc được ngay. -> Chủ động chuẩn bị, chuyên nghiệp.
+- ~ 好的。 = Vâng. -> Ổn nhưng chưa thể hiện sự chủ động.
+- x 到时候再说。 = Đến lúc đó tính. -> Thiếu cam kết.

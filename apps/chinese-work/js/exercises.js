@@ -19,12 +19,17 @@ export function makeExercises(L, topic) {
     return out.map((e, i) => ({ ...e, id: i }));
   }
   const dl = L.dialog.filter(x => han(x).length > 1);
-  for (const x of pick(dl, 3)) out.push({ k: 'choose', ask: 'Nghe rồi chọn nghĩa đúng', play: x.a, after: x, opts: four(x, [...dl, ...lines].filter(y => like(x, y) < .5), y => y.vi).map(y => ({ tx: y.vi, ok: y.vi === x.vi })) });
+  const adv = topic.id >= 12; // chủ đề nâng cao chưa có âm thanh ghi sẵn: cho đọc câu thay vì nghe
+  for (const x of pick(dl, 3)) out.push({ k: 'choose', ask: adv ? 'Đọc câu rồi chọn nghĩa đúng' : 'Nghe rồi chọn nghĩa đúng', ...(adv ? { zh: x } : { play: x.a }), after: x, opts: four(x, [...dl, ...lines].filter(y => like(x, y) < .5), y => y.vi).map(y => ({ tx: y.vi, ok: y.vi === x.vi })) });
   for (const v of pick(V, 2)) out.push({ k: 'choose', ask: `Từ nào nghĩa là "${v.vi}"?`, opts: four(v, all, x => x.t).map(x => ({ zh: x, vi: x.vi, ok: x.t === v.t })), sound: v.a, why: `${v.t} (${v.hv})${v.note ? ': ' + v.note : ''}` });
   const cz = shuffle(V).map(v => ({ v, s: lines.find(x => x.w.some(w => w[0] === v.t) && han(x).length > 2) })).filter(x => x.s).slice(0, 2);
   for (const { v, s } of cz) out.push({ k: 'choose', ask: 'Chọn từ điền vào chỗ trống', gap: { s, w: v.t }, vi: s.vi, after: s, sound: s.a, opts: four(v, V, x => x.t).map(x => ({ zh: x, vi: x.vi, ok: x.t === v.t })) });
   for (const x of pick(lines.filter(x => han(x).length >= 3 && han(x).length <= 8), 2)) out.push({ k: 'build', ask: 'Xếp thành câu', vi: x.vi, after: x, sound: x.a, ans: han(x).map(w => w[0]), tiles: shuffle(han(x)) });
   for (const v of pick(V.filter(v => v.w.every(w => w.length > 1)), 1)) out.push({ k: 'type', ask: 'Gõ pinyin của từ này, không cần dấu', zh: v, vi: v.vi, sound: v.a, ans: plain(v.w.map(w => w[1]).join('')) });
+  if (topic.id >= 12) {
+    const wl = L.dialog.filter(x => han(x).length >= 3 && han(x).length <= 9);
+    for (const x of pick(wl, 2)) out.push({ k: 'write', ask: 'Gõ pinyin cả câu (không cần dấu), dựa vào nghĩa tiếng Việt', vi: x.vi, after: x, sound: x.a, ans: plain(x.w.map(w => w[1] || '').join('')) });
+  }
   for (const q of L.quiz) out.push({ k: 'choose', quiz: 1, ask: q.q, opts: shuffle(q.o).map(o => ({ tx: o.x, fb: o.fb, ok: !!o.ok, a: o.a })) });
   return out.map((e, i) => ({ ...e, id: i }));
 }
@@ -81,6 +86,11 @@ export function runExercises(root, list, ctx) {   // ctx: {ruby, play, done}
       work.innerHTML = `<form><label for="py-in">Pinyin</label><input id="py-in" autocomplete="off" autocapitalize="off" spellcheck="false" lang="zh-Latn"><button class="go">Kiểm tra</button></form>`;
       const inp = work.querySelector('input');
       work.querySelector('form').onsubmit = ev => { ev.preventDefault(); const v = plain(inp.value); if (!v) return; inp.disabled = true; work.querySelector('.go').remove(); const ok = v === e.ans; finish(ok, `<p>${esc(e.zh.t)} là <b>${esc(e.zh.w.map(w => w[1]).join(' '))}</b>${ok ? '' : `, gõ "${esc(e.ans)}"`}${/v/.test(e.ans) ? '. Chữ ü gõ bằng v' : ''}</p>`); };
+    }
+    if (e.k === 'write') {
+      work.innerHTML = `<form><label for="py-in">Pinyin cả câu</label><textarea id="py-in" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" lang="zh-Latn"></textarea><button class="go">Kiểm tra</button></form>`;
+      const inp = work.querySelector('textarea');
+      work.querySelector('form').onsubmit = ev => { ev.preventDefault(); const v = plain(inp.value); if (!v) return; inp.disabled = true; work.querySelector('.go').remove(); const ok = v === e.ans; finish(ok, ok ? '' : `<p>Gõ liền: <b>${esc(e.after.w.map(w => w[1] || '').filter(Boolean).join(' '))}</b></p>`); };
     }
   };
   show();

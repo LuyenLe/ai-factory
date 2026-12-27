@@ -1,0 +1,84 @@
+#T 12 | Nói chuyện trôi chảy | Nối câu, phản hồi và giữ cho câu chuyện liền mạch
+## 12.1 | Kể lại một việc cho liền mạch | Dùng từ nối để kể theo trình tự
+~ Giờ nghỉ trưa, bạn kể cho Lâm nghe chuyện sáng nay.
+小林: 你今天早上怎么来晚了？ = Sáng nay sao bạn đến muộn thế?
+小阮: 别提了。我先是坐错了地铁。 = Đừng nhắc nữa. Đầu tiên mình đi nhầm tàu điện ngầm.
+小林: 然后呢？ = Rồi sao nữa?
+小阮: 然后我下车换线，结果又赶上早高峰。 = Sau đó mình xuống đổi tuyến, kết quả lại gặp đúng giờ cao điểm.
+小阮: 其实我六点半就出门了，没想到还是迟到。 = Thật ra mình ra khỏi nhà từ sáu rưỡi, không ngờ vẫn muộn.
+小林: 那你下次早点儿走。 = Vậy lần sau đi sớm hơn chút.
+小阮: 是啊，以后我提前半个小时。 = Đúng vậy, sau này mình đi sớm nửa tiếng.
++ 别提了 ^ biệt đề liễu = đừng nhắc nữa
++ 先是 ^ tiên thị = đầu tiên là
++ 然后 ^ nhiên hậu = sau đó
++ 结果 ^ kết quả = kết quả là, rốt cuộc
++ 其实 ^ kỳ thực = thật ra
++ 没想到 ^ một tưởng đáo = không ngờ
++ 提前 ^ đề tiền = sớm hơn, làm trước
++ 早高峰 ^ tảo cao phong = giờ cao điểm buổi sáng
+* Chuỗi từ nối kể việc: 先是…然后…结果… giúp kể theo trình tự, nghe liền mạch. || 我先打电话，然后发邮件，结果还是没联系上。 = Mình gọi điện trước, rồi gửi email, cuối cùng vẫn không liên lạc được.
+* 其实: "thật ra", dùng khi nói ra điều ngược với cái người nghe đang tưởng. || 其实这件事不难。 = Thật ra việc này không khó.
+* 没想到: "không ngờ", đặt trước điều bất ngờ. || 没想到他来得这么早。 = Không ngờ anh ấy đến sớm thế.
+? Muốn kể các việc theo đúng thứ tự đã xảy ra, dùng cụm nào? :: *先是…然后…结果… = Đúng, bộ từ nối kể trình tự. :: 因为…所以… = Dùng cho nguyên nhân và kết quả, không phải trình tự. :: 虽然…但是… = Dùng cho ý nhượng bộ.
+? "其实" dùng khi nào? :: *Khi nói ra điều ngược với cái người nghe đang tưởng = Đúng. :: Khi đồng ý hoàn toàn = Lúc đó không cần 其实. :: Khi hỏi đường = Không liên quan.
+! Trong lúc nghe người khác kể, người Trung hay đệm 嗯、然后呢？、后来呢？ để tỏ ra đang nghe. Thỉnh thoảng đệm một câu giúp hội thoại trôi hơn.
+## 12.2 | Phản hồi và giữ mạch chuyện | Đáp lời tự nhiên để người kể biết bạn đang nghe
+~ Lâm kể chuyện, bạn tập cách phản hồi tự nhiên.
+小林: 昨天我在食堂碰到新来的经理了。 = Hôm qua mình gặp giám đốc mới ở căng tin.
+小阮: 是吗？他是个什么样的人？ = Thế à? Ông ấy là người thế nào?
+小林: 挺和气的，还主动跟我打招呼。 = Khá hòa nhã, còn chủ động chào mình.
+小阮: 难怪大家都说他好相处。 = Thảo nào ai cũng bảo ông ấy dễ gần.
+小林: 对啊，不像之前那位那么严。 = Đúng thế, không nghiêm như vị trước.
+小阮: 真的假的？之前那位很严吗？ = Thật á? Vị trước nghiêm lắm à?
+小林: 那可不。 = Còn phải nói.
++ 是吗 ^ thị ma = thế à
++ 和气 ^ hòa khí = hòa nhã, dễ chịu
++ 主动 ^ chủ động = chủ động
++ 难怪 ^ nan quái = thảo nào, hóa ra vì thế
++ 相处 ^ tương xử = ở chung, đối xử với nhau
++ 真的假的 ^ chân đích giả đích = thật hay đùa
++ 严 ^ nghiêm = nghiêm khắc
++ 那可不 ^ na khả bất = còn phải nói, đúng quá đi
+* Câu đệm tỏ ý đang nghe: 是吗？真的假的？难怪！ giúp người kể biết bạn đang theo dõi. || 难怪他今天这么高兴。 = Thảo nào hôm nay anh ấy vui thế.
+* 挺…的: "khá…", nói mức độ vừa phải, rất hay dùng khi trò chuyện. || 这家店挺不错的。 = Quán này khá ổn đấy.
+* 不像…那么…: "không… như…". || 今天不像昨天那么冷。 = Hôm nay không lạnh như hôm qua.
+? Người ta vừa kể một tin bất ngờ. Phản hồi tự nhiên nhất? :: *真的假的？ = Đúng, tỏ ngạc nhiên một cách thân mật. :: 我不在乎。 = "Tôi không quan tâm", lạnh nhạt. :: Im lặng không đáp = Khiến người kể tưởng bạn không nghe.
+? "难怪" nghĩa là gì? :: *Thảo nào, hóa ra vì thế = Đúng. :: Rất khó = Không phải. :: Trách móc = Không phải.
+! 挺…的 nghe thân thiện hơn 很…. Khi trò chuyện hằng ngày, nói 挺好的、挺忙的 rất tự nhiên.
+## 12.3 | Chuyện phiếm với đồng nghiệp | Bắt chuyện và giữ cho câu chuyện không tắt
+~ Đợi thang máy, bạn bắt chuyện với đồng nghiệp.
+小林: 周末过得怎么样？ = Cuối tuần thế nào?
+小阮: 还行，在家休息了两天。你呢？ = Cũng được, ở nhà nghỉ hai ngày. Còn bạn?
+小林: 我去爬山了，累是累，不过挺开心的。 = Mình đi leo núi, mệt thì mệt, nhưng khá vui.
+小阮: 听起来不错。天气怎么样？ = Nghe hay đấy. Thời tiết thế nào?
+小林: 上午有点儿热，后来下午凉快多了。 = Sáng hơi nóng, chiều sau đó mát hơn nhiều.
+小阮: 改天带我一起去呗。 = Hôm nào dẫn mình đi cùng với.
+小林: 没问题，下次约你。 = Không vấn đề, lần tới rủ bạn.
++ 周末 ^ chu mạt = cuối tuần
++ 还行 ^ hoàn hành = cũng được, tạm ổn
++ 爬山 ^ ba sơn = leo núi
++ 累是累 ^ lũy thị lũy = mệt thì mệt
++ 不过 ^ bất quá = nhưng
++ 听起来 ^ thính khởi lai = nghe có vẻ
++ 凉快 ^ lương khoái = mát mẻ
++ 改天 ^ cải thiên = hôm khác
++ 约 ^ ước = hẹn, rủ
+* X 是 X，不过…: ý nhượng bộ nhẹ "… thì …, nhưng". || 贵是贵，不过质量好。 = Đắt thì đắt, nhưng chất lượng tốt.
+* …呗 và 改天…: cách rủ nhẹ nhàng. || 一起吃午饭呗。 = Ăn trưa cùng nhau đi.
+* Chủ đề chuyện phiếm an toàn: thời tiết, cuối tuần, đồ ăn, thể thao. Tránh hỏi lương, tuổi, cân nặng của người khác.
+? Đồng nghiệp hỏi "周末过得怎么样？". Trả lời tự nhiên nhất? :: *还行，在家休息了。你呢？ = Đúng, trả lời rồi hỏi lại. :: 关你什么事。 = "Liên quan gì đến bạn", rất thô. :: 不告诉你。 = Trẻ con, không hợp.
+? Muốn nói "đắt thì đắt nhưng tốt": :: *贵是贵，不过质量好。 = Đúng. :: 因为贵所以好。 = Sai nghĩa. :: 贵，不好。 = Nghĩa khác hẳn.
+! Hỏi lại "你呢？" sau khi trả lời giúp câu chuyện không bị cụt. Thói quen nhỏ này làm bạn nghe rất tự nhiên.
+$ Chuyện phiếm chờ thang máy | Bắt chuyện và giữ mạch một đoạn ngắn
+> 小林: 今天天气真好啊。 = Hôm nay thời tiết đẹp thật.
+- * 是啊，这几天凉快多了。你周末有安排吗？ = Ừ, mấy hôm nay mát hơn nhiều. Cuối tuần bạn có kế hoạch gì không? -> Phản hồi rồi mở một câu hỏi, rất trôi.
+- ~ 对。 = Đúng. -> Đúng nhưng cụt, nên nói thêm một câu.
+- x 嗯。 = Ừ. -> Quá cụt, câu chuyện dễ tắt.
+> 小林: 还没想好，可能在家吧。你呢？ = Chưa nghĩ ra, chắc ở nhà. Còn bạn?
+- * 我打算去看个电影，你要不要一起？ = Mình định đi xem phim, bạn có muốn đi cùng không? -> Rủ khéo, giữ mạch chuyện.
+- ~ 我去看电影。 = Mình đi xem phim. -> Ổn, nhưng chưa mời.
+- x 不知道。 = Không biết. -> Làm câu chuyện tắt ngang.
+> 小林: 好啊，看什么电影？ = Được đó, xem phim gì?
+- * 最近有部新片挺火的，到时候发链接给你。 = Dạo này có phim mới khá hot, hôm đó mình gửi link cho bạn. -> Cụ thể, lại có bước tiếp theo.
+- ~ 还没定。 = Chưa quyết. -> Được, nhưng nên hẹn tiếp.
+- x 随便。 = Tùy. -> Nghe hờ hững.
