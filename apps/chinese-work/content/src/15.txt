@@ -1,0 +1,88 @@
+#T 15 | Gia đình và bản thân | Giới thiệu gia đình, tuổi tác và thói quen hằng ngày | HSK 1
+## 15.1 | Giới thiệu gia đình | Nói về các thành viên trong nhà
+~ Giờ nghỉ trưa, Tiểu Nguyễn và chị Lý nói chuyện về gia đình.
+李静: 小阮，你家有几口人？ = Tiểu Nguyễn, nhà em có mấy người?
+小阮: 我家有五口人：爸爸、妈妈、一个哥哥、一个妹妹和我。 = Nhà em có năm người: bố, mẹ, một anh trai, một em gái và em.
+李静: 你哥哥做什么工作？ = Anh trai em làm nghề gì?
+小阮: 他是老师，在河内工作。 = Anh ấy là giáo viên, làm việc ở Hà Nội.
+李静: 你妹妹呢？ = Còn em gái em?
+小阮: 她还是学生，今年上大学。 = Em ấy vẫn còn là học sinh, năm nay vào đại học.
+李静: 你们一家人感情真好。 = Cả nhà em tình cảm thật tốt.
+小阮: 是啊，我很想他们。 = Vâng ạ, em rất nhớ họ.
++ 家 ^ gia = nhà, gia đình
++ 口 ^ khẩu = người (lượng từ đếm người trong nhà)
++ 爸爸 ^ ba ba = bố
++ 妈妈 ^ ma ma = mẹ
++ 哥哥 ^ ca ca = anh trai
++ 妹妹 ^ muội muội = em gái
++ 学生 ^ học sinh = học sinh, sinh viên
++ 大学 ^ đại học = đại học
++ 感情 ^ cảm tình = tình cảm
++ 想 ^ tưởng = nhớ (ai đó) ; cũng nghĩa là "muốn, nghĩ"
+* Hỏi số người trong nhà dùng 口 làm lượng từ, không dùng 个. || 你家有几口人？ = Nhà bạn có mấy người?
+* Hỏi nghề: 做什么工作 hoặc 是 + nghề. || 你爸爸做什么工作？ = Bố bạn làm nghề gì?
+* 还是 + danh từ: vẫn còn là. || 她还是学生。 = Cô ấy vẫn còn là học sinh.
+? Muốn hỏi nhà bạn có bao nhiêu người, bạn nói? :: *你家有几口人？ = Đúng. Thành viên gia đình dùng lượng từ 口. :: 你家有几个人？ = Hiểu được nhưng với người trong nhà quen dùng 口. :: 你家多少人？ = Thiếu lượng từ, chưa tự nhiên.
+? "Anh ấy là giáo viên" nói sao? :: *他是老师。 = Đúng. 是 + nghề nghiệp. :: 他做老师。 = Không nói 做 kiểu này; dùng 是 hoặc 当. :: 他老师。 = Thiếu 是.
+! 哥哥 anh trai, 弟弟 em trai, 姐姐 chị gái, 妹妹 em gái. Tiếng Trung phân biệt rõ anh/em và lớn/nhỏ, khác tiếng Việt hay gộp chung.
+## 15.2 | Tuổi tác | Hỏi và nói tuổi cho đúng phép
+~ Chị Lý hỏi thăm tuổi của Tiểu Nguyễn và gia đình.
+李静: 你今年多大？ = Năm nay em bao nhiêu tuổi?
+小阮: 我今年二十五岁。你呢，李姐？ = Năm nay em 25 tuổi. Còn chị, chị Lý?
+李静: 我三十二了。你爸爸妈妈多大年纪？ = Chị 32 rồi. Bố mẹ em bao nhiêu tuổi?
+小阮: 我爸爸五十八，妈妈五十五。 = Bố em 58, mẹ em 55.
+李静: 他们身体好吗？ = Sức khỏe ông bà tốt không?
+小阮: 挺好的，谢谢关心。 = Khỏe lắm ạ, cảm ơn chị quan tâm.
+李静: 那就好。 = Vậy thì tốt rồi.
++ 多大 ^ đa đại = bao nhiêu tuổi (hỏi người ngang hàng)
++ 岁 ^ tuế = tuổi
++ 年纪 ^ niên kỷ = tuổi tác ; 多大年纪 hỏi người lớn tuổi
++ 身体 ^ thân thể = sức khỏe, cơ thể
++ 关心 ^ quan tâm = quan tâm
++ 挺 ^ đĩnh = khá, rất (khẩu ngữ)
++ 今年 ^ kim niên = năm nay
++ 那就好 ^ na tựu hảo = vậy thì tốt rồi
+* Hỏi tuổi theo đối tượng: trẻ con 你几岁？; người ngang hàng 你多大？; người cao tuổi 您多大年纪？ || 您多大年纪了？ = Ông/bà bao nhiêu tuổi ạ?
+* 了 cuối câu báo tình hình đã đổi, kể cả tuổi. || 我三十二了。 = Tôi 32 rồi.
+* 挺…的: khá, rất (nói nhẹ). || 挺好的。 = Khá tốt.
+? Hỏi tuổi một cụ già cho lịch sự? :: *您多大年纪？ = Đúng, lịch sự với người cao tuổi. :: 你几岁？ = Chỉ dùng hỏi trẻ con. :: 你多少岁？ = Hiểu được nhưng quen dùng 多大/多大年纪 hơn.
+? "Tôi 25 tuổi" nói thế nào? :: *我二十五岁。 = Đúng. :: 我是二十五岁。 = Thừa 是; nói tuổi không cần 是. :: 我有二十五岁。 = Sai; tuổi không dùng 有.
+! Trong công sở, hỏi tuổi người mới quen (nhất là nữ) có thể tế nhị; nếu không cần thì nên tránh.
+## 15.3 | Một ngày của tôi | Kể thói quen hằng ngày
+~ Đầu giờ chiều, Tiểu Nguyễn và Lâm tán gẫu về lịch sinh hoạt.
+小林: 小阮，你每天几点起床？ = Tiểu Nguyễn, mỗi ngày cậu mấy giờ dậy?
+小阮: 我六点半起床，七点半上班。 = Mình 6 rưỡi dậy, 7 rưỡi đi làm.
+小林: 这么早！中午休息吗？ = Sớm thế! Trưa có nghỉ không?
+小阮: 休息一个小时，我常常吃完饭睡一会儿。 = Nghỉ một tiếng, mình hay ăn xong ngủ một lát.
+小林: 晚上呢？ = Buổi tối thì sao?
+小阮: 晚上我学中文，十一点睡觉。 = Tối mình học tiếng Trung, 11 giờ đi ngủ.
+小林: 你真用功。 = Cậu chăm thật.
+小阮: 哪里，习惯了就好。 = Đâu có, quen rồi thì ổn.
++ 每天 ^ mỗi thiên = mỗi ngày
++ 起床 ^ khởi sàng = dậy, ngủ dậy
++ 上班 ^ thượng ban = đi làm ; tan làm là 下班
++ 休息 ^ hưu tức = nghỉ ngơi
++ 常常 ^ thường thường = thường, hay
++ 睡觉 ^ thụy giác = đi ngủ
++ 晚上 ^ vãn thượng = buổi tối
++ 用功 ^ dụng công = chăm chỉ (học)
++ 习惯 ^ tập quán = thói quen; quen
+* 几点 + động từ: hỏi mấy giờ làm gì. || 你几点下班？ = Mấy giờ bạn tan làm?
+* 常常 / 经常: thường xuyên. || 我常常加班。 = Tôi thường tăng ca.
+* Động từ + 一会儿: làm một lát. || 休息一会儿。 = Nghỉ một lát.
+? "Mỗi ngày tôi 7 giờ đi làm" nói sao? :: *我每天七点上班。 = Đúng. Thời gian đứng trước động từ. :: 我上班每天七点。 = Sai trật tự; thời gian phải đứng trước. :: 我七点上班每天。 = Sai trật tự.
+? Muốn nói "ngủ một lát"? :: *睡一会儿 = Đúng, 一会儿 chỉ khoảng thời gian ngắn. :: 睡一点儿 = 一点儿 chỉ lượng/mức, không chỉ thời gian. :: 睡一下子 = Không tự nhiên bằng 一会儿.
+! Người Trung hay chào nhau bằng câu hỏi thói quen như 吃了吗？、起这么早？ — đó là cách bắt chuyện, không phải tò mò.
+$ Kể về một ngày của bạn | Nói thói quen hằng ngày bằng câu đơn giản
+> 李静: 你周末一般做什么？ = Cuối tuần em thường làm gì?
+- * 我常常在家休息，有时候和朋友出去。 = Em hay ở nhà nghỉ, thỉnh thoảng đi chơi với bạn. -> Đủ ý, dùng 常常 và 有时候 rất tự nhiên.
+- ~ 我睡觉。 = Em ngủ. -> Đúng nhưng cụt; thêm chi tiết sẽ tự nhiên hơn.
+- x 我不知道。 = Em không biết. -> Nên nói được vài câu về thói quen của mình.
+> 李静: 你每天几点睡觉？ = Mỗi ngày em mấy giờ ngủ?
+- * 我一般十一点睡，有点儿晚。 = Em thường 11 giờ ngủ, hơi muộn. -> Tự nhiên, có tự đánh giá "hơi muộn".
+- ~ 十一点。 = 11 giờ. -> Trả lời được nhưng nên thành câu.
+- x 我睡觉很多。 = Em ngủ rất nhiều. -> Lạc câu hỏi; câu hỏi là mấy giờ.
+> 李静: 晚上学中文累不累？ = Tối học tiếng Trung có mệt không?
+- * 有点儿累，但是我很喜欢，所以坚持。 = Hơi mệt, nhưng em thích nên vẫn kiên trì. -> Dùng 但是/所以 nối câu, rất tốt.
+- * 还好，习惯就不累了。 = Cũng ổn, quen rồi thì không mệt. -> Ngắn gọn, tự nhiên.
+- x 累。 = Mệt. -> Quá cộc, nên nói thêm.

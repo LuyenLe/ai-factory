@@ -46,7 +46,7 @@ function home() {
   <section class="band"><div class="in"><h2>Lộ trình</h2><p>Mới bắt đầu thì học lần lượt. Đã biết một ít thì vào thẳng chủ đề bạn cần, bài nào cũng mở sẵn.</p>${list(true)}</div></section>`;
 }
 function list() {
-  return index.map(t => `<div class="topic"><div><h2>${esc(t.name)}</h2><p class="hint">${esc(t.desc)}</p></div><div class="bai">${t.lessons.map(l => { const d = S().done[l.id]; return `<a class="${d ? 'done' : ''}" href="#l-${l.id.replace('.', '-')}"><span class="tick">${d ? '✓' : ''}</span><span><b>${esc(l.name)}</b><small>${esc(l.goal)}</small></span><span class="pct">${d ? d.sc + '%' : ''}</span></a>`; }).join('')}</div></div>`).join('');
+  return index.map(t => `<div class="topic"><div><h2>${esc(t.name)}${t.level ? ` <span class="lv">${esc(t.level)}</span>` : ''}</h2><p class="hint">${esc(t.desc)}</p></div><div class="bai">${t.lessons.map(l => { const d = S().done[l.id]; return `<a class="${d ? 'done' : ''}" href="#l-${l.id.replace('.', '-')}"><span class="tick">${d ? '✓' : ''}</span><span><b>${esc(l.name)}</b><small>${esc(l.goal)}</small></span><span class="pct">${d ? d.sc + '%' : ''}</span></a>`; }).join('')}</div></div>`).join('');
 }
 function lessons() { app.innerHTML = `<section class="band"><div class="in"><h1>Bài học</h1><p>Mỗi bài khoảng 15–20 phút: nghe mẫu, hiểu, nói theo, luyện, rồi đóng vai.</p>${list()}</div></section>`; }
 

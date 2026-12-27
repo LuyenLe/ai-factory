@@ -1,0 +1,83 @@
+#T 18 | Mua sắm | Hỏi giá, mặc cả và đổi trả hàng | HSK 2
+## 18.1 | Bao nhiêu tiền | Hỏi giá và trả tiền
+~ Tiểu Nguyễn mua trái cây ở cửa hàng.
+小阮: 你好，这个苹果多少钱一斤？ = Chào, táo này bao nhiêu tiền một cân?
+店员: 八块钱一斤。 = 8 tệ một cân.
+小阮: 我要两斤。再要一瓶水。 = Lấy hai cân. Thêm một chai nước.
+店员: 一共十八块。 = Tổng cộng 18 tệ.
+小阮: 可以用手机付吗？ = Trả bằng điện thoại được không?
+店员: 可以，扫这里。 = Được, quét ở đây.
+小阮: 好，谢谢。 = Vâng, cảm ơn.
++ 多少钱 ^ đa thiểu tiền = bao nhiêu tiền
++ 斤 ^ cân = cân (500 gam)
++ 块 ^ khối = tệ (khẩu ngữ của 元)
++ 瓶 ^ bình = chai
++ 一共 ^ nhất cộng = tổng cộng
++ 用 ^ dụng = dùng
++ 手机 ^ thủ cơ = điện thoại
++ 苹果 ^ bình quả = táo
+* 多少钱: hỏi giá, thêm đơn vị ở sau: … 多少钱一斤/一个/一瓶. || 这个多少钱？ = Cái này bao nhiêu tiền?
+* Đơn vị tiền: 块(元) - 毛(角) - 分. || 十八块五毛 = 18 tệ 5 hào.
+* 要 / 买: 我要两斤 (tôi lấy hai cân); 我买这个 (tôi mua cái này).
+? Hỏi giá một cái áo? :: *这件衣服多少钱？ = Đúng; áo dùng lượng từ 件. :: 这个衣服几钱？ = 几钱 không tự nhiên; dùng 多少钱. :: 衣服钱多少？ = Sai trật tự.
+? "Lấy hai cân" nói sao? :: *要两斤 = Đúng; số 2 trước lượng từ dùng 两. :: 要二斤 = Ít dùng; quen nói 两斤. :: 要两个斤 = Thừa 个.
+! Ở Trung Quốc trả tiền bằng quét mã (微信、支付宝) rất phổ biến. Không có thì hỏi 可以付现金吗？ = Trả tiền mặt được không?
+## 18.2 | Mặc cả | Xin bớt giá cho khéo
+~ Tiểu Nguyễn xem một chiếc áo ở chợ.
+小阮: 老板，这件衣服怎么卖？ = Ông chủ, áo này bán thế nào?
+店员: 两百块，质量很好。 = 200 tệ, chất lượng tốt lắm.
+小阮: 有点儿贵，能便宜点儿吗？ = Hơi đắt, bớt chút được không?
+店员: 你要的话，一百八给你。 = Nếu anh lấy, 180 cho anh.
+小阮: 一百五怎么样？我是老顾客。 = 150 được không? Tôi là khách quen.
+店员: 好吧，就当交个朋友，一百六。 = Thôi được, coi như làm quen, 160.
+小阮: 成交！ = Chốt!
++ 老板 ^ lão bản = ông chủ, bà chủ
++ 怎么卖 ^ chẩm ma mại = bán thế nào (hỏi giá)
++ 质量 ^ chất lượng = chất lượng
++ 贵 ^ quý = đắt
++ 便宜 ^ tiện nghi = rẻ
++ 老顾客 ^ lão cố khách = khách quen
++ 交朋友 ^ giao bằng hữu = kết bạn, làm quen
++ 成交 ^ thành giao = chốt (mua bán xong)
+* 能 … 吗？: xin phép hoặc hỏi khả năng. || 能便宜点儿吗？ = Bớt chút được không?
+* Tính từ + 点儿: hơn một chút. || 快点儿 = nhanh hơn chút. || 便宜点儿 = rẻ hơn chút.
+* … 的话: nếu (đặt cuối mệnh đề điều kiện). || 不行的话，我再看看。 = Nếu không được, tôi xem thêm.
+? Xin bớt giá cho lịch sự? :: *能便宜点儿吗？ = Đúng. :: 便宜！ = Ra lệnh, bất lịch sự. :: 太贵，不买！ = Cắt luôn, mất cơ hội mặc cả.
+? "Nếu anh lấy thì 180" nói sao? :: *你要的话，一百八。 = Đúng; 的话 chỉ điều kiện. :: 你要吗，一百八。 = 吗 là câu hỏi, không chỉ điều kiện. :: 你要一百八。 = Thiếu 的话/就, chưa rõ là điều kiện.
+! Mặc cả chỉ hợp ở chợ, quán nhỏ. Siêu thị và cửa hàng lớn niêm yết giá (明码标价) thì không mặc cả.
+## 18.3 | Đổi và trả hàng | Nêu vấn đề và hỏi đổi trả
+~ Tiểu Nguyễn mang một đôi giày đi đổi.
+小阮: 你好，这双鞋太小了，能换大一号的吗？ = Chào, đôi giày này nhỏ quá, đổi lớn hơn một cỡ được không?
+店员: 可以，您要多大的？ = Được, anh cần cỡ bao nhiêu?
+小阮: 我穿四十二码。 = Tôi đi cỡ 42.
+店员: 稍等，我拿给您试试。 = Đợi chút, tôi lấy cho anh thử.
+小阮: 这双正合适。可以退那双吗？ = Đôi này vừa luôn. Trả lại đôi kia được không?
+店员: 带小票的话可以退。 = Có hóa đơn thì trả được.
+小阮: 小票在这儿。 = Hóa đơn đây ạ.
+店员: 好的，给您办。 = Vâng, tôi làm cho anh.
++ 双 ^ song = đôi
++ 鞋 ^ hài = giày
++ 换 ^ hoán = đổi
++ 号 ^ hào = cỡ, số ; 码 cũng là cỡ (giày, áo)
++ 穿 ^ xuyên = mặc, đi (quần áo, giày)
++ 合适 ^ hợp thích = vừa, hợp
++ 退 ^ thoái = trả lại
++ 小票 ^ tiểu phiếu = hóa đơn (nhỏ)
+* 太 … 了: quá. || 太贵了 = đắt quá. || 太小了 = nhỏ quá.
+* 大/小 + 一号: lớn/nhỏ hơn một cỡ. || 小一号 = nhỏ hơn một cỡ.
+* 穿 (quần áo, giày) khác 戴 (mũ, kính, đồng hồ). || 戴帽子 = đội mũ.
+? "Đôi giày nhỏ quá" nói sao? :: *这双鞋太小了。 = Đúng; giày dùng 双. :: 这个鞋太小了。 = Sai lượng từ. :: 这双鞋很小了。 = 很…了 không tự nhiên bằng 太…了.
+? Muốn đổi cỡ lớn hơn? :: *能换大一号的吗？ = Đúng. :: 能换大的号吗？ = Không tự nhiên. :: 我要大。 = Cộc, thiếu ngữ cảnh.
+$ Đổi hàng ở cửa hàng | Nêu vấn đề, hỏi đổi hoặc trả cho lịch sự
+> 店员: 您好，有什么可以帮您？ = Xin chào, cần em giúp gì ạ?
+- * 你好，我上周买的这件衣服大了，想换小一号的。 = Chào, áo tuần trước mình mua bị rộng, muốn đổi nhỏ hơn một cỡ. -> Nêu rõ việc và yêu cầu, lịch sự.
+- ~ 换衣服。 = Đổi áo. -> Quá cụt, nên nói rõ lý do.
+- x 你们的衣服有问题。 = Đồ bên bạn có vấn đề. -> Quy lỗi ngay dễ làm căng thẳng.
+> 店员: 可以，请问有小票吗？ = Được, anh/chị có hóa đơn không ạ?
+- * 有，在这儿，还在七天之内。 = Có, đây ạ, vẫn trong vòng 7 ngày. -> Đưa hóa đơn và nêu còn hạn đổi.
+- ~ 小票我找找。 = Hóa đơn để mình tìm. -> Được, nhưng nên chuẩn bị trước.
+- x 买东西还要小票？ = Mua đồ còn cần hóa đơn à? -> Đổi trả thường cần hóa đơn, phản ứng vậy không hợp.
+> 店员: 换好了，还有别的需要吗？ = Đổi xong rồi, cần gì nữa không ạ?
+- * 没有了，谢谢你，麻烦了。 = Hết rồi, cảm ơn bạn, làm phiền nhé. -> Cảm ơn và kết thúc lịch sự.
+- ~ 没了。 = Hết. -> Được nhưng nên cảm ơn.
+- x 快点儿。 = Nhanh lên. -> Thiếu lịch sự khi người ta vừa giúp.

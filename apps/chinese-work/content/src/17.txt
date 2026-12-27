@@ -1,0 +1,88 @@
+#T 17 | Ăn uống và gọi món | Nói về món ăn, gọi món và tính tiền | HSK 2
+## 17.1 | Tôi đói rồi | Nói sở thích ăn uống
+~ Gần trưa, Lâm rủ Tiểu Nguyễn đi ăn.
+小林: 我饿了，你吃午饭了吗？ = Mình đói rồi, cậu ăn trưa chưa?
+小阮: 还没有，正想去吃。 = Chưa, đang định đi ăn đây.
+小林: 你喜欢吃什么？ = Cậu thích ăn gì?
+小阮: 我喜欢吃面，也爱吃米饭。 = Mình thích ăn mì, cũng thích ăn cơm.
+小林: 今天想吃辣的还是清淡的？ = Hôm nay muốn ăn cay hay thanh đạm?
+小阮: 来点儿清淡的吧，我有点儿上火。 = Ăn thanh đạm chút đi, mình hơi nóng trong.
+小林: 那我们去吃牛肉汤面。 = Vậy mình đi ăn mì bò nước.
+小阮: 好主意！ = Ý hay!
++ 饿 ^ ngạ = đói
++ 午饭 ^ ngọ phạn = bữa trưa
++ 喜欢 ^ hỉ hoan = thích
++ 面 ^ diện = mì
++ 米饭 ^ mễ phạn = cơm
++ 辣 ^ lạt = cay
++ 清淡 ^ thanh đạm = thanh đạm, nhẹ
++ 牛肉 ^ ngưu nhục = thịt bò
++ 上火 ^ thượng hỏa = nóng trong
++ 主意 ^ chủ ý = ý kiến, sáng kiến
+* 喜欢 / 爱 + động từ: thích làm gì. || 我喜欢喝茶。 = Tôi thích uống trà.
+* 还是 dùng cho câu hỏi lựa chọn; 或者 dùng cho câu kể. || 你喝茶还是咖啡？ = Bạn uống trà hay cà phê?
+* 来点儿 + món: khẩu ngữ gọi/lấy một ít. || 来点儿清淡的。 = Lấy món gì thanh đạm đi.
+? "Bạn thích ăn gì?" nói sao? :: *你喜欢吃什么？ = Đúng. :: 你喜欢什么吃？ = Sai trật tự. :: 你吃喜欢什么？ = Sai.
+? Hỏi chọn giữa trà và cà phê? :: *你喝茶还是咖啡？ = Đúng, câu hỏi lựa chọn dùng 还是. :: 你喝茶或者咖啡？ = 或者 dùng cho câu kể, không dùng để hỏi. :: 你喝茶吗咖啡？ = Sai.
+! 好主意 (ý hay) là câu khen nhẹ rất hay dùng khi đồng ý với đề xuất của người khác.
+## 17.2 | Gọi món ở quán | Xem thực đơn và gọi món
+~ Tiểu Nguyễn vào quán ăn và gọi món.
+服务员: 您好，几位？ = Xin chào, mấy người ạ?
+小阮: 两位。有菜单吗？ = Hai người. Có thực đơn không ạ?
+服务员: 有，给您。想喝点儿什么？ = Có, mời anh. Anh muốn uống gì?
+小阮: 来两杯茶。再来一碗牛肉面、一盘青菜。 = Cho hai cốc trà. Thêm một bát mì bò, một đĩa rau xanh.
+服务员: 好的。要辣吗？ = Vâng. Có cần cay không ạ?
+小阮: 不要太辣，微辣就行。 = Đừng cay quá, cay nhẹ là được.
+服务员: 好，请稍等。 = Vâng, xin đợi một lát.
+小阮: 谢谢！ = Cảm ơn!
++ 位 ^ vị = vị (lượng từ lịch sự cho người)
++ 菜单 ^ thái đơn = thực đơn
++ 杯 ^ bôi = cốc, ly
++ 碗 ^ oản = bát
++ 盘 ^ bàn = đĩa
++ 青菜 ^ thanh thái = rau xanh
++ 微辣 ^ vi lạt = cay nhẹ
++ 稍等 ^ sảo đẳng = đợi một lát
+* Lượng từ đồ ăn uống: 一杯茶、一碗饭、一盘菜、一瓶水. || 来一瓶水。 = Cho một chai nước.
+* 再 + động từ: thêm nữa. || 再来一碗。 = Cho thêm một bát.
+* 不要太… : đừng quá. || 不要太甜。 = Đừng ngọt quá.
+? Gọi "một bát mì"? :: *一碗面 = Đúng; mì, cơm dùng 碗. :: 一个面 = Sai lượng từ. :: 一杯面 = 杯 dùng cho đồ uống.
+? Muốn "thêm một đĩa rau"? :: *再来一盘青菜。 = Đúng. :: 来再一盘青菜。 = Sai trật tự. :: 多一盘青菜。 = Không tự nhiên khi gọi món.
+! Gọi phục vụ cứ nói 服务员 hoặc 你好. Nhiều quán ở Trung Quốc trả tiền trước hoặc quét mã; không chắc thì hỏi 怎么付钱？
+## 17.3 | Mời cơm và tính tiền | Mời khách và thanh toán lịch sự
+~ Chị Lý mời Tiểu Nguyễn ăn trưa.
+李静: 今天我请客，你别抢着付。 = Hôm nay chị mời, em đừng tranh trả.
+小阮: 那怎么好意思，下次我请。 = Sao em dám, lần sau em mời.
+李静: 行，一言为定。服务员，买单！ = Được, nói lời giữ lời. Phục vụ ơi, tính tiền!
+服务员: 一共一百二十块。 = Tổng cộng 120 tệ.
+李静: 可以扫码付吗？ = Quét mã trả được không?
+服务员: 可以，扫这个码。 = Được, quét mã này.
+小阮: 谢谢李姐，太麻烦您了。 = Cảm ơn chị Lý, làm phiền chị quá.
+李静: 一顿饭而已，别客气。 = Một bữa cơm thôi mà, đừng khách sáo.
++ 请客 ^ thỉnh khách = mời, chiêu đãi
++ 抢 ^ sang = tranh, giành
++ 付 ^ phó = trả (tiền)
++ 买单 ^ mãi đơn = tính tiền
++ 一共 ^ nhất cộng = tổng cộng
++ 块 ^ khối = tệ (khẩu ngữ của 元)
++ 扫码 ^ tảo mã = quét mã
++ 一言为定 ^ nhất ngôn vi định = nói lời giữ lời
++ 而已 ^ nhi dĩ = chỉ … thôi
+* Ai trả tiền: 我请客 tôi mời; AA制 chia đều; 买单/结账 tính tiền. || 这顿我请，下次AA。 = Bữa này tôi mời, lần sau chia đều.
+* Đơn vị tiền khẩu ngữ: 块、毛、分 = 元、角、分. || 三块五 = 3 tệ 5 hào.
+* … 而已: chỉ … thôi, nói nhẹ đi. || 开玩笑而已。 = Đùa thôi mà.
+? Đòi tính tiền nói sao? :: *服务员，买单！ = Đúng, khẩu ngữ phổ biến. :: 服务员，给钱！ = 给钱 nghe như đòi nợ. :: 我要走了。 = Không rõ ý tính tiền.
+? Bạn muốn mời khách? :: *今天我请客。 = Đúng. :: 今天我付钱给你。 = Nghe lạ, không phải cách nói mời. :: 今天你请我。 = Thành ra bảo người ta mời mình.
+$ Mời đồng nghiệp đi ăn | Mời, gọi món và tính tiền
+> 小林: 中午一起吃饭吗？我知道一家不错的店。 = Trưa đi ăn cùng không? Mình biết một quán ngon.
+- * 好啊，今天我请你，谢谢你平时帮我。 = Được, hôm nay mình mời, cảm ơn cậu hay giúp mình. -> Nhận lời và ngỏ ý mời, rất tình cảm.
+- ~ 好，各付各的吧。 = Được, ai trả phần nấy nhé. -> Cũng ổn, nhưng ngỏ ý mời sẽ thân hơn.
+- x 我不饿。 = Mình không đói. -> Bỏ lỡ dịp gắn kết; nếu bận nên hẹn lần khác.
+> 服务员: 想点什么？ = Muốn gọi gì ạ?
+- * 来两碗牛肉面，一盘青菜，两杯茶。 = Cho hai bát mì bò, một đĩa rau, hai cốc trà. -> Gọi rõ ràng, đủ lượng từ.
+- ~ 随便两个菜。 = Hai món gì cũng được. -> Hơi chung chung, phục vụ khó chọn.
+- x 你决定吧。 = Cậu quyết đi. -> Nên tự gọi phần mình cho chủ động.
+> 小林: 这顿还是我来付吧。 = Bữa này để mình trả đi.
+- * 不行，说好了我请，下次你请。 = Không được, đã nói mình mời mà, lần sau cậu mời. -> Giữ lời mời, hẹn đáp lễ, rất đúng phép.
+- * 那好，下次一定我来。 = Vậy được, lần sau nhất định mình. -> Nhường khéo và hẹn lần sau.
+- x 好，你付吧。 = Ừ, cậu trả đi. -> Đã ngỏ mời rồi lại để người khác trả thì kỳ.

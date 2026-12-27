@@ -1,0 +1,84 @@
+#T 16 | Thời gian và ngày tháng | Nói ngày, thứ, giờ giấc và hẹn gặp | HSK 1
+## 16.1 | Hôm nay ngày mấy | Nói ngày, tháng, thứ trong tuần
+~ Tiểu Nguyễn hỏi chị Lý về lịch tháng này.
+小阮: 李姐，今天几号？ = Chị Lý, hôm nay ngày mấy?
+李静: 今天六月十五号，星期四。 = Hôm nay 15 tháng 6, thứ Năm.
+小阮: 这么快就十五号了。这个月几号发工资？ = Nhanh thế đã 15 rồi. Tháng này ngày mấy phát lương?
+李静: 每个月十号发，下个月十号就到了。 = Mỗi tháng phát ngày 10, ngày 10 tháng sau là tới.
+小阮: 那这个星期六我们上班吗？ = Vậy thứ Bảy tuần này mình có đi làm không?
+李静: 不上，周末休息。 = Không, cuối tuần nghỉ.
+小阮: 太好了！ = Tốt quá!
++ 号 ^ hào = ngày (trong tháng)
++ 月 ^ nguyệt = tháng
++ 星期 ^ tinh kỳ = tuần; thứ
++ 这个月 ^ giá cá nguyệt = tháng này
++ 下个月 ^ hạ cá nguyệt = tháng sau ; 上个月 tháng trước
++ 发工资 ^ phát công tư = phát lương
++ 周末 ^ chu mạt = cuối tuần
++ 星期六 ^ tinh kỳ lục = thứ Bảy
+* Ngày tháng theo thứ tự lớn đến nhỏ: 年 - 月 - 号 - 星期. || 今天六月十五号，星期四。 = Hôm nay 15 tháng 6, thứ Năm.
+* 星期 + số từ thứ Hai đến thứ Bảy; Chủ nhật là 星期天 hoặc 星期日. || 今天星期几？ = Hôm nay thứ mấy?
+* 就 nhấn "ngay, liền". || 下个月十号就发工资。 = Ngày 10 tháng sau là phát lương ngay.
+? Hỏi hôm nay thứ mấy? :: *今天星期几？ = Đúng. :: 今天几星期？ = Sai; hỏi thứ dùng 星期几. :: 今天什么天？ = Không phải tiếng Trung.
+? Nói "thứ Hai tuần sau"? :: *下个星期一 = Đúng. Cũng nói gọn là 下周一. :: 后星期一 = Sai. :: 下一星期一 = Không tự nhiên.
+! Người Trung viết và nói năm theo từng chữ số: 2026 đọc là 二零二六年 (èr líng èr liù nián), không đọc gộp như "hai nghìn".
+## 16.2 | Bây giờ mấy giờ | Nói giờ, phút và khoảng thời gian
+~ Sắp đến giờ họp, Lâm hỏi giờ.
+小林: 现在几点了？ = Bây giờ mấy giờ rồi?
+小阮: 现在三点一刻。 = Bây giờ 3 giờ 15.
+小林: 会议几点开始？ = Cuộc họp mấy giờ bắt đầu?
+小阮: 三点半，还有十五分钟。 = 3 rưỡi, còn 15 phút nữa.
+小林: 那我们快点儿去吧。 = Vậy mình đi nhanh lên thôi.
+小阮: 好，会议室在三楼。 = Ừ, phòng họp ở tầng 3.
+小林: 来得及，别急。 = Kịp mà, đừng vội.
++ 现在 ^ hiện tại = bây giờ
++ 点 ^ điểm = giờ
++ 分 ^ phân = phút
++ 刻 ^ khắc = 15 phút ; 一刻 = 15 phút, 三刻 = 45 phút
++ 半 ^ bán = rưỡi, 30 phút
++ 开始 ^ khai thủy = bắt đầu
++ 分钟 ^ phân chung = phút (khoảng thời gian)
++ 楼 ^ lâu = tầng, lầu
+* Cách nói giờ: 点 là giờ, 分 là phút, 半 là rưỡi, 一刻 là 15 phút. || 两点半 = 2 giờ rưỡi. || 差五分三点 = 3 giờ kém 5.
+* 还有 + khoảng thời gian: còn bao lâu nữa. || 还有十分钟。 = Còn 10 phút nữa.
+* 快点儿 + động từ: nhanh lên. || 快点儿走。 = Đi nhanh lên.
+? Nói "2 giờ rưỡi"? :: *两点半 = Đúng; giờ 2 dùng 两, không dùng 二. :: 二点半 = Sai; phải là 两点. :: 两点三十 = Hiểu được nhưng 半 tự nhiên hơn.
+? "Còn 5 phút nữa" nói sao? :: *还有五分钟。 = Đúng. :: 有五分钟还。 = Sai trật tự. :: 还五分钟。 = Thiếu 有.
+! Đi làm, đi họp người Trung rất coi trọng đúng giờ. Nếu sẽ muộn, báo trước: 我可能晚五分钟。 = Tôi có thể muộn 5 phút.
+## 16.3 | Hẹn gặp | Rủ nhau, chọn giờ và địa điểm
+~ Một người bạn nhắn Tiểu Nguyễn hẹn cuối tuần.
+朋友: 这个周末你有空吗？ = Cuối tuần này cậu có rảnh không?
+小阮: 星期六有空，星期天要加班。 = Thứ Bảy rảnh, Chủ nhật phải tăng ca.
+朋友: 那星期六一起吃饭怎么样？ = Vậy thứ Bảy cùng đi ăn thế nào?
+小阮: 好啊！几点？在哪儿？ = Được đó! Mấy giờ? Ở đâu?
+朋友: 中午十二点，公司附近那家面馆。 = 12 giờ trưa, quán mì gần công ty ấy.
+小阮: 没问题，到时候见。 = Không vấn đề, hẹn gặp.
+朋友: 要是有事，提前给我发消息。 = Nếu có việc, nhắn trước cho mình nhé.
+小阮: 一定。 = Nhất định.
++ 有空 ^ hữu không = có rảnh ; 没空 bận
++ 加班 ^ gia ban = tăng ca
++ 一起 ^ nhất khởi = cùng nhau
++ 附近 ^ phụ cận = gần đó
++ 面馆 ^ diện quán = quán mì
++ 到时候 ^ đáo thời hậu = đến lúc đó
++ 提前 ^ đề tiền = trước, sớm hơn
++ 发消息 ^ phát tiêu tức = nhắn tin
++ 要是 ^ yếu thị = nếu
+* 有空 / 没空: rảnh / bận. || 你明天有空吗？ = Mai bạn rảnh không?
+* …怎么样？: nêu đề nghị. || 一起去怎么样？ = Cùng đi nhé?
+* 要是…就…: nếu … thì. || 要是下雨，就改天。 = Nếu mưa thì đổi hôm khác.
+? Rủ ai đi ăn cho lịch sự? :: *一起吃饭怎么样？ = Đúng, đề nghị nhẹ nhàng. :: 你必须跟我吃饭。 = Ép buộc, bất lịch sự. :: 吃饭。 = Cộc lốc.
+? "Mai bạn rảnh không?" :: *你明天有空吗？ = Đúng. :: 你明天空吗？ = Thiếu 有. :: 明天你空不空吗？ = Thừa 吗; dùng 有没有空 hoặc 有空吗.
+$ Hẹn đi chơi với bạn | Chào hỏi, rủ rê, chốt giờ và địa điểm
+> 朋友: 好久不见！最近怎么样？ = Lâu rồi không gặp! Dạo này sao rồi?
+- * 挺好的，就是有点儿忙。你呢？ = Khá tốt, chỉ hơi bận. Còn cậu? -> Trả lời rồi hỏi lại, rất tự nhiên.
+- ~ 还行。 = Cũng tạm. -> Được nhưng nên hỏi lại cho có qua có lại.
+- x 不怎么样。 = Chẳng ra sao. -> Hơi tiêu cực khi mới chào.
+> 朋友: 周末一起出去走走吧？ = Cuối tuần đi chơi chút nhé?
+- * 好啊，去哪儿？ = Được đó, đi đâu? -> Nhận lời và hỏi thêm.
+- * 这周有点儿忙，下周可以吗？ = Tuần này hơi bận, tuần sau được không? -> Từ chối khéo, đề xuất thời gian khác.
+- x 不去。 = Không đi. -> Quá cụt, nên có lý do.
+> 朋友: 那就定星期六中午，好吗？ = Vậy chốt trưa thứ Bảy nhé?
+- * 好，就这么定了，到时候见！ = Ừ, chốt vậy nhé, hẹn gặp! -> Câu 就这么定了 rất tự nhiên khi chốt hẹn.
+- ~ 行。 = Ừ. -> Được nhưng nên xác nhận rõ.
+- x 我再想想。 = Để mình nghĩ thêm. -> Đã sắp chốt mà còn do dự dễ làm bạn khó xử.

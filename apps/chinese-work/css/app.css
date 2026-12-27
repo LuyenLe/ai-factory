@@ -44,6 +44,7 @@ ruby,.han{font-family:var(--zh);font-weight:500}ruby{ruby-position:over;margin-i
 /* danh sách bài */
 .topic{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
 .topic h2{margin:0}.topic .bai{display:grid;gap:6px}
+.lv{display:inline-block;vertical-align:middle;font-size:12px;font-weight:700;color:var(--red,#c0392b);background:var(--redbg,#fdecea);border-radius:6px;padding:2px 8px;margin-left:6px}
 .bai a{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;text-decoration:none;color:inherit}.bai a:hover{background:var(--wash)}
 .bai .tick{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:14px}.bai .done .tick{background:var(--redbg);border-color:var(--redbg);color:#fff}
 .bai small{color:var(--soft);display:block;line-height:1.4}.bai .pct{font-size:14px;color:var(--soft)}

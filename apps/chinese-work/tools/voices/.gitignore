@@ -1,0 +1,3 @@
+# Mô hình giọng piper tải về (lớn ~63MB), không commit. Xem tts.py để tải lại.
+*.onnx
+*.onnx.json
