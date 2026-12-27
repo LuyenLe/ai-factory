@@ -1,6 +1,8 @@
 # Nguồn video ứng viên: Chinese Hairstyle Remix
 
-> **Cập nhật 26/12/2026: dùng bộ nguồn này.** Mẫu CEO chọn: [cách thắt bím tóc đơn giản](https://www.youtube.com/shorts/raDJ7czKRyw): tay người thật tạo kiểu trên manocanh có tóc, máy quay cố định. Mẫu chỉ để tham khảo: trang không có giấy phép dùng lại và hình có dấu TikTok của tài khoản khác.
+> **Cập nhật 27/12/2026:** bản dựng thử `pilot_003` đang dùng nguồn khác tải được, xem `data/projects/pilot_003/README.md`. Bộ dưới đây vẫn là lựa chọn tốt nhất về hình thức nếu có file.
+>
+> **Bộ nguồn chọn ngày 26/12/2026.** Mẫu CEO chọn: [cách thắt bím tóc đơn giản](https://www.youtube.com/shorts/raDJ7czKRyw): tay người thật tạo kiểu trên manocanh có tóc, máy quay cố định. Mẫu chỉ để tham khảo: trang không có giấy phép dùng lại và hình có dấu TikTok của tài khoản khác.
 >
 > | Nguồn | Video của Yến Linh Hair | Số kiểu (theo tiêu đề) | Giấy phép |
 > |---|---|---|---|

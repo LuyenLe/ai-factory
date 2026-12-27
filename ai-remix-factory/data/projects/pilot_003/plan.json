@@ -1,0 +1,415 @@
+{
+ "sources": {
+  "mannequin": {
+   "title": "I Tried Tiktok Hair Hacks",
+   "author": "Brad Mondo",
+   "license": "CC BY",
+   "url": "https://www.youtube.com/watch?v=sk_0KlJaD6c https://www.youtube.com/watch?v=Sj5nEwVkAgI"
+  },
+  "pony": {
+   "title": "PONY-O hair tutorials",
+   "author": "PONY-O",
+   "license": "CC BY",
+   "url": "https://www.youtube.com/watch?v=7OaZcYgwF_o https://www.youtube.com/watch?v=1qQCsfFHbRI https://www.youtube.com/watch?v=QCZ030yugww https://www.youtube.com/watch?v=AAySBouzJ_A"
+  },
+  "shalini": {
+   "title": "Claw clip hairstyles / Sleek hair bun",
+   "author": "Shalini Mandal",
+   "license": "CC BY",
+   "url": "https://www.youtube.com/watch?v=KnH8bEsdAh0 https://www.youtube.com/watch?v=-lpYtLQgnLw"
+  }
+ },
+ "styles": {
+  "xoan_bui_thap": {
+   "src": "mannequin",
+   "label": "Búi xoắn thấp",
+   "parts": [
+    {
+     "file": "sk_0KlJaD6c.1.mp4",
+     "start": 0,
+     "end": 1.0,
+     "step": "Buộc tóc thấp sau gáy",
+     "crop": "270:480:20:150"
+    },
+    {
+     "file": "sk_0KlJaD6c.1.mp4",
+     "start": 1.0,
+     "end": 4.85,
+     "step": "Xoắn chặt đuôi tóc",
+     "crop": "270:480:50:110"
+    },
+    {
+     "file": "sk_0KlJaD6c.1.mp4",
+     "start": 4.85,
+     "end": 7.6,
+     "step": "Cuộn quanh gốc, giữ chặt",
+     "crop": "270:480:50:110"
+    }
+   ]
+  },
+  "bui_cao_roi": {
+   "src": "mannequin",
+   "label": "Búi rối sau đầu",
+   "parts": [
+    {
+     "file": "sk_0KlJaD6c.3.mp4",
+     "start": 0,
+     "end": 3.6,
+     "step": "Xoắn đuôi tóc thành lọn",
+     "crop": "270:480:0:100"
+    },
+    {
+     "file": "sk_0KlJaD6c.3.mp4",
+     "start": 3.6,
+     "end": 7.2,
+     "step": "Quấn lọn tóc lên trên",
+     "crop": "270:480:55:100"
+    },
+    {
+     "file": "sk_0KlJaD6c.3.mp4",
+     "start": 7.2,
+     "end": 9.9,
+     "step": "Ghim gọn phần đuôi",
+     "crop": "270:480:55:100"
+    },
+    {
+     "file": "sk_0KlJaD6c.4.mp4",
+     "start": 1.9,
+     "end": 3.5,
+     "step": "Hoàn thành",
+     "crop": "270:480:75:100"
+    }
+   ]
+  },
+  "duoi_ngua_2_tang": {
+   "src": "mannequin",
+   "label": "Đuôi ngựa hai tầng",
+   "parts": [
+    {
+     "file": "Sj5nEwVkAgI.2.mp4",
+     "start": 9.6,
+     "end": 13.6,
+     "step": "Kẹp nửa trên, gom tóc dưới",
+     "crop": "288:512:0:90"
+    },
+    {
+     "file": "Sj5nEwVkAgI.2.mp4",
+     "start": 14,
+     "end": 20.6,
+     "step": "Cột tầng dưới",
+     "crop": "288:512:0:90"
+    },
+    {
+     "file": "Sj5nEwVkAgI.2.mp4",
+     "start": 23,
+     "end": 27.8,
+     "step": "Thả nửa trên, cột đè lên",
+     "crop": "288:512:0:90"
+    },
+    {
+     "file": "Sj5nEwVkAgI.3.mp4",
+     "start": 0.9,
+     "end": 3.3,
+     "step": "Vuốt suôn, hoàn thành",
+     "crop": "288:512:0:90"
+    }
+   ]
+  },
+  "tet_bim_bui": {
+   "src": "pony",
+   "label": "Tết bím rồi búi",
+   "parts": [
+    {
+     "file": "7OaZcYgwF_o.4.mp4",
+     "start": 2.8,
+     "end": 10.2,
+     "step": "Tết bím đuôi ngựa cao"
+    },
+    {
+     "file": "7OaZcYgwF_o.4.mp4",
+     "start": 10.8,
+     "end": 13.8,
+     "step": "Kéo phồng bím tóc"
+    },
+    {
+     "file": "7OaZcYgwF_o.4.mp4",
+     "start": 13.8,
+     "end": 19.6,
+     "step": "Cuộn bím thành búi, ghim lại"
+    },
+    {
+     "file": "7OaZcYgwF_o.4.mp4",
+     "start": 20,
+     "end": 23.8,
+     "step": "Hoàn thành"
+    }
+   ]
+  },
+  "cot_noi_tang": {
+   "src": "pony",
+   "label": "Đuôi ngựa nối tầng",
+   "parts": [
+    {
+     "file": "7OaZcYgwF_o.1.mp4",
+     "start": 0.2,
+     "end": 9.6,
+     "step": "Lấy tóc mái, cột trên đỉnh"
+    },
+    {
+     "file": "7OaZcYgwF_o.3.mp4",
+     "start": 0.3,
+     "end": 5.1,
+     "step": "Gom tóc còn lại, cột cao"
+    },
+    {
+     "file": "7OaZcYgwF_o.3.mp4",
+     "start": 5.4,
+     "end": 8.7,
+     "step": "Siết dây từ phía sau"
+    },
+    {
+     "file": "7OaZcYgwF_o.3.mp4",
+     "start": 9.4,
+     "end": 11.7,
+     "step": "Kéo phồng phần đỉnh"
+    }
+   ]
+  },
+  "tet_dinh_dau": {
+   "src": "pony",
+   "label": "Tết đỉnh đầu, cột cao",
+   "parts": [
+    {
+     "file": "1qQCsfFHbRI.1.mp4",
+     "start": 0.8,
+     "end": 10.4,
+     "step": "Tết sát đỉnh đầu, gom dần tóc"
+    },
+    {
+     "file": "1qQCsfFHbRI.3.mp4",
+     "start": 5,
+     "end": 10,
+     "step": "Cột chung với tóc sau"
+    },
+    {
+     "file": "1qQCsfFHbRI.3.mp4",
+     "start": 11.3,
+     "end": 17.2,
+     "step": "Kéo phồng từng mắt bím"
+    },
+    {
+     "file": "1qQCsfFHbRI.5.mp4",
+     "start": 1.4,
+     "end": 6.9,
+     "step": "Thêm dây trang trí, hoàn thành"
+    }
+   ]
+  },
+  "cot_thap_cuon": {
+   "src": "pony",
+   "label": "Cột thấp, gập thành búi",
+   "parts": [
+    {
+     "file": "QCZ030yugww.1.mp4",
+     "start": 0.4,
+     "end": 5.8,
+     "step": "Gom tóc, cột thấp"
+    },
+    {
+     "file": "QCZ030yugww.3.mp4",
+     "start": 1.9,
+     "end": 4.8,
+     "step": "Mở vòng dây cột"
+    },
+    {
+     "file": "QCZ030yugww.3.mp4",
+     "start": 4.8,
+     "end": 10.8,
+     "step": "Gập đuôi tóc, luồn qua dây"
+    }
+   ]
+  },
+  "kep_cang_cua_1": {
+   "src": "shalini",
+   "label": "Búi kẹp càng cua",
+   "parts": [
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 2.2,
+     "end": 8,
+     "step": "Cột thấp, tách khe phía trên"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 8,
+     "end": 12.6,
+     "step": "Luồn đuôi tóc qua khe"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 12.8,
+     "end": 16.8,
+     "step": "Cuộn tóc lên trên"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 16.8,
+     "end": 22,
+     "step": "Kẹp càng cua cố định"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 22.8,
+     "end": 25.4,
+     "step": "Hoàn thành"
+    }
+   ]
+  },
+  "kep_cang_cua_2": {
+   "src": "shalini",
+   "label": "Búi xoắn dọc kiểu Pháp",
+   "parts": [
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 30,
+     "end": 35,
+     "step": "Xoắn đuôi tóc sang một bên"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 35,
+     "end": 39,
+     "step": "Dựng lọn xoắn áp sát đầu"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 39,
+     "end": 46.8,
+     "step": "Kẹp lại, giấu đuôi tóc"
+    },
+    {
+     "file": "KnH8bEsdAh0.1.mp4",
+     "start": 47.4,
+     "end": 50.8,
+     "step": "Hoàn thành"
+    }
+   ]
+  },
+  "bui_muot_hoa": {
+   "src": "shalini",
+   "label": "Búi thấp cài hoa",
+   "parts": [
+    {
+     "file": "lpYtLQgnLw.2.mp4",
+     "start": 0,
+     "end": 3.3,
+     "step": "Cột đuôi ngựa thấp"
+    },
+    {
+     "file": "lpYtLQgnLw.2.mp4",
+     "start": 3.3,
+     "end": 7.6,
+     "step": "Quấn tóc quanh gốc"
+    },
+    {
+     "file": "lpYtLQgnLw.2.mp4",
+     "start": 7.6,
+     "end": 12.5,
+     "step": "Ghim và chỉnh búi"
+    },
+    {
+     "file": "lpYtLQgnLw.5.mp4",
+     "start": 4.0,
+     "end": 7.7,
+     "step": "Cài hoa, hoàn thành"
+    }
+   ]
+  },
+  "that_lat": {
+   "src": "pony",
+   "label": "Cột thấp thắt lật",
+   "parts": [
+    {
+     "file": "AAySBouzJ_A.2.mp4",
+     "start": 0.4,
+     "end": 3.8,
+     "step": "Gom tóc, cột thấp sau gáy"
+    },
+    {
+     "file": "AAySBouzJ_A.2.mp4",
+     "start": 3.8,
+     "end": 6.0,
+     "step": "Tách một khe phía trên dây"
+    },
+    {
+     "file": "AAySBouzJ_A.2.mp4",
+     "start": 6.0,
+     "end": 10.7,
+     "step": "Lật đuôi tóc luồn qua khe"
+    },
+    {
+     "file": "AAySBouzJ_A.2.mp4",
+     "start": 10.9,
+     "end": 14.9,
+     "step": "Hoàn thành"
+    }
+   ]
+  },
+  "bui_thap_nhanh": {
+   "src": "pony",
+   "label": "Búi thấp nhanh",
+   "parts": [
+    {
+     "file": "AAySBouzJ_A.1.mp4",
+     "start": 0,
+     "end": 2.4,
+     "step": "Gập đuôi tóc ở vòng dây cuối"
+    },
+    {
+     "file": "AAySBouzJ_A.1.mp4",
+     "start": 2.4,
+     "end": 4.5,
+     "step": "Xòe tròn búi"
+    },
+    {
+     "file": "AAySBouzJ_A.1.mp4",
+     "start": 4.6,
+     "end": 6.3,
+     "step": "Hoàn thành"
+    }
+   ]
+  }
+ },
+ "outputs": [
+  {
+   "name": "remix_01",
+   "title": "Búi gọn 4 kiểu",
+   "styles": [
+    "xoan_bui_thap",
+    "tet_bim_bui",
+    "kep_cang_cua_1",
+    "cot_thap_cuon"
+   ]
+  },
+  {
+   "name": "remix_02",
+   "title": "Tết và búi 4 kiểu",
+   "styles": [
+    "bui_cao_roi",
+    "that_lat",
+    "kep_cang_cua_2",
+    "tet_dinh_dau"
+   ]
+  },
+  {
+   "name": "remix_03",
+   "title": "Cột và búi 4 kiểu",
+   "styles": [
+    "duoi_ngua_2_tang",
+    "bui_thap_nhanh",
+    "bui_muot_hoa",
+    "cot_noi_tang"
+   ]
+  }
+ ]
+}

@@ -4,18 +4,21 @@
   remix.py probe  VIDEO...               thông số từng nguồn (JSON)
   remix.py sheet  VIDEO OUT.jpg [giây]   bảng khung hình có mốc thời gian để tìm kiểu tóc
   remix.py cuts   VIDEO [ngưỡng]         mốc chuyển cảnh
-  remix.py render PLAN.json SRC_DIR OUT  dựng mọi video trong kế hoạch
+  remix.py render PLAN.json SRC_DIR OUT [tên...]  dựng mọi video, hoặc chỉ các tên nêu ra
   remix.py qa     PLAN.json OUT          kiểm video đã dựng
 
 Kế hoạch: {"sources": {id: {file, title, author, license, url}},
            "styles":  {id: {src, start, end, label, crop?}},
            "outputs": [{name, title, styles: [id]}]}
+Kiểu nhiều bước: thay start/end bằng "parts": [{file?, start, end, step, crop?}];
+                 mỗi đoạn hiện chữ bước riêng, hình phủ kín khung dọc.
 """
 import json, math, re, subprocess, sys, tempfile, wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 W, H, FPS = 1080, 1920, 30
+CLEAN = "spp=5:12,hqdn3d=2:3:4:5,"  # khử vỡ ô của clip nguồn 360p, phải chạy trước khi cắt khung
 FONT = subprocess.run(["fc-match", "-f", "%{file}", "sans:bold:lang=vi"], capture_output=True, text=True).stdout
 
 
@@ -94,31 +97,61 @@ def dt(tf, size, y, color="white", box=None, enable=None):
     return s
 
 
-ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+
+
+def parts_of(plan, sid):
+    """Các đoạn của một kiểu; kiểu cũ (start/end) là một đoạn."""
+    st = plan["styles"][sid]
+    f = plan["sources"][st["src"]].get("file")
+    return [{"file": f, **p} for p in st.get("parts", [st])]
+
+
+def style_dur(plan, sid):
+    return sum(p["end"] - p["start"] for p in parts_of(plan, sid))
+
+
+def render_part(plan, o, i, sid, k, src_dir, tmp):
+    st, n = plan["styles"][sid], len(o["styles"])
+    ps = parts_of(plan, sid)
+    pt, so, full = ps[k], plan["sources"][st["src"]], "parts" in st
+    d = pt["end"] - pt["start"]
+    crop = f"crop={pt['crop']}," if pt.get("crop") else ""
+    key = f"{i}_{k}"
+    lab = text_file(tmp, f"l{key}", f"{i}/{n}  {st['label']}")
+    cre = text_file(tmp, f"c{key}", f"Nguồn: {so['author']} · {so['license']}")
+    if full:
+        m = probe(Path(src_dir) / pt["file"])
+        cw, ch = (map(int, pt["crop"].split(":")[:2]) if pt.get("crop") else (m["width"], m["height"]))
+        if cw / ch < 0.7:
+            fc = (f"[0:v]{CLEAN}{crop}setsar=1,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
+                  f"crop={W}:{H},unsharp=5:5:0.5,")
+        else:  # nguồn vuông: đặt giữa, nền mờ từ chính hình đó
+            fc = (f"[0:v]{CLEAN}{crop}setsar=1,fps={FPS},split[a][b];"
+                  f"[a]scale=108:192:force_original_aspect_ratio=increase,crop=108:192,gblur=sigma=4,eq=brightness=-0.18,scale={W}:{H}:flags=bicubic[bg];"
+                  f"[b]scale={W}:1240:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:1240,unsharp=5:5:0.5[fg];"
+                  f"[bg][fg]overlay=0:(H-h)/2-40,")
+        fc += (dt(lab, 58, 150, box="black@0.55") + ","
+               + dt(text_file(tmp, f"s{key}", f"Bước {k + 1}/{len(ps)}: {pt['step']}"), 46, 1580, color="0xFFE36E", box="black@0.6"))
+    else:
+        tit = text_file(tmp, f"t{key}", o["title"])
+        fc = (f"[0:v]{crop}setsar=1,fps={FPS},split[a][b];"
+              f"[a]scale=108:192:force_original_aspect_ratio=increase,crop=108:192,gblur=sigma=4,eq=brightness=-0.18,scale={W}:{H}:flags=bicubic[bg];"
+              f"[b]scale={W}:1300:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos[fg];"
+              f"[bg][fg]overlay=(W-w)/2:(H-h)/2," + dt(tit, 60, 175, box="black@0.55") + "," + dt(lab, 54, 1645, box="black@0.55"))
+    fc += "," + dt(cre, 28, 1790, box="black@0.45")
+    if k == 0: fc += ",fade=t=in:d=0.2"
+    if k == len(ps) - 1: fc += f",fade=t=out:st={d - 0.2:.3f}:d=0.2"
+    p = Path(tmp) / f"p{key}.mp4"
+    run("ffmpeg", "-v", "error", "-y", "-ss", pt["start"], "-t", d, "-i", Path(src_dir) / pt["file"],
+        "-filter_complex", fc + "[v]", "-map", "[v]", "-an", *ENC, p)
+    return p
 
 
 def render_one(plan, o, idx, src_dir, out_dir):
     with tempfile.TemporaryDirectory() as tmp:
-        parts, n = [], len(o["styles"])
-        for i, sid in enumerate(o["styles"], 1):
-            st = plan["styles"][sid]
-            so = plan["sources"][st["src"]]
-            d = st["end"] - st["start"]
-            crop = f"crop={st['crop']}," if st.get("crop") else ""
-            lab = text_file(tmp, f"l{i}", f"{i}/{n}  {st['label']}")
-            cre = text_file(tmp, f"c{i}", f"Nguồn: {so['author']} · {so['license']}")
-            tit = text_file(tmp, f"t{i}", o["title"])
-            fg = (f"scale={W}:1300:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos")
-            fc = (f"[0:v]{crop}setsar=1,fps={FPS},split[a][b];"
-                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=40,eq=brightness=-0.18[bg];"
-                  f"[b]{fg}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
-                  + dt(tit, 60, 175, box="black@0.55") + "," + dt(lab, 54, 1645, box="black@0.55") + ","
-                  + dt(cre, 28, 1790, color="white@0.85")
-                  + f",fade=t=in:d=0.2,fade=t=out:st={d - 0.2:.3f}:d=0.2[v]")
-            p = Path(tmp) / f"p{i}.mp4"
-            run("ffmpeg", "-v", "error", "-y", "-ss", st["start"], "-t", d, "-i", Path(src_dir) / so["file"],
-                "-filter_complex", fc, "-map", "[v]", "-an", *ENC, p)
-            parts.append(p)
+        parts = [render_part(plan, o, i, sid, k, src_dir, tmp)
+                 for i, sid in enumerate(o["styles"], 1) for k in range(len(parts_of(plan, sid)))]
         used = list(dict.fromkeys(plan["styles"][s]["src"] for s in o["styles"]))
         cred = "Nguồn video\n\n" + "\n\n".join(
             f"{plan['sources'][s]['title']}\n{plan['sources'][s]['author']}\n{plan['sources'][s]['license']}" for s in used)
@@ -155,7 +188,7 @@ def qa(plan, out_dir):
         if not f.exists():
             bad.append(f"thiếu {f}"); continue
         m = probe(f)
-        want = sum(plan["styles"][s]["end"] - plan["styles"][s]["start"] for s in o["styles"]) + 3
+        want = sum(style_dur(plan, s) for s in o["styles"]) + 3
         r = run("ffmpeg", "-i", f, "-vf", "blackdetect=d=0.7:pix_th=0.06,freezedetect=n=0.001:d=2.5", "-af", "volumedetect", "-f", "null", "-").stderr
         black = re.findall(r"black_start:([\d.]+)", r)
         freeze = [x for x in re.findall(r"freeze_start: ([\d.]+)", r) if float(x) < m["duration"] - 3.3]
@@ -184,5 +217,5 @@ if __name__ == "__main__":
         if e := check_plan(plan): sys.exit("Kế hoạch lỗi: " + "; ".join(e))
         Path(a[3]).mkdir(parents=True, exist_ok=True)
         with ThreadPoolExecutor(3) as ex:
-            for f in ex.map(lambda t: render_one(plan, t[1], t[0], a[2], a[3]), enumerate(plan["outputs"])): print("Đã dựng", f, flush=True)
+            for f in ex.map(lambda t: render_one(plan, t[1], t[0], a[2], a[3]), [t for t in enumerate(plan["outputs"]) if not a[4:] or t[1]["name"] in a[4:]]): print("Đã dựng", f, flush=True)
     else: sys.exit(__doc__)

@@ -94,7 +94,8 @@ Mặc định sẽ dùng nếu CEO không nói khác (đề xuất mới, không
 ## 8. Exact checkpoint for the next session
 
 - **Yêu cầu đúng:** tay người thật tạo kiểu (tết, búi, cột) trên manocanh có tóc, theo mẫu ở đầu `SOURCE_CANDIDATES.md`. Không phải hoạt hình, không phải phim khoe kiểu tóc.
-- **Trạng thái:** chưa có video nào đúng yêu cầu. `pilot_001` và `pilot_002` đều bị CEO loại về hình thức.
-- **Nguồn đã chọn:** 3 video của Yến Linh Hair, tổng 14 kiểu. Đang thiếu file video.
-- **Khi có file:** đặt vào `data/projects/pilot_003/source/` (không commit), chạy `tools/remix.py probe`, `sheet`, `cuts`, viết `plan.json`, `render`, `qa`.
+- **Trạng thái (27/12/2026):** `pilot_003` có 3 video, tay người thật, từng bước, đủ 3 nguồn mỗi video. Mới đạt một phần: 3/12 kiểu trên manocanh, hình nguồn 360p. Đang chờ CEO đánh giá. `pilot_001`, `pilot_002` đã bị loại về hình thức.
+- **Nguồn, giấy phép, cách dựng lại:** `data/projects/pilot_003/README.md`.
+- **Kho đã tìm, không cần tìm lại:** Pexels, OpenVideo, Wikimedia Commons, archive.org, Mixkit, Vecteezy đều không có cảnh tạo kiểu trên manocanh dùng được. VideoUFO là kho duy nhất có.
+- **Muốn nét và toàn manocanh:** cần file gốc của 3 video Yến Linh Hair, hoặc tự quay.
 - **Nhánh:** `claude/optimistic-mendel-p4udtb` của `ai-factory`.
