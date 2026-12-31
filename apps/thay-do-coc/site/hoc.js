@@ -192,7 +192,7 @@ meo: 'Mỗi bài chỉ cần một đến hai câu. Câu ấy phải hợp ý, v
 ['Đoạn tả cánh đồng rộng. Thành ngữ nào hợp?', ['Thẳng cánh cò bay', 'Đầu voi đuôi chuột', 'Đứng ngồi không yên'], 'Thẳng cánh cò bay tả cánh đồng rất rộng.'],
 ['Bài văn tả cô giáo. Câu nào hợp để kết bài?', ['Không thầy đố mày làm nên', 'Mất bò mới lo làm chuồng', 'Mưa như trút nước'], 'Câu này nói về công ơn thầy cô.'],
 ['Câu nào dùng thành ngữ đúng?', ['Cả lớp chung lưng đấu cật dọn sạch sân trường.', 'Em ăn cơm chung lưng đấu cật.', 'Bông hoa chung lưng đấu cật.'], 'Chung lưng đấu cật là nhiều người cùng góp sức.'],
-['Cách dẫn tục ngữ nào viết đúng dấu?', ['Bà dạy: “Lời chào cao hơn mâm cỗ”.', 'Bà dạy “Lời chào: cao hơn mâm cỗ.', 'Bà dạy, Lời chào cao, hơn mâm cỗ'], 'Dấu hai chấm báo trước, ngoặc kép ôm câu tục ngữ.'],
+['Cách dẫn tục ngữ nào viết đúng dấu?', ['Bà dạy: “Lời chào cao hơn mâm cỗ”.', 'Bà dạy “Lời chào: cao hơn mâm cỗ.', 'Bà dạy, Lời chào cao, hơn mâm cỗ.'], 'Dấu hai chấm báo trước, ngoặc kép ôm câu tục ngữ.'],
 ['Bài văn ngắn mà chèn năm câu tục ngữ liền nhau thì sao?', ['Gượng, nên giữ một, hai câu', 'Càng nhiều càng hay', 'Phải thêm năm câu nữa'], 'Dùng ít mà đúng chỗ mới hay.'],
 ['“Nhà em ở ven sông. Phong cảnh ...” Thành ngữ nào hợp?', ['non xanh nước biếc', 'ba chìm bảy nổi', 'nước mắt cá sấu'], 'Non xanh nước biếc tả cảnh sông núi đẹp.']],
 de: 'Kể một việc tốt con hoặc bạn đã làm (4 đến 5 câu), có một câu tục ngữ đặt đúng chỗ.', goi: ['hoa', 'cham', 'cadao', 'cau4'] });

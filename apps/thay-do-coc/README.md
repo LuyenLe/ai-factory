@@ -35,6 +35,14 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 
 Góc bố mẹ có màn Duyệt nội dung: xem và nghe mọi câu, mọi bài tập kèm đáp án, đánh dấu Đạt hoặc Cần sửa. Mục đã duyệt mà nội dung đổi thì tự trở lại chưa xem.
 
+## Quay video
+
+Góc bố mẹ → Quay video bài giảng: bài tự chạy như phim, khổ dọc 9:16 (TikTok, Reels, Shorts) hoặc ngang 16:9 (YouTube). Trình tự: dạy kỹ, hai ví dụ, một câu để ngỏ cho người xem trả lời ở bình luận. Xuất thẳng ra mp4 có tiếng:
+
+    node cong-cu/quay.js c:maisat doc ra.mp4     # một câu
+    node cong-cu/quay.js b:tu20 ngang ra.mp4     # cả bài
+    node cong-cu/quay.js h:v3ss doc ra.mp4       # ngữ pháp, viết văn
+
 ## Giọng đọc
 
 VieNeu-TTS (Phạm Nguyễn Ngọc Bảo, giấy phép Apache 2.0), giọng "Thái Sơn". Mỗi clip được một mô hình nhận dạng tiếng nói nghe lại và chấm; clip kém thì thu lại.

@@ -92,3 +92,37 @@ details{border-top:2px solid var(--line);padding:4px 0}summary{cursor:pointer;fo
 .muc5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.muc5 button{display:grid;grid-template-columns:76px 1fr;gap:3px 14px;text-align:left;align-items:center;padding:14px 16px}.muc5 svg{width:76px;grid-row:span 4;align-self:center}.muc5 b{font:400 23px/1.2 "Paytone One",sans-serif}.muc5 small{font-weight:400;font-size:15px;line-height:1.4}.tien{height:10px;border-radius:6px;background:#0000003a;overflow:hidden}.tien i{display:block;height:100%;background:#fffdf6}
 .dm{display:flex;gap:16px;align-items:center;border:2.5px solid var(--net);border-radius:20px;padding:14px 18px;margin:8px 0 14px}.dm svg{width:92px;flex:none}.dm h1{font-size:clamp(28px,6vw,42px)}
 .cham button{max-width:100%}
+/* quay video: sân khấu đo theo cqw của chính nó nên dọc, ngang đều đúng tỉ lệ */
+.qds{display:grid;gap:9px;margin-top:10px}.qh{display:flex;justify-content:space-between;gap:12px;text-align:left;align-items:center}.qh small{font-weight:400;font-size:15px;color:var(--mut);flex:none}
+.qnen{position:fixed;inset:0;background:#1c1712;display:grid;place-items:center;z-index:5}
+.sk{position:relative;overflow:hidden;background:#fff3cf;color:#231a12;container-type:size;cursor:pointer;user-select:none}.sk.doc_{width:min(100vw,56.25vh);width:min(100vw,56.25dvh);aspect-ratio:9/16}.sk.ngang{width:min(100vw,177.78vh);width:min(100vw,177.78dvh);aspect-ratio:16/9}
+.doc_{--u:1cqw}.ngang{--u:.56cqw}
+.sk>*{--u:1cqw}.ngang>*{--u:.56cqw}
+.qdoi{position:absolute;left:0;bottom:0;width:100%;height:17%}
+.qtop{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(var(--u)*5) calc(var(--u)*5) 0;font:400 calc(var(--u)*5)/1.2 "Paytone One",sans-serif}.qtop b{font-weight:400;color:#c8321f}.qtop span:not(:empty){background:#f6b91c;border:calc(var(--u)*.5) solid #231a12;border-radius:99px;padding:.15em .8em;font-size:.86em}
+#qhinh{position:absolute;border:calc(var(--u)*.6) solid #231a12;border-radius:calc(var(--u)*4);overflow:hidden;background:#fffaf0}#qhinh svg{width:100%;height:100%}#qhinh svg *{transition:fill .9s}#qhinh.nhomuc{border:0;background:none}.to #qhinh{display:none}
+#qthan{position:absolute;display:grid;align-content:center;overflow:hidden;--f:1}.qv{animation:len .45s;display:grid;gap:calc(var(--u)*3.4);max-width:100%}
+.qc{font:400 calc(var(--u)*8.6*var(--f))/1.34 "Paytone One",sans-serif;text-align:center}.qc.vua{font-size:calc(var(--u)*7*var(--f))}.dg{display:block}.dg:nth-child(even){margin-bottom:.1em}
+@keyframes sang{from{color:#231a12}to{color:#c8321f}}
+.qn{font:600 calc(var(--u)*6*var(--f))/1.45 "Be Vietnam Pro",sans-serif;text-align:center;text-wrap:balance}.qn.nho{font-size:calc(var(--u)*5.2*var(--f))}.qp{font:400 calc(var(--u)*4.6*var(--f))/1.35 "Paytone One",sans-serif;text-align:center;color:#8f1f12}
+.qt{font:400 calc(var(--u)*10.5*var(--f))/1.2 "Paytone One",sans-serif;text-align:center;color:#c8321f;text-wrap:balance}
+.qm{background:#23508c;color:#fff;border-radius:calc(var(--u)*4);padding:calc(var(--u)*5);font:600 calc(var(--u)*5.8*var(--f))/1.5 "Be Vietnam Pro",sans-serif;text-align:center}
+.qo{display:grid;gap:calc(var(--u)*2.2)}.qo>div{display:flex;gap:calc(var(--u)*3);align-items:center;background:#fffdf6;border:calc(var(--u)*.5) solid #231a12;border-radius:calc(var(--u)*3.5);padding:calc(var(--u)*2) calc(var(--u)*3);font:600 calc(var(--u)*4.7*var(--f))/1.35 "Be Vietnam Pro",sans-serif;transition:background .3s,opacity .3s}.qo i{flex:none;width:1.75em;height:1.75em;border-radius:50%;background:#f6b91c;display:grid;place-items:center;font:400 1em/1 "Paytone One",sans-serif}
+.qo.mo .ok{background:#cfe8b5}.qo.mo .ok i{background:#6fa83c;color:#fff}.qo.mo>div:not(.ok){opacity:.4}
+.qw{background:#cfe8b5;border-radius:calc(var(--u)*3);padding:calc(var(--u)*3);font:600 calc(var(--u)*4.6*var(--f))/1.4 "Be Vietnam Pro",sans-serif;text-align:center}
+[data-b]{visibility:hidden}[data-b].hien{visibility:visible;animation:len .4s}
+.qthay{position:absolute;display:flex;align-items:center;gap:calc(var(--u)*3)}#qmat{flex:none;width:calc(var(--u)*25);animation:gat 1.5s ease-in-out infinite alternate}#qnoi{position:relative;background:#fffdf6;border:calc(var(--u)*.5) solid #231a12;border-radius:calc(var(--u)*4);padding:calc(var(--u)*2.5) calc(var(--u)*3.6);font:700 calc(var(--u)*4.3)/1.35 "Be Vietnam Pro",sans-serif}
+#qnoi::before{content:"";position:absolute;left:calc(var(--u)*-1.5);top:50%;width:calc(var(--u)*2.4);height:calc(var(--u)*2.4);background:inherit;border:inherit;border-width:0 0 calc(var(--u)*.5) calc(var(--u)*.5);transform:translateY(-50%) rotate(45deg)}
+.qnghi{display:block;height:calc(var(--u)*1.6);border-radius:99px;background:#c8321f;margin-top:calc(var(--u)*1.5);transform-origin:left;animation:can linear both}@keyframes can{to{transform:scaleX(0)}}@keyframes gat{from{transform:translateY(0) rotate(-1.5deg)}to{transform:translateY(-3%) rotate(1.5deg)}}
+.trong_{display:none}.dg{text-wrap:balance}.qw.kq{font:400 calc(var(--u)*6.4*var(--f))/1.35 "Paytone One",sans-serif}
+.qdau{height:100%;display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*3);padding:0 calc(var(--u)*4);border:calc(var(--u)*.6) solid #231a12;border-radius:calc(var(--u)*4);font:400 calc(var(--u)*5.6)/1.25 "Paytone One",sans-serif}.qdau b{font-weight:400}#qhinh .qdau svg{width:calc(var(--u)*13);height:calc(var(--u)*13);flex:none}
+/* khổ dọc: mọi thứ cần đọc nằm trên 81% chiều cao, chừa chỗ cho nút và mô tả của TikTok, Reels, Shorts */
+.doc_ .qdoi{height:24%}.doc_ #qhinh{left:5cqw;right:5cqw;top:14cqw;height:50cqw}.doc_ #qhinh.nhomuc{height:18cqw}.doc_ #qthan{left:6cqw;right:6cqw;top:66cqw;height:51cqw}.doc_ #qhinh.nhomuc~#qthan{top:35cqw;height:82cqw}.doc_ .qthay{left:4cqw;right:12cqw;top:118cqw;height:26cqw}
+.doc_.to #qthan{top:84cqw!important;height:46cqw!important}.doc_.to .qthay{top:18cqw;height:64cqw;right:4cqw;flex-direction:column-reverse}.to #qmat{width:calc(var(--u)*46)}.to #qnoi::before{left:50%!important;top:100%!important;transform:translate(-50%,-50%) rotate(-45deg)!important}
+.ngang .qtop{padding:2cqw 2.5cqw 0}.ngang #qhinh{left:2.5cqw;width:44cqw;top:6.5cqw;height:28.6cqw}.ngang #qhinh.nhomuc{height:11cqw}.ngang #qthan{left:49.5cqw;right:3cqw;top:7cqw;height:40cqw}.ngang .qthay{left:2.5cqw;width:44cqw;top:37cqw;height:15cqw}.ngang #qhinh.nhomuc~.qthay{top:20cqw;height:32cqw}.ngang #qhinh.nhomuc~.qthay #qmat{width:22cqw}.ngang.to .qthay{left:4cqw!important;width:38cqw;top:7cqw!important;height:42cqw!important;flex-direction:column-reverse}.ngang.to #qmat{width:calc(var(--u)*46)!important}.ngang.to #qthan{left:44cqw}
+.trong.o1{display:inline-block;min-width:1.3em;height:1.2em;vertical-align:middle}#qdem:not(:empty){background:#fff3cf}
+#qdem{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}#qdem b{width:36cqmin;height:36cqmin;border-radius:50%;background:#c8321f;color:#fff;border:1cqmin solid #231a12;display:grid;place-items:center;font:400 20cqmin/1 "Paytone One",sans-serif}
+.qdk{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;padding:16px;background:#1c1712ee;color:#fff}.qdk[hidden]{display:none}.qdk p{width:100%;text-align:center;white-space:pre-wrap}
+@media(prefers-reduced-motion:reduce){.qnghi{animation:can linear both!important}}
+.qw,.qo span{text-wrap:balance}.qo span{flex:1}
+.qdau b{text-wrap:balance}
