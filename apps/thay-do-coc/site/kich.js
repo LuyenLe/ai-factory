@@ -1,10 +1,11 @@
 /* Kịch bản phim hoạt hình. thoai: { khoá: [vai, lời] }, vai: thay, ba, be, ti. Cảnh diễn nằm trong hoathinh.js (DIEN).
    Chuyện của câu cổ thì dựng bối cảnh thời xưa, ví dụ cũng lấy gương người xưa. an: lời không hiện phụ đề vì đã có chữ lớn.
    doc: cách đọc khác với phụ đề (bỏ dấu phẩy cho liền mạch).
+   nhanh: hệ số tốc độ của câu nói (1.1 là nhanh hơn 10%).
    Đổi lời thì thu lại bằng cong-cu/thu_phim.py */
 const KICH = {
-maisat: { an: ['c1'], doc: { a2: 'Bà đang mài thanh sắt này thành cây kim để may vá cháu ạ.' }, thoai: {
-  m1: ['thay', 'Thanh sắt to thế này, mài thành cây kim được không nhỉ?'],
+maisat: { an: ['m1', 'c1'], doc: { a2: 'Bà đang mài thanh sắt này thành cây kim để may vá cháu ạ.', g1: 'Còn bạn Tí tập thổi sáo mới hai hôm đã kêu:' }, nhanh: { g1: 1.14, g3: 1.1 }, thoai: {
+  m1: ['thay', 'Có công mài sắt, có ngày nên kim!'],
   s1: ['thay', 'Ngày xưa, trong một gia đình nọ, có một cậu bé rất lười học.'],
   s2: ['be', 'Khó quá, cháu không học nữa đâu!'],
   s3: ['thay', 'Bà thấy vậy, bèn mang ra một thanh sắt to, rồi ngồi mài trước sân.'],

@@ -69,6 +69,14 @@ def lech_o(n, t):
     return r
 
 
+def lech_dau(n, t):
+    """số thứ tự các tiếng đúng vần mà sai dấu thanh (đồ nghe ra đô)"""
+    A, B, r = sach(t).split(), sach(n).split(), []; dau = lambda w: [c for c in unicodedata.normalize('NFD', w) if c in '\u0300\u0301\u0303\u0309\u0323']
+    for op, a, b, c, d in SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
+        if op == 'replace': r += [i for i in range(a, b) if c + i - a < d and van(B[c + i - a]) == van(A[i]) and dau(B[c + i - a]) != dau(A[i])]
+    return r
+
+
 def giong_nam(p):
     """phiên âm giọng Bắc -> giọng Nam: d, gi đọc như y; ngã đọc như hỏi; n, t cuối sau a, ă, â, ơ, ư, o đọc như ng, c"""
     p = p.replace('z', 'j').replace('5', '4')
@@ -110,10 +118,10 @@ def thu(t):
         if len(on) < 4800: continue
         b = b[:on[-1] + 4800]; n, _ = nghe(logp(np.r_[np.zeros(4800, 'f4'), b])); d = SequenceMatcher(None, sach(n), sach(t), autojunk=False).ratio()
         dau = SequenceMatcher(None, sach(n)[:12], sach(t)[:12], autojunk=False).ratio(); nhanh = len(t) / (len(b) / 48000)
-        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); sai = lech_o(n, t); diem -= .3 * len(sai) / max(4, len(sach(t).split()))
+        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); sai = lech_o(n, t) + dau_; diem -= .3 * len(sai) / max(4, len(sach(t).split()))
         if tot is None or diem > tot[0]: tot = (diem, b, sai)
         for i in sai: DOC[i] = (DOC.get(i, 0) + 1) % 4
-        if tot[2] and lan < 5: continue
+        if tot[2] and lan < (5 if lech_o(n, t) else 4): continue
         if tot[0] > (.9 if len(t) > 25 else .84) or lan > 2 and tot[0] > .8: break
     if tot is None: return t, -1
     d, b, sai = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = np.clip(soxr.resample(b, 48000, SR), -1, 1)

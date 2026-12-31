@@ -26,16 +26,16 @@ def moc(b, t):
 
 
 def mot(a):
-    vai, t = a; T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
-    if cao != 1:
-        q = f"{p}_{cao}.mp3"; r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.mp3', '-af', f'rubberband=pitch={cao}:formant=shifted', '-ar', '24000', '-b:a', '48k', '-map_metadata', '-1', '-y', q], capture_output=True, text=True); assert not r.returncode, r.stderr; b = open(q, 'rb').read()
-    return [o['n'], base64.b64encode(b).decode(), d, moc(b, t)]
+    vai, t, nhanh = a; T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
+    if cao != 1 or nhanh != 1:
+        q = f"{p}_{cao}_{nhanh}.mp3"; r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.mp3', '-af', f'rubberband=pitch={cao}:tempo={nhanh}:formant=shifted', '-ar', '24000', '-b:a', '48k', '-map_metadata', '-1', '-y', q], capture_output=True, text=True); assert not r.returncode, r.stderr; b = open(q, 'rb').read()
+    return [round(o['n'] / nhanh), base64.b64encode(b).decode(), d, moc(b, t)]
 
 
 if __name__ == '__main__':
-    K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,Object.fromEntries(Object.entries(k.thoai).map(([j,[v,t]])=>[j,[v,(k.doc||{{}})[j]||t]]))]))))"]))
+    K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,Object.fromEntries(Object.entries(k.thoai).map(([j,[v,t]])=>[j,[v,(k.doc||{{}})[j]||t,(k.nhanh||{{}})[j]||1]]))]))))"]))
     for i in sys.argv[1:] or K:
-        A = [(v, t.replace('…', '')) for v, t in K[i].values()]
+        A = [(v, t.replace('…', ''), n) for v, t, n in K[i].values()]
         with ProcessPoolExecutor(2) as x: R = list(x.map(mot, A))
         open(f'{D}/../site/giong/phim_{i}.js', 'w').write('napGiong({\n' + ',\n'.join(f'"phim_{i}.{k}":"{r[0]}|{r[1]}","phim_{i}.{k}#":"{r[3]}"' for k, r in zip(K[i], R)) + '\n});\n')
-        for (k, (v, t)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')
+        for (k, (v, t, _)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')
