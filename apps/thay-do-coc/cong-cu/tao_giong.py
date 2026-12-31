@@ -56,7 +56,7 @@ def hut(n, t):
 
 
 # Chữ ô, ơ đứng cuối tiếng hay bị máy đọc khép thành u, ư (hồ → hù). Mỗi lượt đọc thử một cách phiên âm cho những tiếng nghe còn sai.
-O = re.compile(r'(o|əː)(?=(?:[ɜ0-9]|ŋ͡m|ŋ|k͡p|k)*[.,!?;:]*$)'); CACH = {0: {'o': 'ow', 'əː': 'əː'}, 1: {'o': 'ɔo', 'əː': 'əːə'}, 2: {'o': 'o', 'əː': 'ɐəː'}, 3: {'o': 'oː', 'əː': 'əː'}}; DOC = {}
+O = re.compile(r'(o|əː)(?=(?:[ɜ0-9]|ŋ͡m|ŋ|k͡p|k)*[.,!?;:]*$)'); CACH = {0: {'o': 'ow', 'əː': 'əː'}, 1: {'o': 'oː', 'əː': 'əːə'}, 2: {'o': 'o', 'əː': 'əː'}, 3: {'o': 'oo', 'əː': 'əːə'}}; DOC = {}
 van = lambda w: re.sub(r'^(ngh|ng|nh|ch|th|tr|kh|ph|gh|gi|qu|[bcdđghklmnpqrstvx])', '', unicodedata.normalize('NFC', ''.join(c for c in unicodedata.normalize('NFD', w) if c not in '\u0300\u0301\u0303\u0309\u0323')))
 
 
@@ -74,6 +74,18 @@ def lech_dau(n, t):
     A, B, r = sach(t).split(), sach(n).split(), []; dau = lambda w: [c for c in unicodedata.normalize('NFD', w) if c in '\u0300\u0301\u0303\u0309\u0323']
     for op, a, b, c, d in SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
         if op == 'replace': r += [i for i in range(a, b) if c + i - a < d and (A[i] == 'nhé' or van(B[c + i - a]) == van(A[i]) and dau(B[c + i - a]) != dau(A[i]))]
+    return r
+
+
+def lech_mieng(b, t):
+    """số thứ tự các tiếng vần ô mà miệng mở sai (đồ thành đò hay đù): đo F1 giữa nguyên âm; trong bản ghi thật, ô chừng 490 đến 625 Hz, o từ 650 Hz. b: sóng 48000 Hz"""
+    import parselmouth
+    W = sach(t).split(); I = [i for i, w in enumerate(W) if van(w) == 'ô']
+    if not I: return []
+    lp = logp(b); k = len(b) / 48000 / len(lp); m = [i * k for i in khop(lp, t)] + [len(b) / 48000]; x = parselmouth.Sound(b.astype('f8'), 48000); f = x.to_formant_burg(time_step=.005, max_number_of_formants=5, maximum_formant=5500); p = x.to_pitch_ac(time_step=.005, pitch_floor=120, pitch_ceiling=600); e = np.convolve(np.abs(b), np.ones(960) / 960, 'same'); r = []
+    for i in I:
+        a, c = m[i], min(m[i + 1], m[i] + .4); dinh = e[int(a * 48000):int(c * 48000) + 1].max(); F = [f.get_value_at_time(1, u) for u in np.arange(a + .03, c, .005) if e[min(len(e) - 1, int(u * 48000))] > .35 * dinh and (p.get_value_at_time(u) or 0) > 0]; n = len(F)
+        if n > 5 and not 420 <= np.nanmedian(F[int(n * .3):int(n * .85)]) <= 640: r.append(i)
     return r
 
 
@@ -121,11 +133,11 @@ def thu(t):
         if len(on) < 4800: continue
         b = b[:on[-1] + 4800]; n, _ = nghe(logp(np.r_[np.zeros(4800, 'f4'), b])); d = SequenceMatcher(None, sach(n), sach(t), autojunk=False).ratio()
         dau = SequenceMatcher(None, sach(n)[:12], sach(t)[:12], autojunk=False).ratio(); nhanh = len(t) / (len(b) / 48000)
-        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); sai = lech_o(n, t) + dau_; diem -= .3 * len(sai) / max(4, len(sach(t).split())); diem += CHON(b, t) if CHON else 0
+        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); mieng = [] if MIEN or not GIONG.endswith('.npz') else lech_mieng(b, t); sai = sorted({*lech_o(n, t), *dau_, *mieng}); diem -= .3 * len(sai) / max(4, len(sach(t).split())); diem += CHON(b, t) if CHON else 0
         if tot is None or diem > tot[0]: tot = (diem, b, sai)
         for i in sai: DOC[i] = (DOC.get(i, 0) + 1) % 4
         if CHON: continue
-        if tot[2] and lan < (5 if lech_o(n, t) else 4): continue
+        if tot[2] and lan < (6 if lech_o(n, t) or mieng else 4): continue
         if tot[0] > (.9 if len(t) > 25 else .84) or lan > 2 and tot[0] > .8: break
     if tot is None: return t, -1
     d, b, sai = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = np.clip(soxr.resample(b, 48000, SR), -1, 1)
