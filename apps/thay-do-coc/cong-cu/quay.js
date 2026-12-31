@@ -33,7 +33,7 @@ function dongHoGia() {
   await Promise.all(bs.map(b => b.close())); sv.close();
   const giay = n / FPS, sr = tieng[0].sr, am = new Float32Array(Math.ceil(giay * sr)); for (const o of tieng) { const x = Buffer.from(o.pcm, 'base64'), i = new Int16Array(x.buffer.slice(x.byteOffset, x.byteOffset + x.length)), s = Math.round(o.luc / 1000 * sr); for (let j = 0; j < i.length; j++) if (s + j >= 0 && s + j < am.length) am[s + j] += i[j] / 32768; }
   fs.writeFileSync(path.join(tam, 'am.f32'), Buffer.from(am.buffer));
-  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tam, '%06d.jpg'), '-f', 'f32le', '-ar', String(sr), '-ac', '1', '-i', path.join(tam, 'am.f32'), '-vf', 'setsar=1,format=yuv420p', '-af', 'loudnorm=I=-15:TP=-1.5,aresample=48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '160k', '-t', giay.toFixed(2), '-movflags', '+faststart', ra], { encoding: 'utf8' });
+  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tam, '%06d.jpg'), '-f', 'f32le', '-ar', String(sr), '-ac', '1', '-i', path.join(tam, 'am.f32'), '-vf', 'setsar=1,format=yuv420p', '-af', 'loudnorm=I=-15:TP=-1.5,aresample=48000', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-c:a', 'aac', '-b:a', '160k', '-t', giay.toFixed(2), '-movflags', '+faststart', ra], { encoding: 'utf8' });
   fs.rmSync(tam, { recursive: true, force: true }); if (r.status) { console.error(r.stderr); process.exit(1); }
   console.log(`${ra}: ${giay.toFixed(1)} giây, ${n} khung, ${tieng.length} đoạn tiếng, ${(fs.statSync(ra).size / 1e6).toFixed(1)} MB${loi.length ? ', LỖI ' + loi : ''}`);
 })();
