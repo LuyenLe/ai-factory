@@ -40,6 +40,7 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 - Cụm đi liền thì đọc liền, đừng để dấu phẩy cắt: "các cháu ạ", "văn hay chữ tốt". Phụ đề có thể giữ dấu phẩy, bản đọc bỏ đi (mục `doc`).
 - Nghe kỹ chữ dễ sai: "đồ" thành "đô" hay "đò", dấu ngã, "nhé", chữ có vần "o". Máy chấm được chữ, không chấm được hay dở: phải nói với chủ app là cần nghe lại.
 - Nền chỉ có tiếng chim, sáo trúc, tiếng thiên nhiên, nhỏ hơn lời nhiều. Tiếng động khớp hình (rắc, cọc, bước chân, nước).
+- Đổi nhịp và cao độ của giọng bằng một lượt PSOLA (`mot_luot` trong `tao_giong.py`), không dùng rubberband: nó làm nhòe phụ âm đầu, "con" nghe ra "không". Tiếng không dấu bị vút lên ("bây giờ" nghe ra "bấy giờ") thì `lech_bang` bắt được và ép ngang lại.
 
 ## Hình: danh sách soát bằng mắt
 

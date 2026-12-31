@@ -32,11 +32,23 @@ def mo():
         if g.endswith('.npz'): z = np.load(g); V._preset_voices[g] = {'description': '', 'gender': '', 'style': '', 'speaker_emb': z['emb'], 'codes': z['codes']}  # giọng riêng, xem giong_rieng.py
 
 
-def logp(a):
+def logp_(a):
     import soxr
     a = soxr.resample(a, 48000, 16000).astype('f4'); a = (a - a.mean()) / np.sqrt(a.var() + 1e-7)
     z = C.run(None, {C.get_inputs()[0].name: a[None]})[0][0]; z = z - z.max(1, keepdims=True)
     return z - np.log(np.exp(z).sum(1, keepdims=True))
+
+
+NHO = {}
+
+
+def logp(a):
+    """như logp_, nhớ 6 bản gần nhất vì mỗi bản thu bị nghe đi nghe lại nhiều lần"""
+    k = (len(a), hash(np.asarray(a, 'f4').tobytes()))
+    if k not in NHO:
+        if len(NHO) > 5: NHO.pop(next(iter(NHO)))
+        NHO[k] = logp_(a)
+    return NHO[k]
 
 
 def nghe(lp):
@@ -178,8 +190,8 @@ def thu(t):
     return t, float(d)
 
 
-def uon(c, t, n, moc, luc=1, lan=0, cham=1):
-    """giọng có lúc nhanh lúc chậm, lúc cao lúc thấp: cắt ở chỗ nghỉ thành từng cụm, mỗi cụm đổi nhẹ cao độ (tối đa .9 nửa cung) và tốc độ (tối đa 7%)"""
+def cum(c, t, n, moc, luc=1, lan=0):
+    """giọng có lúc nhanh lúc chậm, lúc cao lúc thấp: chia câu ở chỗ nghỉ thành từng cụm, mỗi cụm đổi nhẹ cao độ (tối đa .9 nửa cung) và tốc độ (tối đa 7%) -> [(từ giây, tới giây, nửa cung, tốc độ)]"""
     from random import Random
     w = 120; e = np.convolve(np.abs(c), np.ones(240) / 240, 'same')[::w]; im = e < .006; cat, s = [], None  # chỗ nghỉ dài hơn 0,12 giây
     for i, x in enumerate(np.r_[im, False]):
@@ -193,12 +205,47 @@ def uon(c, t, n, moc, luc=1, lan=0, cham=1):
         x, y = cho(a / SR), cho(b / SR); y = next((k for k in range(max(x, y - 5), min(len(t), y + 6)) if t[k] in '.!?…:,;'), y); dau = next((k for k in t[y:] if k in '.!?…'), '.'); het = t[y] in '.!?…'; dai = len(t[x:y].split())
         cao = {'?': .4, '!': .5}.get(dau, 0) + (.25 if a == 0 else -.1) - (.35 if het and dau == '.' else 0) + ngau.uniform(-.25, .25)
         nhanh = 1 + {'?': .01, '!': .03}.get(dau, 0) + (.03 if dai > 7 else -.03 if dai < 4 else 0) - (.025 if het and len(B) > 2 else 0) + ngau.uniform(-.02, .02)
-        cao, nhanh = float(np.clip(cao, -.9, .9)) * luc, 1 + (float(np.clip(nhanh, .93, 1.07)) - 1) * luc; z = c[a:b]
-        if len(z) > .3 * SR:
-            z = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'rubberband=pitch={2 ** ((cao + HA) / 12):.5f}:tempo={nhanh * cham:.4f}:formant=preserved:pitchq=quality', '-f', 'f32le', '-'], input=z.astype('<f4').tobytes(), capture_output=True, check=True).stdout, '<f4').copy()
-            k = min(120, len(z) // 4); z[:k] *= np.linspace(0, 1, k); z[-k:] *= np.linspace(1, 0, k)
-        ra.append(z)
-    return np.concatenate(ra)
+        ra.append((a / SR, b / SR, float(np.clip(cao, -.9, .9)) * luc, 1 + (float(np.clip(nhanh, .93, 1.07)) - 1) * luc))
+    return ra
+
+
+def bang(x, t):
+    """các tiếng không dấu trong sóng x (SR): [(thứ tự, từ giây, tới giây, cao hơn mức giữa của câu bao nhiêu nửa cung, từ đầu tới cuối lên bao nhiêu)]"""
+    import parselmouth
+    W = sach(t).split(); I = [i for i, w in enumerate(W) if not any(c in '\u0300\u0301\u0303\u0309\u0323' for c in unicodedata.normalize('NFD', w))]
+    if not I: return []
+    m = moc_tieng(x, t) + [len(x) / SR]; y = parselmouth.Sound(x.astype('f8'), SR).to_pitch_ac(time_step=.005, pitch_floor=FMIN, pitch_ceiling=FMAX); tt = y.xs(); F = y.selected_array['frequency']; e = np.convolve(np.abs(x), np.ones(480) / 480, 'same'); r = []
+    if not (F > 0).any(): return []
+    giua = np.median(F[F > 0])
+    for i in I:
+        J = np.where((tt >= m[i] - .02) & (tt < min(m[i + 1] - .03, m[i] + .4)))[0]
+        if len(J) < 8: continue
+        E = e[np.minimum(len(e) - 1, (tt[J] * SR).astype(int))]; q = int(np.argmin(E[:max(1, len(J) * 2 // 5)]))
+        if E[q] < .6 * E.max(): J, E = J[q:], E[q:]  # bỏ phần đuôi của tiếng đứng trước
+        J = J[(F[J] > 0) & (E > .3 * E.max())]
+        if len(J) < 8: continue
+        f = 12 * np.log2(F[J] / giua); n = len(f); u, v, w = (np.median(f[int(n * a):int(n * b) + 1]) for a, b in ((.15, .4), (.4, .7), (.7, .95))); r.append((i, float(tt[J[0]]), float(tt[J[-1]]), float(v), float(w - u) if v - u > (w - u) / 5 else 0.))
+    return r
+
+
+FMIN, FMAX = (75, 420) if float(os.environ.get('THAP', 0)) else (130, 600)  # THAP=1: giọng trầm của bản người lớn
+lech_bang = lambda B, len_=1.6, cao=5.5: [b for b in B if b[4] > len_ or b[3] > cao]  # tiếng không dấu mà vút lên như dấu sắc (bây giờ nghe ra bấy giờ), hay cao vọt
+
+
+def mot_luot(c, C, cham, k, san):
+    """đổi cao độ và nhịp trong MỘT lượt PSOLA cho cả câu: rubberband làm nhòe phụ âm đầu (con nghe ra không), còn tổng hợp nhiều lần thì rè.
+    C: các cụm; cham: tốc độ chung; k: nới độ lên xuống; san: [(từ giây, tới giây, cao)] các tiếng không dấu cần đọc ngang"""
+    import parselmouth
+    from parselmouth.praat import call
+    y = parselmouth.Sound(c.astype('f8'), SR); M = call(y, 'To Manipulation', .01, FMIN - 10, FMAX); P = call(M, 'Extract pitch tier'); A = [(call(P, 'Get time from index', i), call(P, 'Get value at index', i)) for i in range(1, int(call(P, 'Get number of points')) + 1)]
+    if not A: return c
+    m = np.median([v for _, v in A]); call(P, 'Remove points between', 0, y.duration); D = call('Create DurationTier', 'd', 0, y.duration)
+    for a, v in A:
+        v = m * (v / m) ** k; s = next((h for u, w, h in san if u - .015 <= a <= w + .015), None)
+        if s is not None: v = m * 2 ** (min(3.5, max(-1, s - .5)) / 12)
+        call(P, 'Add point', a, v * 2 ** ((next((q[2] for q in C if q[0] <= a < q[1]), 0) + HA) / 12))
+    for a, b, _, n in C: call(D, 'Add point', a + .002, 1 / (n * cham)); call(D, 'Add point', b - .002, 1 / (n * cham))
+    call([M, P], 'Replace pitch tier'); call([M, D], 'Replace duration tier'); return call(M, 'Get resynthesis (overlap-add)').values[0].astype('f4')
 
 
 def khop(lp, t):
@@ -232,16 +279,11 @@ def cham_lai(x, t, nhat=4.6):
 
 
 def rong(x, dich=10.8):
-    """nới độ lên xuống của câu cho tới chừng 10,8 nửa cung, nhiều nhất là gấp 1,35"""
+    """cần nới độ lên xuống của câu bao nhiêu để tới chừng 10,8 nửa cung, nhiều nhất là gấp 1,35"""
     import parselmouth
-    from parselmouth.praat import call
-    y = parselmouth.Sound(x.astype('f8'), SR); F = y.to_pitch_ac(time_step=.01, pitch_floor=130, pitch_ceiling=550).selected_array['frequency']; F = F[F > 0]
-    if len(F) < 60: return x
-    h = 12 * np.log2(F / np.median(F)); k = float(np.clip(dich / (np.percentile(h, 92) - np.percentile(h, 8)), 1, 1.35))
-    if k < 1.04: return x
-    M = call(y, 'To Manipulation', .01, 120, 600); T = call(M, 'Extract pitch tier'); A = [(call(T, 'Get time from index', i), call(T, 'Get value at index', i)) for i in range(1, int(call(T, 'Get number of points')) + 1)]; m = np.median([v for _, v in A]); call(T, 'Remove points between', 0, y.duration)
-    for a, v in A: call(T, 'Add point', a, m * (v / m) ** k)
-    call([M, T], 'Replace pitch tier'); return call(M, 'Get resynthesis (overlap-add)').values[0].astype('f4')
+    F = parselmouth.Sound(x.astype('f8'), SR).to_pitch_ac(time_step=.01, pitch_floor=FMIN, pitch_ceiling=FMAX - 50).selected_array['frequency']; F = F[F > 0]
+    if len(F) < 60: return 1
+    h = 12 * np.log2(F / np.median(F)); return float(np.clip(dich / (np.percentile(h, 92) - np.percentile(h, 8)), 1, 1.35))
 
 
 def ke(x, t):
@@ -268,15 +310,20 @@ def hoan(t):
     """bản thu gốc (.flac) -> uốn giọng -> mp3 dùng trong app; đổi cách uốn thì chỉ cần chạy lại bước này"""
     import soxr
     p = tep(t); o = json.load(open(p + '.goc')); c = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.flac', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, '<f4').copy()
-    ro = lambda a: SequenceMatcher(None, sach(nghe(logp(np.r_[np.zeros(4800, 'f4'), soxr.resample(a, SR, 48000)]))[0]), sach(t), autojunk=False).ratio()
-    mo(); goc, tot, cham = ro(c), None, cham_lai(c, t)
-    for luc, lan in ((.6, 0), (.6, 1), (.4, 2)):  # uốn xong nghe lại; kém rõ hơn bản gốc thì thử kiểu khác, uốn nhẹ hơn
-        u = uon(c, t, o['nghe'], o['moc'], luc, lan, cham); d = ro(u)
-        if tot is None or d > tot[0]: tot = d, u
-        if d >= goc - .02: break
-    c = tot[1] if tot[0] >= goc - .05 else c; k = ke(rong(c) if len(sach(t).split()) > 3 else c.copy(), t); k = k if ro(k) >= tot[0] - .06 else ke(c.copy(), t); c = k if ro(k) >= tot[0] - .06 else c; m = 240; c[:m] *= np.linspace(0, 1, m); c[-m:] *= np.linspace(1, 0, m)
+    mo(); W = sach(t).split(); mp = lambda a: soxr.resample(a, SR, 48000)
+    def diem(a):
+        """nghe rõ tới đâu (chữ cái và cả tiếng), trừ điểm cho tiếng không dấu bị vút lên và ô, ngã, nhé chưa chuẩn"""
+        h = sach(nghe(logp(np.r_[np.zeros(4800, 'f4'), mp(a)]))[0]); b = lech_bang(bang(a, t)); s = SequenceMatcher(None, h, sach(t), autojunk=False).ratio() + sum(q.size for q in SequenceMatcher(None, h.split(), W, autojunk=False).get_matching_blocks()) / len(W)
+        return s / 2 - .12 * len(b) - (.08 * (len(lech_mieng(mp(a), t)) + len(lech_nga(mp(a), t)) + len(lech_nhe(mp(a), t))) if GIONG.endswith('.npz') and not MIEN else 0), [q[0] for q in b]
+    goc, cham, k0, G, tot = diem(c)[0], cham_lai(c, t), rong(c) if len(W) > 3 else 1, bang(c, t), None; san = {b[0] for b in lech_bang(G, 1.2, 4.5)}
+    for luc, lan, k in ((.6, 0, k0), (.6, 1, k0), (.4, 2, k0 ** .5), (.2, 3, 1)):  # chỉnh xong nghe lại; kém bản gốc thì chỉnh nhẹ hơn
+        u = ke(mot_luot(c, cum(c, t, o['nghe'], o['moc'], luc, lan), cham, k, [(b[1], b[2], b[3]) for b in G if b[0] in san]), t); d, b = diem(u)
+        if tot is None or d > tot[0] + .01: tot = d, u
+        if d >= goc - .01 and not b: break
+        san |= set(b)
+    c = tot[1].copy() if tot[0] >= goc - .06 else ke(c, t); m = 240; c[:m] *= np.linspace(0, 1, m); c[-m:] *= np.linspace(1, 0, m)
     x = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '48k', '-map_metadata', '-1', '-f', 'mp3', '-'], input=(np.clip(c, -1, 1) * 32767).astype('<i2').tobytes(), capture_output=True, check=True).stdout
-    open(p + '.mp3', 'wb').write(x); json.dump({'d': o['d'], 'n': len(c), 't': t}, open(p + '.tmp', 'w'), ensure_ascii=False); os.rename(p + '.tmp', p + '.json')
+    open(p + '.mp3', 'wb').write(x); json.dump({'d': o['d'], 'n': len(c), 't': t, 'k': round(max(tot[0], goc), 3)}, open(p + '.tmp', 'w'), ensure_ascii=False); os.rename(p + '.tmp', p + '.json')
     return t, o['d']
 
 
