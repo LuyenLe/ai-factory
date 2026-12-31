@@ -69,3 +69,5 @@ Một phần tự viết, phần còn lại lấy từ bộ VIVID (ReML-AI, gi�
 ## Dữ liệu
 
 Tiến độ lưu trên máy, và trong vùng riêng của tài khoản khi mở trên claude.ai. Nút "Nhờ cô góp ý" gửi bài viết của con cho Claude; chỉ gửi khi bấm nút.
+
+Hình cô giáo Vành Khuyên (`site/hinh/*.webp`) là bộ hình của chủ app, cùng với tiếng đọc bằng giọng riêng đều **không để trong kho mã** khi kho còn công khai. Muốn chạy app từ kho thì chép hai phần này vào `site/hinh/` và `site/giong/`.
