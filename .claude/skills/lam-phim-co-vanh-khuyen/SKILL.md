@@ -18,7 +18,7 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 5. **Soát bằng máy:** `node cong-cu/soat_phim.js <mã> doc` (thêm `4,5` để soát riêng cảnh 4 và 5). Sửa đến khi chỉ còn chỗ cố ý.
 6. **Soát bằng mắt** ảnh ghép theo danh sách bên dưới. Máy không thấy được tay cầm sai hay dáng gượng.
 7. Có giọng thật rồi thì **soát lại cả phim** (mốc chữ đổi theo giọng), xem điểm từng câu thu; câu điểm thấp thì thu lại.
-8. **Xuất:** `node cong-cu/quay.js c:<mã> doc <tệp.mp4>` (chạy nền, khoảng 6 phút). Xem ảnh ghép của tệp đã xuất và đo độ to (khoảng −15 LUFS) rồi mới gửi.
+8. **Xuất:** `node cong-cu/quay.js c:<mã> doc <tệp.mp4>` (chạy nền, khoảng 6 phút). Xem ảnh ghép của tệp đã xuất và đo độ to (khoảng −15 LUFS, đỉnh dưới −1 dB để không rè) rồi mới gửi.
 9. Chủ app góp ý chỗ nào: sửa, **thêm quy tắc vào tệp này**, và nếu máy đo được thì thêm phép đo vào `soat_phim.js`.
 
 ## Chuyện kể
