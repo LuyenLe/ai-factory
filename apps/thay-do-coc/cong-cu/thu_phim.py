@@ -45,8 +45,8 @@ def nhip(x, sr, so):
 
 
 def diem_ke(b, t):
-    """bản ghi giọng đọc thật của cô: 3,2 đến 4,2 tiếng mỗi giây, lên xuống 6 đến 9 nửa cung; lượt thu nào gần như thế thì được chọn"""
-    r, h = nhip(b, 48000, len(T.sach(t).split())); return -.12 * max(0, abs(r - 3.7) - .3) - .02 * max(0, 7 - h) - .02 * max(0, h - 10)
+    """bản ghi giọng đọc thật của cô: 3,8 đến 4,6 tiếng mỗi giây, lên xuống 7 đến 10 nửa cung; lượt thu nào gần như thế thì được chọn"""
+    r, h = nhip(b, 48000, len(T.sach(t).split())); return -.12 * max(0, abs(r - 4.2) - .4) - .02 * max(0, 7 - h) - .02 * max(0, h - 10)
 
 
 def ke(t):
