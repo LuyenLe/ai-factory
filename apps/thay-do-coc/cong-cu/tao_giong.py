@@ -45,12 +45,21 @@ def nghe(lp):
 sach = lambda t: re.sub(r'\s+', ' ', re.sub(r'[^\w\s]', ' ', unicodedata.normalize('NFC', t.lower()))).strip()
 
 
+tron = lambda t: ''.join(c for c in unicodedata.normalize('NFD', sach(t)).replace('đ', 'd') if not unicodedata.combining(c)).replace(' ', '')
+
+
+def hut(n, t):
+    """mất chữ đầu hoặc chữ cuối: so vài chữ cái đầu, cuối, bỏ dấu"""
+    a, b = tron(n), tron(t); r = lambda x, y: SequenceMatcher(None, x, y, autojunk=False).ratio()
+    return min(r(a[:7], b[:7]), r(a[-7:], b[-7:])) < .62 or not .84 < len(a) / max(1, len(b)) < 1.2
+
+
 def thu(t):
     import soxr
     p = tep(t)
     if os.path.exists(p + '.json'): return t, json.load(open(p + '.json'))['d']
     mo(); tot = None
-    for lan in range(4):
+    for lan in range(9):
         a = np.asarray(V.infer(DAN + t, voice=GIONG, temperature=.7), 'f4').ravel(); lp = logp(a); h, moc = nghe(lp); k = len(a) / len(lp)
         # tìm chỗ hết câu dẫn: quãng lặng đầu tiên sau tiếng "này"
         e = np.convolve(np.abs(a), np.ones(480) / 480, 'same')[::48]; g = np.where(e[:2600] < .012)[0]; doan, s = [], None
@@ -65,9 +74,9 @@ def thu(t):
         if len(on) < 4800: continue
         b = b[:on[-1] + 4800]; n, _ = nghe(logp(np.r_[np.zeros(4800, 'f4'), b])); d = SequenceMatcher(None, sach(n), sach(t), autojunk=False).ratio()
         dau = SequenceMatcher(None, sach(n)[:12], sach(t)[:12], autojunk=False).ratio(); nhanh = len(t) / (len(b) / 48000)
-        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0)
+        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0)
         if tot is None or diem > tot[0]: tot = (diem, b)
-        if tot[0] > (.9 if len(t) > 25 else .84): break
+        if tot[0] > (.9 if len(t) > 25 else .84) or lan > 2 and tot[0] > .8: break
     if tot is None: return t, -1
     d, b = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = soxr.resample(b, 48000, SR); m = 240; c[:m] *= np.linspace(0, 1, m); c[-m:] *= np.linspace(1, 0, m)
     x = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '40k', '-map_metadata', '-1', '-f', 'mp3', '-'], input=(np.clip(c, -1, 1) * 32767).astype('<i2').tobytes(), capture_output=True, check=True).stdout
