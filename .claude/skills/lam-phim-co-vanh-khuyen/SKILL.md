@@ -12,6 +12,7 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 ## Các bước, theo đúng thứ tự
 
 1. **Kịch bản, rồi chờ duyệt.** Gửi lời thoại bằng chữ, đánh dấu ai nói. Chưa duyệt lời thì chưa vẽ. Khi chủ app sửa câu, dùng đúng câu đó, chỉ chữa lỗi gõ và báo đã chữa chữ nào.
+   Lời đã duyệt thì gửi **bảng thao tác đánh số** (mỗi cảnh: ai, làm gì, nét mặt, khung hình, bao nhiêu giây). Chủ app vẽ mẫu hoặc tạo hình rồi đưa lại; không tự vẽ nhân vật mới. Nhân vật, bối cảnh được đổi giữa các phim, nhưng trong một phim phải giữ nguyên.
 2. **Lời vào `site/kich.js`**, mã phim là mã của câu trong app. Câu nào chữ lớn đã hiện nguyên câu thì ghi vào `an` để khỏi trùng phụ đề.
 3. **Lời giả để dựng hình ngay:** `node cong-cu/loi_gia.js <mã>`. Thu giọng thật chạy nền cùng lúc: `thu_phim.py <mã>` (cách chạy ở đầu tệp).
 4. **Dựng cảnh trong `site/phim_<mã>.js`**, thêm tệp vào `site/index.html`. Lấy `phim_motcay.js` làm khuôn; đồ nghề chung ở `HOATHINH.BO`, nhân vật ở `site/nguoixua.js`.
