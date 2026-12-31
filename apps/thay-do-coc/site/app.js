@@ -286,16 +286,18 @@ function canhPhim(c) { const sk = $('#sk'), h = $('#qhinh'); sk.classList.toggle
   const v = h.querySelector('svg'); if (v && c.muc !== undefined) requestAnimationFrame(() => v.setAttribute('class', 'tr t' + c.muc)); if (sk.dataset.mat !== c.mat + !!c.to) { sk.dataset.mat = c.mat + !!c.to; $('#qmat').innerHTML = chim(c.mat); } $('#qnoi').innerHTML = `<span>${esc(c.noi)}</span>`; $('#qthan').innerHTML = `<div class="qv">${c.than}</div>`; vua($('#qthan')); }
 /* phim hoạt hình (kich.js, hoathinh.js): cùng nút điều khiển với bài giảng */
 const phimHH = x => x[0] === 'c' && KICH[x.slice(2)] ? x.slice(2) : '';
-async function chayHH(tu_) { const ten = phimHH(P.x), T = KICH[ten].thoai, C = HOATHINH.DIEN[ten], id = P.id = {}, con = () => P?.id === id && S.v === 'qchay', k_ = k => `phim_${ten}.${k}`; $('#qdk').hidden = true; await nap('phim_' + ten).catch(() => bao('Chưa tải được giọng đọc. Kiểm tra mạng rồi chạy lại.')); if (!con()) return;
-  P.dao?.tat(); const sk = $('#sk'), D = P.dao = HOATHINH.DAO(sk, { doc_: !!S.qp.d, ac: () => ac, dai: k => giayCua(k_(k)) }); khiDoc = k => { const v = T[k.split('.')[1]]; if (!v || S.v !== 'qchay') return; const ms = giayCua(k) * 1000; D.q.noi(v[0], ms); D.q.phude(v[0], KICH[ten].an?.includes(k.split('.')[1]) ? '' : esc(v[1]), ms); D.q.sau(ms, () => D.q.im()); };
+/* tiếng nền và tiếng động thật: gói giong/nen.js */
+const amNen = k => nap('nen').then(() => KHO['nen.' + k] ? clip('nen.' + k).then(c => c.a) : null);
+async function chayHH(tu_) { const ten = phimHH(P.x), T = KICH[ten].thoai, C = HOATHINH.DIEN[ten], id = P.id = {}, con = () => P?.id === id && S.v === 'qchay', k_ = k => `phim_${ten}.${k}`; $('#qdk').hidden = true; await Promise.all([nap('phim_' + ten), nap('nen').catch(() => {})]).catch(() => bao('Chưa tải được giọng đọc. Kiểm tra mạng rồi chạy lại.')); if (!con()) return;
+  P.dao?.tat(); const sk = $('#sk'), D = P.dao = HOATHINH.DAO(sk, { doc_: !!S.qp.d, ac: () => ac, am: amNen, dai: k => giayCua(k_(k)) }); khiDoc = k => { const v = T[k.split('.')[1]]; if (!v || S.v !== 'qchay') return; const ms = giayCua(k) * 1000; D.q.noi(v[0], ms, k.split('.')[1], v[1], KHO[k + '#']); D.q.phude(v[0], KICH[ten].an?.includes(k.split('.')[1]) ? '' : esc(v[1]), ms); D.q.sau(ms, () => D.q.im()); };
   if (!tu_) { D.dungCanh(C[0]); for (const n of [3, 2, 1]) { $('#qdem').innerHTML = `<b>${n}</b>`; await cho(800); if (!con()) return; } $('#qdem').innerHTML = ''; dispatchEvent(new Event('phimdau')); }
   try { P.khoa ||= await navigator.wakeLock?.request('screen'); } catch {} D.batNhac();
-  for (P.i = tu_ || 0; P.i < C.length; P.i++) { D.dungCanh(C[P.i]); for (const l of C[P.i].loi) { if (typeof l === 'number') await cho(l); else if (typeof l === 'function') l(D.q); else await doc([k_(l)]); if (!con()) return; } }
+  for (P.i = tu_ || 0; P.i < C.length; P.i++) { D.dungCanh(C[P.i]); for (const l of D.loiCanh()) { if (typeof l === 'number') await cho(l); else if (typeof l === 'function') l(D.q); else await doc([k_(l)]); if (!con()) return; } }
   D.tat(); dispatchEvent(new Event('phimhet')); P.i = 0; P.xong = 1; P.id = null; dkPhim('Hết phim.'); }
 async function chayPhim(tu_) { if (phimHH(P.x)) return chayHH(tu_);  const id = P.id = {}, con = () => P?.id === id && S.v === 'qchay'; $('#qdk').hidden = true;
   if (!tu_) { canhPhim(P.canh[0]); for (const n of [3, 2, 1]) { $('#qdem').innerHTML = `<b>${n}</b>`; await cho(800); if (!con()) return; } $('#qdem').innerHTML = ''; dispatchEvent(new Event('phimdau')); }
   try { P.khoa ||= await navigator.wakeLock?.request('screen'); } catch {}
-  P.dao?.tat(); const am = P.dao = HOATHINH.NEN(() => ac); am.bat();
+  P.dao?.tat(); const am = P.dao = HOATHINH.NEN(() => ac, amNen); am.bat();
   for (P.i = tu_ || 0; P.i < P.canh.length; P.i++) { const c = P.canh[P.i], sk = $('#sk'); canhPhim(c); if (P.i) am.keu(c.to ? 'trong' : 'vut');
     for (let n = 0; n < c.buoc.length; n++) { const b = c.buoc[n], t0 = Date.now(); let can = b.cho || 0; sk.querySelectorAll('[data-b]').forEach(e => e.classList.toggle('hien', +e.dataset.b <= n)); if (b.dap) { am.keu('ting'); sk.querySelector('.qo')?.classList.add('mo'); $('#qmat').innerHTML = chim('mung'); sk.dataset.mat = ''; }
       if (b.nghi) { can = b.nghi; $('#qnoi').insertAdjacentHTML('beforeend', `<i class="qnghi" style="animation-duration:${b.nghi}ms"></i>`); } if (b.theo) { const g = giayCua(b.theo) * 1.25; toChu(b.theo, g); can = g * 1000; }

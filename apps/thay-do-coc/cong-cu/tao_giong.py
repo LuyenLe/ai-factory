@@ -88,7 +88,7 @@ def thu(t):
 def dong_goi(g, d):
     os.makedirs(d, exist_ok=True)
     for f in os.listdir(d):
-        if f[:-3] not in g and not f.startswith('phim_'): os.remove(f'{d}/{f}')
+        if f[:-3] not in g and not f.startswith(('phim_', 'nen')): os.remove(f'{d}/{f}')
     for k, v in g.items():
         o = {i: f"{json.load(open(tep(t) + '.json'))['n']}|{base64.b64encode(open(tep(t) + '.mp3', 'rb').read()).decode()}" for i, t in v.items() if os.path.exists(tep(t) + '.json')}
         open(f'{d}/{k}.js', 'w').write('napGiong({\n' + ',\n'.join(f'{json.dumps(i)}:"{x}"' for i, x in o.items()) + '\n});\n')

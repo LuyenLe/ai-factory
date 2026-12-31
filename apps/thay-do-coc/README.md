@@ -22,7 +22,9 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 | `site/hoc2.js` | Bài viết theo lớp và đọc hiểu |
 | `kho/`, `site/kho/` | Kho tra cứu: nguồn và bản đã gộp (`python3 kho/nap_kho.py`) |
 | `site/noidung.js`, `site/lon.js` | Bài viết nội dung và màn hình người lớn |
-| `site/kich.js`, `site/hoathinh.js` | Kịch bản và nhân vật cho phim hoạt hình |
+| `site/kich.js`, `site/hoathinh.js` | Kịch bản, đạo diễn và các cảnh của phim hoạt hình |
+| `site/nguoixua.js`, `site/canhxua.js` | Nhân vật thời xưa có khung xương; cảnh làng quê, đêm trăng, nhà gỗ |
+| `site/giong/nen.js` | Tiếng nền: chim, suối, gió, dế, sáo trúc (`cong-cu/tao_nen.py`) |
 | `site/tranh.js` | Hình vẽ SVG |
 | `site/app.js`, `site/style.css`, `site/index.html` | Màn hình và luật ôn |
 | `site/giong/*.js` | Giọng đọc thu sẵn (mỗi câu, mỗi bài một gói) |
@@ -49,6 +51,8 @@ Góc bố mẹ → Quay video bài giảng: bài tự chạy như phim, khổ d�
     node cong-cu/quay.js h:v3ss doc ra.mp4       # ngữ pháp, viết văn
 
 Câu có kịch bản trong `kich.js` thì chạy thành phim hoạt hình (hiện có `maisat`). Thu giọng các vai: `python cong-cu/thu_phim.py maisat`.
+
+Tiếng nền luôn nhỏ hơn lời đọc chừng 15 dB trở lên. Tiếng chim, suối, gió, gà, dế, mài đá: [Mixkit](https://mixkit.co/license/#sfxFree) (Sound Effects Free License: dùng được trong video và sản phẩm bán, không phát lại riêng từng tiếng). Giai điệu sáo tự viết, tiếng nhạc cụ từ FluidR3 GM (giấy phép MIT).
 
 ## Giọng riêng
 
