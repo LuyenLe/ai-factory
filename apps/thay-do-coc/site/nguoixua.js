@@ -61,7 +61,7 @@ function tao(ten, them = {}) {
       /* nói: miệng theo độ to của tiếng, đầu và thân nhấn theo */
       const n = A.noi && A.noi(); if (n) { D.mo = n[0] * (c.gia ? .62 : .85); D.rong = n[1]; D.cuoi *= .6; D.dau += n[2] * 4; D.ng += n[2] * 1.2; D.may += n[2] * .35; }
       D.ng += Math.sin(tt * .9) * .7; D.dau += Math.sin(tt * .73 + 1) * 1.1; D.quay += Math.sin(tt * .41) * .05;
-      const N = Math.max(1, Math.ceil(dt / .009)), e = dt / N; for (const k in d0) { let [w, z] = LO(k); w *= nhanh[k] || nhanh['*'] || 1; for (let i = 0; i < N; i++) { v[k] += (w * w * (D[k] - s[k]) - 2 * z * w * v[k]) * e; s[k] += v[k] * e; } }
+      const N = Math.max(1, Math.ceil(dt / .009)), e = dt / N; for (const k in d0) { let [w, z] = LO(k); w = Math.min(Math.max(w, 80), w * (nhanh[k] || nhanh['*'] || 1)); /* quá 80 thì lò xo vỡ, người méo */ for (let i = 0; i < N; i++) { v[k] += (w * w * (D[k] - s[k]) - 2 * z * w * v[k]) * e; s[k] += v[k] * e; } }
       /* vạt áo, chỏm tóc trễ theo thân */
       const vx = cuX === undefined ? 0 : (s.x - cuX) / Math.max(dt, .001); cuX = s.x; for (let i = 0; i < N; i++) { vv += (90 * (kep(-vx * .05 - v.ng * .12, -16, 16) - vat) - 6 * vv) * e; vat += vv * e; }
       giat -= dt; if (giat < 0) { giat = 1.7 + ((Math.sin(tt * 91.7) + 1) * 1.5); vua = .17; } vua = Math.max(0, vua - dt); const chop = vua > 0 ? Math.sin(vua / .17 * Math.PI) : 0;

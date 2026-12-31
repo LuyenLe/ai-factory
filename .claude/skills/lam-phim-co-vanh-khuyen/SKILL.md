@@ -62,6 +62,15 @@ Chữ
 - Chữ lớn không đè đầu nhân vật; phụ đề không che chỗ đang có việc (chậu nước, luống rau, chân thuyền). Nâng hoặc lùi máy quay để chừa chỗ.
 - Phụ đề đủ dấu câu, tối đa bốn dòng (lời dài tự chia hai lượt).
 
+## Để phim cuốn (đang thử, chờ chủ app duyệt)
+
+Chủ app thấy bản đầu của phim bó đũa "chưa được hay lắm". Đem ảnh từng giây ra xem thì thấy: máy quay đứng xa suốt phim, người đứng thành hàng gần như không đổi dáng, mặt chỉ chiếm một phần nhỏ khung, phần ba dưới là cỏ trống, lời kể nói hộ hết việc.
+- **Mở bằng việc đang xảy ra**, không mở bằng người đứng yên: chuyện gay cấn hoặc buồn cười nhất nằm trong 2 giây đầu, rồi tên phim mới hiện.
+- **Đổi khung hình theo lời**: toàn cảnh, hai người, cận mặt người đang nói, cận phản ứng. Một khung không quá 3 đến 4 giây (`mayCat`).
+- **Diễn thay cho đứng**: mỗi câu lời kể có một việc nhìn thấy được, tắt tiếng vẫn hiểu. Nét mặt làm mạnh hơn đời thật.
+- Mỗi cảnh có **một chỗ bất ngờ hoặc buồn cười**, có tiếng động đi kèm.
+- Bản cảnh thử để ở `DIEN[tên].moi`, chạy với `THU=1`; so hai bản rồi mới thay cả phim.
+
 ## Mẹo dựng cảnh
 
 - `may: [[giây, x, y, phóng]]`: y càng âm thì hình càng xuống thấp. Phóng 1,0 thấy khoảng 1090 đơn vị bề ngang; chừa 90 đơn vị quanh tâm mỗi khuôn mặt.
