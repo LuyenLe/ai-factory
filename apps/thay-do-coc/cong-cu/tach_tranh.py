@@ -1,11 +1,12 @@
 """Biến một bảng tranh (nhiều ô, nền trắng) hoặc nhiều tranh rời thành nền và nhân vật tách riêng cho phim tranh động (site/phimanh.js).
    Dùng: python -I tach_tranh.py bang.webp thu_muc_ra [--mau thu_muc_co_m.onnx_va_isnetis.onnx] [--chi 4,5] [--them 1:130,610,480,732;4:710,455,990,732]
+   --bong 4,5: tranh có bong bóng thoại sát mép trên, không soi gương phần đó.
    --them: vùng (trái,trên,phải,dưới) có tay hoặc đồ cầm mà máy bỏ sót, để tô thêm vào lớp nhân vật.
    Ra: NN_nen.jpg (nền đã lấp chỗ nhân vật, nối thêm trời phía trên), NN_nguoi.webp (nhân vật, nền trong). Tranh của chủ app: không đẩy lên GitHub công khai."""
 import sys, os, numpy as np, onnxruntime as ort, cv2
 from PIL import Image
 A = sys.argv; vao, ra = A[1], A[2]; mau = A[A.index('--mau') + 1] if '--mau' in A else '.'; chi = [int(x) for x in A[A.index('--chi') + 1].split(',')] if '--chi' in A else None
-THEM = {}
+BONG = [int(x) for x in A[A.index('--bong') + 1].split(',')] if '--bong' in A else []; THEM = {}
 for x in (A[A.index('--them') + 1].split(';') if '--them' in A else []): k, v = x.split(':'); THEM.setdefault(int(k), []).append([int(z) for z in v.split(',')])
 O = ort.SessionOptions(); O.intra_op_num_threads = 3; O.enable_cpu_mem_arena = False; os.makedirs(ra, exist_ok=True)
 def khuc(v, dai):
@@ -44,5 +45,6 @@ for i, x in L:
     # nối trời phía trên (tổng cao 3,2 lần tranh) để có chỗ cho chữ lớn: soi gương phần trên tranh, bỏ bong bóng thoại và dấu "!", nhoè mạnh dần rồi về một dải trời
     c = nen[:h // 2].astype('u1'); a = cv2.resize(c, (w // t, h // 2 // t), interpolation=cv2.INTER_AREA); la = ((a.min(2) > 218) | ((a[..., 0] > 215) & (a[..., 2] < 130))).astype('u1'); la = cv2.dilate(la, np.ones((31, 31), 'u1')); a = cv2.inpaint(a, la, 5, cv2.INPAINT_TELEA)
     a = np.r_[a[::-1]]; cao_ = round(h * 2.2) - h // 2; a = np.r_[np.repeat(a[:1], cao_ // t + 1, 0), a]; mo = cv2.resize(cv2.GaussianBlur(cv2.GaussianBlur(a, (0, 0), 14, borderType=cv2.BORDER_REPLICATE), (0, 0), 9), (w, round(h * 2.2)), interpolation=cv2.INTER_CUBIC).astype('f4')
-    soi = nen[:60][::-1]; g = np.linspace(1, 0, 60)[:, None, None]; mo[-60:] = mo[-60:] * (1 - g[::-1]) + soi * g[::-1]; v = np.linspace(0, 1, 46)[:, None, None]; nen = nen.astype('f4'); nen[:46] = nen[:46] * v + cv2.GaussianBlur(nen[:92], (0, 0), 9)[:46] * (1 - v); tr = mo
+    k = cv2.GaussianBlur(cv2.resize(la.astype('f4'), (w, h // 2)), (0, 0), 6)[:60][::-1][..., None]; k = k if i in BONG else k * 0; soi = nen[:60][::-1] * (1 - k) + mo[-60:] * k; g = np.linspace(1, 0, 60)[:, None, None]; mo[-60:] = mo[-60:] * (1 - g[::-1]) + soi * g[::-1]; v = np.linspace(0, 1, 46)[:, None, None]; nen = nen.astype('f4'); nen[:46] = nen[:46] * v + cv2.GaussianBlur(nen[:92], (0, 0), 9)[:46] * (1 - v); tr = mo
+    if i in BONG: v = np.linspace(0, 1, 26)[:, None, None]; nen[:26] = nen[:26] * v + mo[-1:] * (1 - v)
     Image.fromarray(np.r_[tr, nen].clip(0, 255).astype('u1')).save(f'{ra}/{i:02d}_nen.jpg', quality=88); Image.fromarray(np.dstack([x, (m * 255).astype('u1')])).save(f'{ra}/{i:02d}_nguoi.webp', quality=90); print(i, w, h, round(float(m.mean()), 2), flush=True)

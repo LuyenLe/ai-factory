@@ -84,6 +84,7 @@ Tranh chủ app gửi đẹp hơn hình vẽ bằng mã và tốn ít công hơn
 3. Tách lớp: `tach_tranh.py bảng.webp thư_mục_ra --mau thư_mục_mẫu [--them ...]`. Tự cắt ô, phóng nét gấp 4, tách nhân vật khỏi nền, lấp nền, nối thêm trời cho chữ lớn. Xem lớp nhân vật có sót tay hay đồ cầm không; sót thì thêm vùng bằng `--them`. Cần `m.onnx` (realesr-animevideov3) và `isnetis.onnx` (skytnt/anime-seg) từ Hugging Face.
 4. Dựng bằng `HOATHINH.BO.phimTranh`: mỗi cảnh là một bảng khung hình theo lời (`khi`, `so`, `x`, `z`, `hieu`, `noi`). Không vẽ thêm người.
 5. Tranh chiếm phần trên, phụ đề nằm trong dải kem bên dưới, không che tranh.
+- Sau khi dựng, xem nối trời phía trên có lộ đường ngang không; tranh có bong bóng thoại thì thêm `--bong`.
 - Tranh của chủ app để ở `site/hinh/<phim>/`, **không đẩy lên GitHub công khai**.
 
 ## Mẹo dựng cảnh
