@@ -14,15 +14,9 @@ D = os.path.dirname(os.path.abspath(__file__))
 def moc(b, t):
     """khẩu hình: mốc bắt đầu từng tiếng (phần trăm giây) và độ to mỗi 1/25 giây (chữ số 0 đến 9), để miệng và phụ đề khớp lời"""
     T.mo(); x = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'mp3', '-i', '-', '-f', 'f32le', '-ac', '1', '-ar', '48000', '-'], input=b, capture_output=True, check=True).stdout, 'f4').copy()
-    lp = T.logp(x); k = len(x) / len(lp) / 480; W = T.sach(t).split(); L, dau = [], []
-    for w in W: dau.append(len(L)); L += [T.VB.get(c, T.VB.get('[UNK]', 0)) for c in w] + [T.VB['|']]
-    P = T.VB['[PAD]']; S = [P] + [v for c in L for v in (c, P)]; N = len(S); D = np.full(N, -1e9); D[0], D[1] = lp[0, P], lp[0, S[1]]; V = np.zeros((len(lp), N), int)  # Viterbi theo CTC
-    for i in range(1, len(lp)):
-        c = np.stack([D, np.r_[-1e9, D[:-1]], np.r_[-1e9, -1e9, [D[j - 2] if S[j] != P and S[j] != S[j - 2] else -1e9 for j in range(2, N)]]]); V[i] = c.argmax(0); D = c.max(0) + lp[i, S]
-    j = N - 1 if D[-1] > D[-2] else N - 2; bd = {}
-    for i in range(len(lp) - 1, -1, -1): bd[j] = i; j -= V[i][j]
+    lp = T.logp(x); k = len(x) / len(lp) / 480; dau = T.khop(lp, t)
     e = np.sqrt((x[:len(x) // 1920 * 1920].reshape(-1, 1920) ** 2).mean(1)); e = np.clip(e / np.percentile(e, 92), 0, 1) ** .7
-    return ','.join(str(round(bd.get(2 * d + 1, 0) * k)) for d in dau) + '|' + ''.join(str(int(v * 9 + .5)) for v in e)
+    return ','.join(str(round(d * k)) for d in dau) + '|' + ''.join(str(int(v * 9 + .5)) for v in e)
 
 
 def nang(b, ve, nghi=.16):
@@ -55,30 +49,16 @@ def diem_ke(b, t):
     r, h = nhip(b, 48000, len(T.sach(t).split())); return -.12 * max(0, abs(r - 3.7) - .3) - .02 * max(0, 7 - h) - .02 * max(0, h - 10)
 
 
-NGHI = {',': .3, '.': .6, '?': .6, '!': .6, ':': .3}
-
-
 def ke(t):
-    """lời kể: chọn lượt thu có nhịp tự nhiên, chậm lại nếu vẫn nhanh, chỗ có dấu câu thì nghỉ đủ lâu như người kể chuyện"""
+    """lời kể: thu đủ các lượt rồi chọn lượt có nhịp tự nhiên nhất (chỗ nghỉ và tốc độ do T.ke lo khi hoàn thiện)"""
     cu = T.tep; T.tep = lambda t: cu(t) + '_ke'; T.CHON = diem_ke
-    try: _, d = T.thu(t); p = T.tep(t)
+    try: _, d = T.thu(t); return json.load(open(T.tep(t) + '.json'))['n'], open(T.tep(t) + '.mp3', 'rb').read(), d
     finally: T.tep, T.CHON = cu, None
-    doc = lambda b, *f: np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'mp3', '-i', '-', *f, '-f', 'f32le', '-ar', '24000', '-ac', '1', '-'], input=b, capture_output=True, check=True).stdout, '<f4').copy()
-    b = open(p + '.mp3', 'rb').read(); r, h = nhip(doc(b), 24000, len(T.sach(t).split())); cham = float(np.clip(4 / r, .85, 1)); x = doc(b, '-af', f'rubberband=tempo={cham:.4f}:formant=preserved:pitchq=quality')
-    def ghi(x):
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-b:a', '48k', '-map_metadata', '-1', '-y', p + '_nghi.mp3'], input=x.astype('<f4').tobytes(), check=True); return open(p + '_nghi.mp3', 'rb').read()
-    M = [int(m) / 100 for m in moc(ghi(x), t).split('|')[0].split(',')]; ra, a, i = [], 0, 0; e = np.convolve(np.abs(x), np.ones(480) / 480, 'same')
-    for w in t.split():
-        i += len(T.sach(w).split())
-        if w[-1] not in NGHI or i >= len(M): continue
-        v = int(M[i] * 24000); u = max(int(M[i - 1] * 24000) + 2400, v - 14400); im = np.where(e[u:v + 1200] < max(.006, e[u:v + 1200].min() * 1.3))[0]; c = u + int(im[len(im) // 2]); co = len(im) / 24000  # chỗ lặng nhất trước tiếng sau dấu câu
-        them = max(0, NGHI[w[-1]] - co); mem = np.linspace(1, 0, 240); y = x[a:c].copy(); y[-240:] *= mem; ra += [y, np.zeros(int(them * 24000), 'f4')]; x[c:c + 240] *= mem[::-1]; a = c
-    x = np.concatenate(ra + [x[a:]]); return x, ghi(x), d, (round(r, 2), round(cham, 2), round(h, 1))
 
 
 def mot(a):
     vai, t, nhanh, ve = a
-    if vai == 'thay' and not ve: T.GIONG = VAI[vai][0]; x, b, d, so = ke(t); return [len(x), base64.b64encode(b).decode(), d, moc(b, t), so]
+    if vai == 'thay' and not ve: T.GIONG = VAI[vai][0]; n, b, d = ke(t); return [n, base64.b64encode(b).decode(), d, moc(b, t)]
     T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
     if cao != 1 or nhanh != 1:
         q = f"{p}_{cao}_{nhanh}.mp3"; r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.mp3', '-af', f'rubberband=pitch={cao}:tempo={nhanh}:formant=shifted', '-ar', '24000', '-b:a', '48k', '-map_metadata', '-1', '-y', q], capture_output=True, text=True); assert not r.returncode, r.stderr; b = open(q, 'rb').read()
@@ -93,4 +73,4 @@ if __name__ == '__main__':
         A = [(v, t.replace('…', ''), n, c) for v, t, n, c in K[i].values()]
         with ProcessPoolExecutor(2) as x: R = list(x.map(mot, A))
         open(f'{D}/../site/giong/phim_{i}.js', 'w').write('napGiong({\n' + ',\n'.join(f'"phim_{i}.{k}":"{r[0]}|{r[1]}","phim_{i}.{k}#":"{r[3]}"' for k, r in zip(K[i], R)) + '\n});\n')
-        for (k, (v, t, *_)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[4] if len(r) > 4 else ""} {r[3].split("|")[0]}')
+        for (k, (v, t, *_)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')
