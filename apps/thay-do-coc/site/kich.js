@@ -29,8 +29,8 @@ maisat: { an: ['m1', 'c1'], doc: { a2: 'Bà đang mài thanh sắt này thành c
   g1: ['thay', 'Bạn Tí cũng đang tập thổi sáo. Nhưng mới có hai hôm, bạn ấy đã kêu:'],
   g2: ['ti', 'Khó quá, tớ nghỉ thôi!'],
   g3: ['thay', 'Con sẽ nói gì với Tí? Viết vào phần bình luận cho cô nhé!'] } },
-motcay: { an: ['m1', 'c1'], cao: { m1: [2, 1] }, doc: { k1: 'Nước ta bao lần đánh thắng kẻ thù to lớn, cũng chính nhờ vào sự đoàn kết của các thế hệ cha ông đời trước đấy các cháu ạ.' }, thoai: {
-  m1: ['thay', 'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao!'],
+motcay: { ten: 'Câu chuyện bó đũa', an: ['m1', 'c1'], cao: { m1: [1.5] }, doc: { k1: 'Nước ta bao lần đánh thắng kẻ thù to lớn, cũng chính nhờ vào sự đoàn kết của các thế hệ cha ông đời trước đấy các cháu ạ.' }, thoai: {
+  m1: ['thay', 'Câu chuyện bó đũa.'],
   s1: ['thay', 'Ngày xưa, có hai anh em suốt ngày cãi nhau. Việc gì cũng tị, chẳng ai chịu giúp ai.'],
   s2: ['be', 'Em làm đi, anh không làm đâu!'],
   s3: ['em', 'Anh làm đi, em cũng không làm!'],

@@ -23,7 +23,7 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 
 ## Chuyện kể
 
-- Mở đầu bằng **đúng nguyên câu** thành ngữ, tục ngữ; không mở bằng câu hỏi. Nhấn cao hơn ở vế đầu (`cao`). Nghỉ khoảng 1,5 giây rồi mới vào chuyện.
+- Mở đầu bằng **tên phim, ngắn gọn**; không mở bằng câu hỏi. Câu ngắn thì lấy nguyên câu ("Có công mài sắt có ngày nên kim"); câu dài thì lấy tên chuyện ("Câu chuyện bó đũa") và để nguyên câu làm bài học cuối phim. Nhấn cao hơn ở vế đầu (`cao`). Nghỉ khoảng 1,5 giây rồi mới vào chuyện.
 - Chuyện phải có **nguyên cớ**: nhân vật đang vướng điều gì, ai chỉ cho, làm thử ra sao, kết quả thế nào. Thường là chuyện trong một gia đình.
 - Người lớn trong chuyện giảng bằng việc làm trước, lời nói sau; có thể kể một tấm gương trong sử nước ta. Chi tiết lịch sử phải đúng.
 - Bối cảnh là **thời xưa**: áo quần, nhà tranh, đồ dùng xưa. Không chen ví dụ thời nay vào giữa chuyện.
@@ -54,6 +54,7 @@ Mặt và miệng
 
 Thân và chuyển động
 - Có đà, có nhún, có nhịp thở; không trượt ngang như tờ giấy. Người nghe cũng cử động nhẹ, mắt nhìn vào việc đang xảy ra.
+- Trẻ nhỏ phải ra trẻ nhỏ: thân ngắn, đầu tròn to, mắt to và thấp, má phính, mái che trán, áo màu tươi. Lấy tóc búi và nét mặt người lớn vẽ nhỏ lại thì trông già (em gái phim bó đũa từng bị). Nhân vật mới: vẽ chân dung cạnh nhân vật cũ, xem trước khi dựng cảnh.
 - Tỉ lệ và nét viền theo ảnh nhân vật mẫu của chủ app; bà cháu giữ nguyên dáng qua các phim.
 
 Chữ
