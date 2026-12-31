@@ -76,21 +76,27 @@ Chủ app thấy bản đầu của phim bó đũa "chưa được hay lắm". �
 - Chừa mép cho nút của TikTok, YouTube: chữ quan trọng nằm trong khoảng 6% đến 82% chiều cao. Dòng chữ lớn dài thì hạ máy quay để cây, đầu người nằm dưới chữ.
 - Trong cảnh `cat`, `luc()` vẫn chạy tiếp sau khi câu đọc xong; hành động kéo dài quá câu (bẻ ba chiếc đũa) mới diễn đủ.
 
-## Phim dựng từ tranh của chủ app (cách ưu tiên)
+## Tranh của chủ app là MẪU để vẽ lại (cách đang dùng)
 
-Tranh chủ app gửi đẹp hơn hình vẽ bằng mã và tốn ít công hơn hẳn. Phim mẫu: `site/phim_bodua.js` (bản ngắn, dùng 14 trong 19 tranh).
-1. Chốt lời, rồi gửi chủ app bảng thao tác đánh số. **Đọc lại từng thao tác xem có đúng ý câu chuyện không trước khi gửi**: mình từng ghi "giằng cái chổi" cho cảnh tị nạnh, trong khi tị nạnh là đùn đẩy việc cho nhau; tranh vẽ theo bảng nên sai theo.
-2. Trong bảng ghi rõ: nét mặt từng người, đồ vật còn nguyên hay đã gãy, kiểu tóc và áo giữ y nhau ở mọi tranh, nhân vật khác nhau mặc khác màu. Xin tranh không có chữ, không có bong bóng thoại, mỗi tranh một tệp nếu được.
-3. Tách lớp: `tach_tranh.py bảng.webp thư_mục_ra --mau thư_mục_mẫu [--them ...]`. Tự cắt ô, phóng nét gấp 4, tách nhân vật khỏi nền, lấp nền, nối thêm trời cho chữ lớn. Xem lớp nhân vật có sót tay hay đồ cầm không; sót thì thêm vùng bằng `--them`. Cần `m.onnx` (realesr-animevideov3) và `isnetis.onnx` (skytnt/anime-seg) từ Hugging Face.
-4. Dựng bằng `HOATHINH.BO.phimTranh`: mỗi cảnh là một bảng khung hình theo lời (`khi`, `so`, `x`, `z`, `hieu`, `noi`). Không vẽ thêm người.
-5. Tranh chiếm phần trên, phụ đề nằm trong dải kem bên dưới, không che tranh.
-- Sau khi dựng, xem nối trời phía trên có lộ đường ngang không; tranh có bong bóng thoại thì thêm `--bong`.
-- Tranh của chủ app để ở `site/hinh/<phim>/`, **không đẩy lên GitHub công khai**.
+Chủ app gửi tranh thì **vẽ lại nhân vật và cảnh theo tranh**, có khớp để cử động. Không cắt tranh ra ghép: chủ app đã chê bản ghép vì người cứng đơ, nền nhòa. Mẫu: `site/nguoimau.js` (người), `site/canhtuoi.js` (cảnh), `site/phim_motcay.js` (phim).
+1. Chốt lời, gửi chủ app bảng thao tác đánh số. **Đọc lại từng thao tác xem có đúng ý câu chuyện không trước khi gửi**: "tị nạnh" là đùn đẩy việc cho nhau, không phải giằng nhau cái chổi. Ghi rõ nét mặt, đồ vật, kiểu tóc và áo; xin tranh không chữ, không bong bóng thoại.
+2. Vẽ khuôn mặt bằng cách **đặt lưới tọa độ lên tranh mẫu rồi chép đường viền**, không vẽ theo trí nhớ (vẽ theo trí nhớ từng bị chê "xấu đui"). Khuôn mặt, tóc, mắt là phần chủ app xét kỹ nhất.
+3. Đặt mặt vẽ lại cạnh mặt mẫu thành một ảnh so sánh, tự sửa cho giống, gửi chủ app duyệt **trước khi dựng phim**.
+4. Dựng xong soát từng cảnh như danh sách ở trên.
+- Đổi nhân vật cho cả phim: khai bảng tên ở đầu tệp phim (`VAI_`), đổi cảnh bằng `CANH.tuoi`. Người mới đầu to, thân thấp hơn: cách nhau ít nhất 230 đơn vị thì mặt không chồng nhau.
+- Tay đặt vào vật (chổi, cán gánh): phải có `tgw: 1, tsw: 1`, thiếu thì tay bay lên trước mặt.
+- Tranh và bộ hình của chủ app **không đẩy lên GitHub công khai**.
+
+## Tiếng động
+
+- Mỗi động tác có một tiếng thật của riêng nó, khớp đúng lúc: bước chân, chổi quét, gỗ kẽo kẹt, đũa gãy, ngã, trẻ cười, nước rót, vỗ cánh. Chủ app chê bản đầu là "âm thanh chưa sống động".
+- Tiếng nằm trong `giong/nen.js`, tạo bằng `cong-cu/tao_dong.py` (chạy sau `tao_nen.py`). Gọi bằng `q.tieng('gay', ms)`. Có sẵn: ken, ken2, gay, gay2, roidua, nga, boing2, cuoiem, cuoihai, reo, votay2, quet, gio, chan, rot, gacuc, gagay, canh.
+- Tiếng cười, tiếng reo đặt vào khoảng lặng, không chồng lên lời kể.
 
 ## Mẹo dựng cảnh
 
 - `may: [[giây, x, y, phóng]]`: y càng âm thì hình càng xuống thấp. Phóng 1,0 thấy khoảng 1090 đơn vị bề ngang; chừa 90 đơn vị quanh tâm mỗi khuôn mặt.
 - Người vẽ gấp đôi khung riêng: điểm ngoài đời X, trong khung người là (X − x) / 2.
 - Cầm vật bằng hai tay: hàm `cam` và `haiTay` trong `phim_motcay.js`. Nắm vật dài một tay: đưa tay ra `tgx` khoảng 60 để vật đứng ngoài mặt.
-- Hai người đứng cách nhau ít nhất 175 đơn vị để mặt không chồng nhau.
+- Hai người kiểu cũ đứng cách nhau ít nhất 175 đơn vị, kiểu mới 230 đơn vị, để mặt không chồng nhau.
 - Máy chật bộ nhớ thì soát từng nhóm 2 đến 3 cảnh. Không vừa xuất phim vừa thu lời phim.

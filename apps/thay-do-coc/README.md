@@ -23,9 +23,9 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 | `kho/`, `site/kho/` | Kho tra cứu: nguồn và bản đã gộp (`python3 kho/nap_kho.py`) |
 | `site/noidung.js`, `site/lon.js` | Bài viết nội dung và màn hình người lớn |
 | `site/kich.js`, `site/hoathinh.js` | Kịch bản, đạo diễn và các cảnh của phim hoạt hình |
-| `site/phimanh.js`, `cong-cu/tach_tranh.py` | Phim dựng từ tranh có sẵn: tách nhân vật khỏi nền, máy quay và hiệu ứng theo lời (mẫu: `site/phim_bodua.js`). Tranh không có trong kho này |
+| `site/nguoimau.js`, `site/canhtuoi.js` | Nhân vật và phong cảnh vẽ lại theo tranh mẫu của chủ app (dùng trong `site/phim_motcay.js`). Tranh mẫu không có trong kho này |
 | `site/nguoixua.js`, `site/canhxua.js` | Nhân vật thời xưa có khung xương; cảnh làng quê, đêm trăng, nhà gỗ |
-| `site/giong/nen.js` | Tiếng nền: chim, suối, gió, dế, sáo trúc (`cong-cu/tao_nen.py`) |
+| `site/giong/nen.js` | Tiếng nền: chim, suối, gió, dế, sáo trúc (`cong-cu/tao_nen.py`) và tiếng động thật cho phim (`cong-cu/tao_dong.py`). Bản có tiếng động không đưa lên kho này |
 | `site/tranh.js` | Hình vẽ SVG |
 | `site/app.js`, `site/style.css`, `site/index.html` | Màn hình và luật ôn |
 | `site/giong/*.js` | Giọng đọc thu sẵn (mỗi câu, mỗi bài một gói) |
