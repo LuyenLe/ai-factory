@@ -4,10 +4,11 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 
 ## Có gì
 
-- 120 câu (40 thành ngữ, 51 tục ngữ, 29 ca dao), chia 40 bài, mỗi bài chỉ một loại câu. Trang chủ có 5 mục riêng: Thành ngữ, Tục ngữ, Ca dao, Ngữ pháp, Viết văn hay. Mỗi câu có: từ khó, nghĩa, dùng khi nào, ví dụ, tranh vẽ, tiếng bắt vần.
-- 28 bài về các dạng câu (kể, hỏi, cảm, khiến, Ai là gì, Ai làm gì, Ai thế nào, so sánh, nhân hoá, câu ghép...) và cách viết văn, 200 bài tập kèm lời giải thích. Bài viết văn có phần để con tự viết.
+- 120 câu (40 thành ngữ, 51 tục ngữ, 29 ca dao), chia 40 bài, mỗi bài chỉ một loại câu. Trang chủ có 6 mục riêng: Thành ngữ, Tục ngữ, Ca dao, Ngữ pháp, Viết văn hay, Đọc hiểu. Mỗi câu có: từ khó, nghĩa, dùng khi nào, ví dụ, tranh vẽ, tiếng bắt vần.
+- 59 bài: các dạng câu, viết câu cho hay, 21 bài viết theo kiểu bài của từng lớp, 10 bài đọc hiểu (văn bản tự viết). Bài viết văn có phần để con tự viết. Các bài theo lớp soạn theo hiểu biết về Chương trình 2018, chưa đối chiếu từng dòng với văn bản gốc.
 - Mỗi bài theo thứ tự: thầy làm mẫu, thầy trò cùng làm, con tự làm.
 - Ôn theo hẹn 1, 3, 7, 16, 35, 90 ngày. Mỗi lần nhớ đúng, bức tranh được in thêm một màu, như tranh Đông Hồ.
+- Phần người lớn: tra cứu khoảng 2.900 thành ngữ, tục ngữ, ca dao xếp theo bảng chữ cái, tìm được khi gõ không dấu; 12 bài viết nội dung thu hút và xưởng viết có Claude góp ý.
 - Góc bố mẹ: tiến độ, câu hay quên, tình huống để hỏi con trong bữa cơm.
 
 ## Cấu trúc
@@ -18,6 +19,10 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 | `site/cau1.js`, `site/cau2.js` | Các câu và bài, lớp 1-2 và lớp 3-5 |
 | `site/bai.js` | Chia bài: mỗi bài một loại câu (thành ngữ, tục ngữ, ca dao) |
 | `site/hoc.js` | Bài về dạng câu và viết văn |
+| `site/hoc2.js` | Bài viết theo lớp và đọc hiểu |
+| `kho/`, `site/kho/` | Kho tra cứu: nguồn và bản đã gộp (`python3 kho/nap_kho.py`) |
+| `site/noidung.js`, `site/lon.js` | Bài viết nội dung và màn hình người lớn |
+| `site/kich.js`, `site/hoathinh.js` | Kịch bản và nhân vật cho phim hoạt hình |
 | `site/tranh.js` | Hình vẽ SVG |
 | `site/app.js`, `site/style.css`, `site/index.html` | Màn hình và luật ôn |
 | `site/giong/*.js` | Giọng đọc thu sẵn (mỗi câu, mỗi bài một gói) |
@@ -26,7 +31,7 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 
 ## Sửa nội dung
 
-1. Sửa trong `site/cau1.js`, `cau2.js` hoặc `hoc.js`.
+1. Sửa trong `site/cau1.js`, `cau2.js`, `hoc.js` hoặc `hoc2.js`.
 2. `node kiemtra.js im` để kiểm nội dung (đáp án, vần, chữ trống, bài tập...).
 3. Đổi chữ nào thì thu lại chữ đó: `node cong-cu/liet_ke.js` rồi `python cong-cu/tao_giong.py` (chỉ thu phần còn thiếu trong bộ nhớ đệm).
 4. `node kiemtra.js` để chắc không thiếu clip nào, rồi đăng lại thư mục `site/`.
@@ -43,9 +48,19 @@ Góc bố mẹ → Quay video bài giảng: bài tự chạy như phim, khổ d�
     node cong-cu/quay.js b:tu20 ngang ra.mp4     # cả bài
     node cong-cu/quay.js h:v3ss doc ra.mp4       # ngữ pháp, viết văn
 
+Câu có kịch bản trong `kich.js` thì chạy thành phim hoạt hình (hiện có `maisat`). Thu giọng các vai: `python cong-cu/thu_phim.py maisat`.
+
+## Giọng riêng
+
+`cong-cu/giong_rieng.py` tạo giọng từ bản ghi 1 đến 5 phút, rồi dùng cho `tao_giong.py` qua biến `GIONG`. Chỉ dùng giọng của chính mình hoặc của người đã đồng ý.
+
 ## Giọng đọc
 
 VieNeu-TTS (Phạm Nguyễn Ngọc Bảo, giấy phép Apache 2.0), giọng "Thái Sơn". Mỗi clip được một mô hình nhận dạng tiếng nói nghe lại và chấm; clip kém thì thu lại.
+
+## Nguồn kho tra cứu
+
+Một phần tự viết, phần còn lại lấy từ bộ VIVID (ReML-AI, giấy phép MIT). Nghĩa trong VIVID có vẻ trích từ từ điển cũ, nên soát lại bản quyền trước khi bán app. Không có danh sách nào chắc chắn đủ mọi câu.
 
 ## Dữ liệu
 

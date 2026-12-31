@@ -1,0 +1,22 @@
+KHOTRA["x"] = [
+["Xa chùa vắng tiếng, gần chùa điếc tai", "Xa tham gần thối. Xa nhau thấy nhớ, gần bên nhau lại khó chịu vì nhau.", 1, 1],
+["Xa mặt cách lòng", "Ít gặp thì tình cảm phai dần.", 1, 0],
+["Xa sân hơn gần ngõ", "Họ hàng xa còn hơn láng giềng là người dưng.", 1, 1],
+["Xa thơm gần thối", "Ở xa thì quý, ở gần dễ va chạm.", 1, 0],
+["Xanh đầu con nhà bác, bạc đầu con nhà chú", "Bé con nhà bác, lớn xác con nhà chú. (Xanh đầu: tuổi còn trẻ, tóc vẫn đen; Bạc đầu: nhiều tuổi, tóc bạc.)", 1, 1],
+["Xanh đầu thì bỏ, đỏ đầu thì nuôi", "Phụ bạc vợ cả con chính, yêu thương vợ lẽ con thêm. (Đen đầu, xanh đầu: con đã lớn, tóc đen dài; Đỏ đầu: con mới sinh, chỉ con vợ lẽ.)", 1, 1],
+["Xanh nhà, lợn gà người", "Bè ta, gỗ chú nó. (Xanh: dụng cụ dùng để xào nấu.)", 1, 1],
+["Xanh như tàu lá", "Mặt tái nhợt.", 1, 0],
+["Xanh vỏ đỏ lòng", "Bề ngoài khác với bên trong.", 1, 0],
+["Xay lúa thì đừng ẵm em", "Đã làm việc này thì không thể làm việc kia cùng lúc.", 1, 0],
+["Xấu đều hơn tốt lỏi", "Đồng đều còn hơn tốt lẻ tẻ.", 1, 0],
+["Xấu lá xấu nem, xấu em xấu chị", "Xấu chàng hổ ai. (Lá: lá chuối dùng để gói ngoài nem chua.)", 1, 1],
+["Xấu người đẹp nết", "Hình thức không đẹp nhưng tính nết tốt.", 1, 0],
+["Xoan chân chó, bà già bó chăn", "(Vào cuối tháng giêng, đầu tháng hai âm lịch búp xoan nhú chồi như hình chân chó.) Một kinh nghiệm về thời tiết: khi cây xoan nhú chồi thì trời vẫn còn rét (các cụ già vẫn phải đắp chăn bông)", 1, 1],
+["Xong chay, quẳng thầy xuống ao", "Khỏi vòng cong đuôi. (Chay: lễ cúng để cầu hồn cho người chết; Thầy: thầy cúng.)", 1, 1],
+["Xôi giả vạ thật", "Lợi lộc chẳng có mà tai hoạ vào thân.", 1, 1],
+["Xôi hỏng bỏng không", "Mất cả hai, chẳng được gì.", 1, 0],
+["Xuất đầu lộ diện", "Lộ mặt ra.", 1, 0],
+["Xuất khẩu thành thơ", "Nói ra là thành thơ, tài ứng đối.", 1, 0],
+["Xuất quỷ nhập thần", "Lúc ẩn lúc hiện, biến hoá khó lường.", 1, 0]
+];

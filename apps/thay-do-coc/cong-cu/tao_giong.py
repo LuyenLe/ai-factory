@@ -15,9 +15,9 @@ from difflib import SequenceMatcher
 from hashlib import md5
 import numpy as np
 
-GIONG, SR, DAN = 'Thái Sơn', 24000, 'Nghe này. '  # giọng này hay nuốt phụ âm đầu câu, nên đọc một câu dẫn rồi cắt bỏ
+GIONG, SR, DAN = os.environ.get('GIONG', 'Thái Sơn'), 24000, 'Nghe này. '  # giọng này hay nuốt phụ âm đầu câu, nên đọc một câu dẫn rồi cắt bỏ
 V = C = VB = None
-tep = lambda t: f'ts/{md5(t.encode()).hexdigest()}'
+tep = lambda t: f"ts/{md5((t if GIONG == 'Thái Sơn' else GIONG + '|' + t).encode()).hexdigest()}"  # mỗi giọng một kho riêng
 
 
 def mo():
@@ -27,6 +27,7 @@ def mo():
     from vieneu import Vieneu
     x = o.SessionOptions(); x.intra_op_num_threads = 1; x.inter_op_num_threads = 1
     C = o.InferenceSession('ctc/model_int8.onnx', x, providers=['CPUExecutionProvider']); VB = json.load(open('ctc/vocab.json')); V = Vieneu(threads=1)
+    if GIONG.endswith('.npz'): z = np.load(GIONG); V._preset_voices[GIONG] = {'description': '', 'gender': '', 'style': '', 'speaker_emb': z['emb'], 'codes': z['codes']}  # giọng riêng, xem giong_rieng.py
 
 
 def logp(a):
@@ -87,7 +88,7 @@ def thu(t):
 def dong_goi(g, d):
     os.makedirs(d, exist_ok=True)
     for f in os.listdir(d):
-        if f[:-3] not in g: os.remove(f'{d}/{f}')
+        if f[:-3] not in g and not f.startswith('phim_'): os.remove(f'{d}/{f}')
     for k, v in g.items():
         o = {i: f"{json.load(open(tep(t) + '.json'))['n']}|{base64.b64encode(open(tep(t) + '.mp3', 'rb').read()).decode()}" for i, t in v.items() if os.path.exists(tep(t) + '.json')}
         open(f'{d}/{k}.js', 'w').write('napGiong({\n' + ',\n'.join(f'{json.dumps(i)}:"{x}"' for i, x in o.items()) + '\n});\n')

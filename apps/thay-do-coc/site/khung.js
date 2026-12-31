@@ -8,8 +8,8 @@ const gan = (a, b) => a === b || GAN.some(g => g.includes(a) && g.includes(b));
 /* BAI: kho câu xếp theo chủ đề (chủ đề dùng để chọn đáp án nhiễu). LOP: bài học, mỗi bài một loại câu, xem bai.js */
 function BAI(b) { for (const d of b.ds) { d.l = b.l; d.c = b.c; CAU.push(d); } }
 function LOP(l, k, t, ms) { const id = k + l + BAIS.filter(x => x.l === l && x.k === k).length, ds = ms.split(' ').map(i => CAU.find(d => d.i === i) || { i, lac: 1 }); BAIS.push({ id, l, k, t, ds }); for (const d of ds) { d.l = l; d.b = id; } }
-/* năm mục học trên trang chủ */
-const MUC = { tn: { t: 'Thành ngữ', y: 'Cụm từ có sẵn, ghép vào câu nói cho hay.', h: 'voi' }, tu: { t: 'Tục ngữ', y: 'Câu ngắn trọn ý, dạy ta một điều hay.', h: 'den' }, cd: { t: 'Ca dao', y: 'Câu thơ dân gian, đọc lên như hát.', h: 'co' }, cau: { t: 'Ngữ pháp', y: 'Biết từng kiểu câu, đặt dấu câu cho đúng.', h: 'sach' }, van: { t: 'Viết văn hay', y: 'Từ một câu thường thành một câu hay, rồi tự viết.', h: 'but' } };
+/* sáu mục học trên trang chủ */
+const MUC = { tn: { t: 'Thành ngữ', y: 'Cụm từ có sẵn, ghép vào câu nói cho hay.', h: 'voi' }, tu: { t: 'Tục ngữ', y: 'Câu ngắn trọn ý, dạy ta một điều hay.', h: 'den' }, cd: { t: 'Ca dao', y: 'Câu thơ dân gian, đọc lên như hát.', h: 'co' }, cau: { t: 'Ngữ pháp', y: 'Biết từng kiểu câu, đặt dấu câu cho đúng.', h: 'muc' }, van: { t: 'Viết văn hay', y: 'Luyện câu hay và viết đủ kiểu bài của từng lớp.', h: 'but' }, doc: { t: 'Đọc hiểu', y: 'Đọc truyện, thơ, bài kiến thức rồi hiểu cho thật sâu.', h: 'sach' } };
 function HOC(h) { HOCS.push(h); }
 /* Bài "Thành ngữ, tục ngữ hay ca dao" lấy bài tập từ chính kho câu */
 const nganHang = h => h.khoLoai ? CAU.filter(d => !d.mo && d.l <= 4).map(d => [d.s, LOAIS.indexOf(d.k), { tn: 'Đây là cụm từ có sẵn, ta ghép vào câu của mình.', tu: 'Đây là một câu ngắn trọn ý, có lời khuyên hoặc kinh nghiệm.', cd: 'Đây là câu thơ dân gian, có vần và nhịp, hát lên được.' }[d.k], d.i]) : h.b;
@@ -25,13 +25,13 @@ const LOI = { /* câu khen: đều là câu đã được duyệt ở app toán 
   vchao: ['Chào các con! Thầy đồ Vành Khuyên đây.'], vdo: ['Đố các con, câu nào hợp với tình huống này?'], vday: ['Đáp án là câu này.'], vdoc: ['Các con đọc to theo thầy nhé.'], vvd: ['Mình cùng làm thử nhé.'], vnua: ['Thêm một câu nữa nào.'], vcau: ['Câu cuối dành cho các con. Các con viết đáp án vào phần bình luận nhé!'], vket: ['Hẹn gặp các con ở bài học sau!'] };
 const SO = 'không một hai ba bốn năm sáu bảy tám chín mười'.split(' ');
 const docSo = n => n <= 10 ? SO[n] : n < 20 ? 'mười ' + (n === 15 ? 'lăm' : SO[n - 10]) : n < 100 ? SO[Math.floor(n / 10)] + ' mươi' + (n % 10 ? ' ' + ({ 1: 'mốt', 5: 'lăm' }[n % 10] || SO[n % 10]) : '') : n === 100 ? 'một trăm' : String(n);
-const loiDoc = t => t.replace(/ \/ /g, ', ').replace(/ \| /g, ' ').replace(/[“”"()]/g, '').replace(/\s*(…|\.\.\.)\s*/g, ', ').replace(/\d+/g, n => docSo(+n)).replace(/^, /, '').replace(/ ,/g, ',').replace(/([.?!:]),/g, '$1').replace(/:\s*,/g, ':').replace(/\s+/g, ' ').trim().replace(/[^.?!]$/, '$&.').replace(/^./, c => c.toUpperCase());
+const loiDoc = t => t.replace(/THÔNG BÁO/g, 'Thông báo').replace(/ \/ /g, ', ').replace(/ \| /g, ' ').replace(/[“”"()]/g, '').replace(/\s*(…|\.\.\.)\s*/g, ', ').replace(/\d+/g, n => docSo(+n)).replace(/^, /, '').replace(/ ,/g, ',').replace(/([.?!:]),/g, '$1').replace(/:\s*,/g, ':').replace(/\s+/g, ' ').trim().replace(/[^.?!]$/, '$&.').replace(/^./, c => c.toUpperCase());
 /* mọi đoạn cần thu: gói -> { khoá: lời } */
 function mucLuc() { const g = { chung: {} };
   for (const k in LOI) LOI[k].forEach((t, i) => g.chung[k + i] = loiDoc(t));
   for (const d of CAU) { const o = g[d.i] = {}; for (const k of 'stndvh') if (d[k]) o[d.i + '.' + k] = loiDoc(d[k]); }
   for (const h of HOCS) { const o = g['h_' + h.i] = {}, p = (k, t) => { if (t) o[h.i + '.' + k] = loiDoc(t); };
-    p('y', h.y); p('meo', h.meo); p('hoi', h.hoi); p('de', h.de); h.mau.forEach(([a, b], i) => { p('a' + i, a); p('b' + i, b); });
+    p('y', h.y); p('meo', h.meo); p('hoi', h.hoi); p('de', h.de); if (h.doan) p('doan', h.doan[1]); h.mau.forEach(([a, b], i) => { p('a' + i, a); p('b' + i, b); });
     if (!h.khoLoai) h.b.forEach((b, i) => { p('q' + i, b[0]); p('w' + i, b[2]); }); else ['tn', 'tu', 'cd'].forEach((k, i) => p('w' + i, nganHang(h).find(b => b[1] === i)[2])); }
   return g; }
 if (typeof module !== 'undefined') module.exports = {};
