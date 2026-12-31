@@ -1,4 +1,4 @@
-/* Bài học về câu (p 'cau') và về viết văn (p 'van').
+/* Bài học về câu (p 'cau'), viết văn (p 'van') và phân biệt ba loại câu dân gian (p 'loai', hiện ở cả ba mục).
    y mở đầu · mau [[câu, giảng]] thầy làm mẫu · meo mẹo nhớ
    b ngân hàng bài tập: có nhan thì [câu, thứ tự nhãn đúng, vì sao]; không thì [câu hỏi, [đáp án, nhiễu...], vì sao]
    cham: [câu tách bằng "|", thứ tự phần đúng, vì sao], hoi là câu hỏi chung · de đề viết, goi các điều tự kiểm */
@@ -41,7 +41,7 @@ meo: 'Kể một loạt thì phẩy ở giữa. Nói lúc nào, ở đâu trư�
 ['Câu “Hè này em về quê.” đặt dấu phẩy sau chữ nào?', ['này', 'em', 'về'], 'Hè này chỉ thời gian: Hè này, em về quê.'],
 ['Câu nào đặt dấu phẩy đúng?', ['Trên cây, chim hót líu lo.', 'Trên, cây chim hót líu lo.', 'Trên cây chim, hót líu lo.'], 'Trên cây chỉ nơi chốn, phẩy đứng ngay sau.'],
 ['“Chợ có bán cá tôm cua.” cần thêm dấu phẩy sau chữ nào?', ['cá và tôm', 'chợ', 'bán'], 'Cá, tôm, cua là ba thứ kể liền nhau.']] });
-HOC({ i: 'c3loai', l: 3, p: 'cau', t: 'Thành ngữ, tục ngữ hay ca dao', y: 'Ba loại câu dân gian giống ba anh em. Nhìn kĩ thì mỗi người một vẻ.', nhan: ['Thành ngữ', 'Tục ngữ', 'Ca dao'],
+HOC({ i: 'c3loai', l: 3, p: 'loai', t: 'Thành ngữ, tục ngữ hay ca dao', y: 'Ba loại câu dân gian giống ba anh em. Nhìn kĩ thì mỗi người một vẻ.', nhan: ['Thành ngữ', 'Tục ngữ', 'Ca dao'],
 mau: [['Nhanh như chớp', 'Đây chưa phải một câu trọn ý, chỉ là một cụm từ có sẵn. Ta ghép nó vào câu của mình: Bạn Nam chạy nhanh như chớp. Đó là thành ngữ.'], ['Có công mài sắt, có ngày nên kim', 'Đây là một câu ngắn, trọn ý, cho ta một lời khuyên hoặc một kinh nghiệm. Đó là tục ngữ.'], ['Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn', 'Đây là câu thơ dân gian, thường có dòng 6 tiếng, dòng 8 tiếng, nói về tình cảm, hát lên được. Đó là ca dao.']],
 meo: 'Cụm từ để ghép vào câu là thành ngữ. Câu ngắn có lời khuyên là tục ngữ. Câu thơ hát được là ca dao.', hoi: 'Câu này là loại nào?', khoLoai: 1, b: [] });
 HOC({ i: 'c3ke', l: 3, p: 'cau', t: 'Câu kể, hỏi, khiến, cảm', y: 'Ta nói để kể, để hỏi, để nhờ hoặc để bộc lộ cảm xúc. Mỗi mục đích có một loại câu.', nhan: ['Câu kể', 'Câu hỏi', 'Câu khiến', 'Câu cảm'],

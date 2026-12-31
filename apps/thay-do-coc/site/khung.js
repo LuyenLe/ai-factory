@@ -5,7 +5,11 @@ const CHUDE = { ta: 'Ví von, miêu tả', gd: 'Gia đình', noi: 'Lời ăn ti�
 /* chủ đề gần nhau: không lấy câu của nhau làm đáp án nhiễu, vì có thể cùng đúng */
 const GAN = [['yeu', 'gd', 'on', 'ban', 'que'], ['chi', 'hoc', 'dung', 'luoi', 'nghi', 'net', 'can'], ['on', 'hoc'], ['net', 'noi', 'gd'], ['thn', 'nong', 'que'], ['ta', 'que', 'thn'], ['dv', 'net', 'nghi'], ['doi', 'chi', 'dung', 'net'], ['noi', 'ban', 'yeu']];
 const gan = (a, b) => a === b || GAN.some(g => g.includes(a) && g.includes(b));
-function BAI(b) { b.id = 'b' + b.l + BAIS.filter(x => x.l === b.l).length; BAIS.push(b); for (const d of b.ds) { d.l = b.l; d.c = b.c; d.b = b.id; CAU.push(d); } }
+/* BAI: kho câu xếp theo chủ đề (chủ đề dùng để chọn đáp án nhiễu). LOP: bài học, mỗi bài một loại câu, xem bai.js */
+function BAI(b) { for (const d of b.ds) { d.l = b.l; d.c = b.c; CAU.push(d); } }
+function LOP(l, k, t, ms) { const id = k + l + BAIS.filter(x => x.l === l && x.k === k).length, ds = ms.split(' ').map(i => CAU.find(d => d.i === i) || { i, lac: 1 }); BAIS.push({ id, l, k, t, ds }); for (const d of ds) { d.l = l; d.b = id; } }
+/* năm mục học trên trang chủ */
+const MUC = { tn: { t: 'Thành ngữ', y: 'Cụm từ có sẵn, ghép vào câu nói cho hay.', h: 'voi' }, tu: { t: 'Tục ngữ', y: 'Câu ngắn trọn ý, dạy ta một điều hay.', h: 'den' }, cd: { t: 'Ca dao', y: 'Câu thơ dân gian, đọc lên như hát.', h: 'co' }, cau: { t: 'Ngữ pháp', y: 'Biết từng kiểu câu, đặt dấu câu cho đúng.', h: 'sach' }, van: { t: 'Viết văn hay', y: 'Từ một câu thường thành một câu hay, rồi tự viết.', h: 'but' } };
 function HOC(h) { HOCS.push(h); }
 /* Bài "Thành ngữ, tục ngữ hay ca dao" lấy bài tập từ chính kho câu */
 const nganHang = h => h.khoLoai ? CAU.filter(d => !d.mo && d.l <= 4).map(d => [d.s, LOAIS.indexOf(d.k), { tn: 'Đây là cụm từ có sẵn, ta ghép vào câu của mình.', tu: 'Đây là một câu ngắn trọn ý, có lời khuyên hoặc kinh nghiệm.', cd: 'Đây là câu thơ dân gian, có vần và nhịp, hát lên được.' }[d.k], d.i]) : h.b;
@@ -15,7 +19,7 @@ const LOI = { /* câu khen: đều là câu đã được duyệt ở app toán 
   khen: ['Đúng rồi! Con suy luận rất chính xác.', 'Chính xác! Cách nghĩ của con rất rõ ràng.', 'Tuyệt! Con đang tiến bộ rất nhanh.', 'Hoan hô! Con vừa chinh phục thêm một bài.', 'Chuẩn rồi! Con hiểu bài rất chắc.', 'Giỏi quá! Con tập trung thật tốt.', 'Thật đáng khen! Con làm bài rất cẩn thận.', 'Chính xác! Con đang học rất tốt.'],
   lan2: ['Tuyệt! Con kiên trì nên đã làm được.', 'Giỏi lắm! Con biết nghĩ lại và tìm ra cách đúng.', 'Đúng rồi! Con không bỏ cuộc và đã tìm ra.', 'Hay quá! Con đã tự sửa được chỗ sai.'],
   lai: ['Chưa đúng rồi. Không sao, con thử lại nhé.', 'Chưa đúng. Con đọc lại câu hỏi một lần nữa xem.', 'Chưa đúng. Con nghĩ thêm một chút nhé.'],
-  xem: ['Mình cùng xem lại nhé.'], chao: ['Chào con! Thầy đồ Cóc kể cho con nghe nhé.'], theo: ['Bây giờ con đọc to theo thầy nhé.'],
+  xem: ['Mình cùng xem lại nhé.'], chao: ['Chào con! Thầy đồ Vành Khuyên kể cho con nghe nhé.'], theo: ['Bây giờ con đọc to theo thầy nhé.'],
   tinh: ['Câu nào hợp với tình huống này?'], nghia: ['Câu này có nghĩa là gì?'], trong: ['Con chọn từ còn thiếu.'], xep: ['Con xếp lại cho đúng câu.'], xemtranh: ['Bức tranh này nói về câu nào?'], thuoc: ['Con nhìn tranh và đọc to cả câu. Đọc xong thì bấm xem lại.'], loai: ['Câu này là thành ngữ, tục ngữ hay ca dao?'], kieu: ['Con chọn câu trả lời đúng nhất.'] };
 const SO = 'không một hai ba bốn năm sáu bảy tám chín mười'.split(' ');
 const docSo = n => n <= 10 ? SO[n] : n < 20 ? 'mười ' + (n === 15 ? 'lăm' : SO[n - 10]) : n < 100 ? SO[Math.floor(n / 10)] + ' mươi' + (n % 10 ? ' ' + ({ 1: 'mốt', 5: 'lăm' }[n % 10] || SO[n % 10]) : '') : n === 100 ? 'một trăm' : String(n);

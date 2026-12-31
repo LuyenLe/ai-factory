@@ -3,7 +3,8 @@ const { CAU, BAIS, HOCS, LOAI, CHUDE, HINH, NEN, gan, mucLuc, nganHang } = requi
 let loi = 0; const bao = (a, b) => { loi++; console.log('✗', a, b); };
 const trung = a => a.filter((x, i) => a.indexOf(x) !== i);
 trung([...CAU, ...HOCS].map(x => x.i)).forEach(i => bao(i, 'trùng mã')); trung(CAU.map(x => x.s)).forEach(i => bao(i, 'trùng câu')); trung(CAU.map(x => x.h)).forEach(i => bao(i, 'trùng tình huống'));
-for (const b of BAIS) if (b.ds.length !== 3) bao(b.id, 'phải có 3 câu');
+for (const b of BAIS) { if (b.ds.length < 2 || b.ds.length > 4) bao(b.id, 'phải có 2 đến 4 câu'); b.ds.forEach(d => d.lac ? bao(b.id, 'không có câu ' + d.i) : d.k !== b.k && bao(b.id, d.i + ' khác loại')); }
+trung(BAIS.flatMap(b => b.ds.map(d => d.i))).forEach(i => bao(i, 'nằm ở hai bài')); CAU.forEach(d => d.b || bao(d.i, 'chưa thuộc bài nào'));
 for (const d of CAU) {
   for (const k of ['s', 'n', 'd', 'v', 'h', 'g', 'a']) if (!d[k]) bao(d.i, 'thiếu ' + k);
   if (!LOAI[d.k]) bao(d.i, 'loại lạ'); if (!CHUDE[d.c]) bao(d.i, 'chủ đề lạ ' + d.c);

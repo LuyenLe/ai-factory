@@ -1,10 +1,10 @@
-# Thầy đồ Cóc
+# Thầy đồ Vành Khuyên
 
 App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng thành ngữ, tục ngữ, ca dao; nhận ra các dạng câu tiếng Việt; và viết văn hay hơn.
 
 ## Có gì
 
-- 120 câu (40 thành ngữ, 51 tục ngữ, 29 ca dao), chia 40 bài, 8 bài mỗi lớp. Mỗi câu có: từ khó, nghĩa, dùng khi nào, ví dụ, tranh vẽ, tiếng bắt vần.
+- 120 câu (40 thành ngữ, 51 tục ngữ, 29 ca dao), chia 40 bài, mỗi bài chỉ một loại câu. Trang chủ có 5 mục riêng: Thành ngữ, Tục ngữ, Ca dao, Ngữ pháp, Viết văn hay. Mỗi câu có: từ khó, nghĩa, dùng khi nào, ví dụ, tranh vẽ, tiếng bắt vần.
 - 28 bài về các dạng câu (kể, hỏi, cảm, khiến, Ai là gì, Ai làm gì, Ai thế nào, so sánh, nhân hoá, câu ghép...) và cách viết văn, 200 bài tập kèm lời giải thích. Bài viết văn có phần để con tự viết.
 - Mỗi bài theo thứ tự: thầy làm mẫu, thầy trò cùng làm, con tự làm.
 - Ôn theo hẹn 1, 3, 7, 16, 35, 90 ngày. Mỗi lần nhớ đúng, bức tranh được in thêm một màu, như tranh Đông Hồ.
@@ -16,6 +16,7 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 | --- | --- |
 | `site/khung.js` | Khung dữ liệu, chủ đề, lời đọc cố định, mục lục clip |
 | `site/cau1.js`, `site/cau2.js` | Các câu và bài, lớp 1-2 và lớp 3-5 |
+| `site/bai.js` | Chia bài: mỗi bài một loại câu (thành ngữ, tục ngữ, ca dao) |
 | `site/hoc.js` | Bài về dạng câu và viết văn |
 | `site/tranh.js` | Hình vẽ SVG |
 | `site/app.js`, `site/style.css`, `site/index.html` | Màn hình và luật ôn |
@@ -29,6 +30,10 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 2. `node kiemtra.js im` để kiểm nội dung (đáp án, vần, chữ trống, bài tập...).
 3. Đổi chữ nào thì thu lại chữ đó: `node cong-cu/liet_ke.js` rồi `python cong-cu/tao_giong.py` (chỉ thu phần còn thiếu trong bộ nhớ đệm).
 4. `node kiemtra.js` để chắc không thiếu clip nào, rồi đăng lại thư mục `site/`.
+
+## Duyệt nội dung
+
+Góc bố mẹ có màn Duyệt nội dung: xem và nghe mọi câu, mọi bài tập kèm đáp án, đánh dấu Đạt hoặc Cần sửa. Mục đã duyệt mà nội dung đổi thì tự trở lại chưa xem.
 
 ## Giọng đọc
 
