@@ -89,6 +89,24 @@ def lech_mieng(b, t):
     return r
 
 
+def lech_nga(b, t):
+    """số thứ tự các tiếng dấu ngã đọc chưa chuẩn giọng Bắc: giọng phải gãy ở giữa chữ rồi vút lên trên mức giữa của câu. b: sóng 48000 Hz"""
+    import parselmouth
+    W = sach(t).split(); I = [i for i, w in enumerate(W) if '\u0303' in unicodedata.normalize('NFD', w)]
+    if not I: return []
+    lp = logp(b); k = len(b) / 48000 / len(lp); m = [i * k for i in khop(lp, t)] + [len(b) / 48000]; F = parselmouth.Sound(b.astype('f8'), 48000).to_pitch_ac(time_step=.01, pitch_floor=140, pitch_ceiling=600, voicing_threshold=.5); tt = F.xs(); F = F.selected_array['frequency']; e = np.convolve(np.abs(b), np.ones(480) / 480, 'same'); r = []
+    if not (F > 0).any(): return I
+    giua = np.median(F[F > 0])
+    for i in I:
+        J = np.arange(np.searchsorted(tt, m[i]), min(len(tt), np.searchsorted(tt, min(m[i + 1], m[i] + .5))))
+        if len(J) < 8: continue
+        E = e[np.minimum(len(e) - 1, (tt[J] * 48000).astype(int))]; on = np.where(E > .3 * E.max())[0]; x, n = on[0], on[-1] - on[0]
+        if n < 8: continue
+        g = np.arange(x + int(n * .2), x + int(n * .8) + 1); cuoi = F[J[x + int(n * .65):on[-1] + 1]]; cuoi = cuoi[cuoi > 0]
+        if not ((F[J[g]] == 0) | (E[g] < .45 * E.max())).any() or not len(cuoi) or np.median(cuoi) < giua: r.append(i)
+    return r
+
+
 def giong_nam(p):
     """phiên âm giọng Bắc -> giọng Nam: d, gi đọc như y; ngã đọc như hỏi; n, t cuối sau a, ă, â, ơ, ư, o đọc như ng, c"""
     p = p.replace('z', 'j').replace('5', '4')
@@ -133,7 +151,7 @@ def thu(t):
         if len(on) < 4800: continue
         b = b[:on[-1] + 4800]; n, _ = nghe(logp(np.r_[np.zeros(4800, 'f4'), b])); d = SequenceMatcher(None, sach(n), sach(t), autojunk=False).ratio()
         dau = SequenceMatcher(None, sach(n)[:12], sach(t)[:12], autojunk=False).ratio(); nhanh = len(t) / (len(b) / 48000)
-        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); mieng = [] if MIEN or not GIONG.endswith('.npz') else lech_mieng(b, t); sai = sorted({*lech_o(n, t), *dau_, *mieng}); diem -= .3 * len(sai) / max(4, len(sach(t).split())); diem += CHON(b, t) if CHON else 0
+        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); RIENG = GIONG.endswith('.npz') and not MIEN; mieng = lech_mieng(b, t) if RIENG else []; sai = sorted({*lech_o(n, t), *dau_, *mieng, *(lech_nga(b, t) if RIENG else [])}); diem -= .3 * len(sai) / max(4, len(sach(t).split())); diem += CHON(b, t) if CHON else 0
         if tot is None or diem > tot[0]: tot = (diem, b, sai)
         for i in sai: DOC[i] = (DOC.get(i, 0) + 1) % 4
         if CHON: continue
