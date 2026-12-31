@@ -33,7 +33,7 @@ def mot(a):
 
 
 if __name__ == '__main__':
-    K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,k.thoai]))))"]))
+    K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,Object.fromEntries(Object.entries(k.thoai).map(([j,[v,t]])=>[j,[v,(k.doc||{{}})[j]||t]]))]))))"]))
     for i in sys.argv[1:] or K:
         A = [(v, t.replace('…', '')) for v, t in K[i].values()]
         with ProcessPoolExecutor(2) as x: R = list(x.map(mot, A))

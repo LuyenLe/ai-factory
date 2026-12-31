@@ -55,13 +55,40 @@ def hut(n, t):
     return min(r(a[:7], b[:7]), r(a[-7:], b[-7:])) < .62 or not .84 < len(a) / max(1, len(b)) < 1.2
 
 
+# Chữ ô, ơ đứng cuối tiếng hay bị máy đọc khép thành u, ư (hồ → hù). Mỗi lượt đọc thử một cách phiên âm cho những tiếng nghe còn sai.
+O = re.compile(r'(o|əː)(?=(?:[ɜ0-9]|ŋ͡m|ŋ|k͡p|k)*[.,!?;:]*$)'); CACH = {0: {'o': 'ow', 'əː': 'əː'}, 1: {'o': 'ɔo', 'əː': 'əːə'}, 2: {'o': 'o', 'əː': 'ɐəː'}, 3: {'o': 'oː', 'əː': 'əː'}}; DOC = {}
+van = lambda w: re.sub(r'^(ngh|ng|nh|ch|th|tr|kh|ph|gh|gi|qu|[bcdđghklmnpqrstvx])', '', unicodedata.normalize('NFC', ''.join(c for c in unicodedata.normalize('NFD', w) if c not in '\u0300\u0301\u0303\u0309\u0323')))
+
+
+def lech_o(n, t):
+    """số thứ tự các tiếng có vần ô, ơ, ông, ôc mà nghe ra vần khác"""
+    A, B, r = sach(t).split(), sach(n).split(), []
+    for op, a, b, c, d in SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
+        for i in range(a, b):
+            if van(A[i]) in ('ô', 'ơ', 'ông', 'ôc') and op != 'equal' and not (c + i - a < d and van(B[c + i - a]) == van(A[i])): r.append(i)
+    return r
+
+
+def phien_am():
+    """chèn bước đổi phiên âm vào máy đọc; DOC[i] là cách đọc của tiếng thứ i trong lời (không kể câu dẫn)"""
+    import vieneu.v3turbo as M
+    if hasattr(M, 'goc_'): return
+    M.goc_ = M._phonemize; M.dem_ = 0
+    def f(t, d):
+        k = M.goc_(t, d).split(' '); n = len(sach(t).split()); chu = [i for i, x in enumerate(k) if re.search(r'\w', x)]
+        if len(chu) == n:
+            for j, i in enumerate(chu): c = DOC.get(M.dem_ + j - 2, 0); k[i] = O.sub(lambda m: CACH[c][m[0]] if 'k' not in k[i][m.end():] else ('o', 'oː', 'o', 'oʊ')[c] if m[0] == 'o' else m[0], k[i])
+        M.dem_ += n; return ' '.join(k)
+    M._phonemize = f
+
+
 def thu(t):
     import soxr
     p = tep(t)
     if os.path.exists(p + '.json'): return t, json.load(open(p + '.json'))['d']
-    mo(); tot = None
+    mo(); phien_am(); import vieneu.v3turbo as M; tot = None; DOC.clear()
     for lan in range(9):
-        a = np.asarray(V.infer(DAN + t, voice=GIONG, temperature=.7), 'f4').ravel(); lp = logp(a); h, moc = nghe(lp); k = len(a) / len(lp)
+        M.dem_ = 0; a = np.asarray(V.infer(DAN + t, voice=GIONG, temperature=.7), 'f4').ravel(); lp = logp(a); h, moc = nghe(lp); k = len(a) / len(lp)
         # tìm chỗ hết câu dẫn: quãng lặng đầu tiên sau tiếng "này"
         e = np.convolve(np.abs(a), np.ones(480) / 480, 'same')[::48]; g = np.where(e[:2600] < .012)[0]; doan, s = [], None
         for x in g:
@@ -75,11 +102,13 @@ def thu(t):
         if len(on) < 4800: continue
         b = b[:on[-1] + 4800]; n, _ = nghe(logp(np.r_[np.zeros(4800, 'f4'), b])); d = SequenceMatcher(None, sach(n), sach(t), autojunk=False).ratio()
         dau = SequenceMatcher(None, sach(n)[:12], sach(t)[:12], autojunk=False).ratio(); nhanh = len(t) / (len(b) / 48000)
-        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0)
-        if tot is None or diem > tot[0]: tot = (diem, b)
+        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); sai = lech_o(n, t); diem -= .3 * len(sai) / max(4, len(sach(t).split()))
+        if tot is None or diem > tot[0]: tot = (diem, b, sai)
+        for i in sai: DOC[i] = (DOC.get(i, 0) + 1) % 4
+        if tot[2] and lan < 5: continue
         if tot[0] > (.9 if len(t) > 25 else .84) or lan > 2 and tot[0] > .8: break
     if tot is None: return t, -1
-    d, b = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = np.clip(soxr.resample(b, 48000, SR), -1, 1)
+    d, b, sai = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = np.clip(soxr.resample(b, 48000, SR), -1, 1)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', p + '.flac'], input=(c * 32767).astype('<i2').tobytes(), check=True)
     lp = logp(b); n, moc = nghe(lp); k = len(b) / 48000 / len(lp); json.dump({'d': float(d), 't': t, 'nghe': n, 'moc': [round(m * k, 3) for m in moc]}, open(p + '.goc', 'w'), ensure_ascii=False); hoan(t)
     return t, float(d)
