@@ -25,17 +25,33 @@ def moc(b, t):
     return ','.join(str(round(bd.get(2 * d + 1, 0) * k)) for d in dau) + '|' + ''.join(str(int(v * 9 + .5)) for v in e)
 
 
+def nang(b, ve, nghi=.16):
+    """nhấn từng vế: cắt ở các quãng lặng dài nhất, mỗi vế nâng riêng số nửa cung trong ve, thêm một chút nghỉ giữa hai vế"""
+    chay = lambda x, *f: np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', *f, '-f', 'f32le', '-ar', '24000', '-ac', '1', '-'], input=x, capture_output=True, check=True).stdout, '<f4').copy()
+    x = chay(b, '-f', 'mp3', '-i', '-'); w = 240; e = np.convolve(np.abs(x), np.ones(480) / 480, 'same')[::w]; L, s = [], None
+    for i, y in enumerate(np.r_[e < .008, False]):
+        if y and s is None: s = i
+        elif not y and s is not None:
+            if s * w > 6000 and i * w < len(x) - 6000: L.append((i - s, (s + i) // 2 * w))
+            s = None
+    C = [0] + sorted(c for _, c in sorted(L)[::-1][:len(ve) - 1]) + [len(x)]; assert len(C) == len(ve) + 1, 'không đủ chỗ nghỉ'; ra = []
+    for a, c, v in zip(C, C[1:], ve): ra += [chay(x[a:c].tobytes(), '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', f'rubberband=pitch={2 ** (v / 12):.5f}:formant=preserved:pitchq=quality'), np.zeros(int(nghi * 24000), 'f4')]
+    return np.concatenate(ra[:-1])
+
+
 def mot(a):
-    vai, t, nhanh = a; T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
+    vai, t, nhanh, ve = a; T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
     if cao != 1 or nhanh != 1:
         q = f"{p}_{cao}_{nhanh}.mp3"; r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.mp3', '-af', f'rubberband=pitch={cao}:tempo={nhanh}:formant=shifted', '-ar', '24000', '-b:a', '48k', '-map_metadata', '-1', '-y', q], capture_output=True, text=True); assert not r.returncode, r.stderr; b = open(q, 'rb').read()
+    if ve:
+        x = nang(b, ve); q = f"{p}_ve.mp3"; subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-b:a', '48k', '-map_metadata', '-1', '-y', q], input=x.astype('<f4').tobytes(), check=True); return [len(x), base64.b64encode(open(q, 'rb').read()).decode(), d, moc(open(q, 'rb').read(), t)]
     return [round(o['n'] / nhanh), base64.b64encode(b).decode(), d, moc(b, t)]
 
 
 if __name__ == '__main__':
-    K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,Object.fromEntries(Object.entries(k.thoai).map(([j,[v,t]])=>[j,[v,(k.doc||{{}})[j]||t,(k.nhanh||{{}})[j]||1]]))]))))"]))
+    K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,Object.fromEntries(Object.entries(k.thoai).map(([j,[v,t]])=>[j,[v,(k.doc||{{}})[j]||t,(k.nhanh||{{}})[j]||1,(k.cao||{{}})[j]||null]]))]))))"]))
     for i in sys.argv[1:] or K:
-        A = [(v, t.replace('…', ''), n) for v, t, n in K[i].values()]
+        A = [(v, t.replace('…', ''), n, c) for v, t, n, c in K[i].values()]
         with ProcessPoolExecutor(2) as x: R = list(x.map(mot, A))
         open(f'{D}/../site/giong/phim_{i}.js', 'w').write('napGiong({\n' + ',\n'.join(f'"phim_{i}.{k}":"{r[0]}|{r[1]}","phim_{i}.{k}#":"{r[3]}"' for k, r in zip(K[i], R)) + '\n});\n')
-        for (k, (v, t, _)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')
+        for (k, (v, t, *_)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')
