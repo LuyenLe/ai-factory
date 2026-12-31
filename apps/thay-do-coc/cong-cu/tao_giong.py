@@ -98,6 +98,9 @@ def phien_am():
     M._phonemize = f
 
 
+CHON = None  # hàm chấm thêm cho bản thu (sóng, lời) -> điểm; có thì thu đủ các lượt rồi mới chọn (dùng cho lời kể trong phim)
+
+
 def thu(t):
     import soxr
     p = tep(t)
@@ -118,9 +121,10 @@ def thu(t):
         if len(on) < 4800: continue
         b = b[:on[-1] + 4800]; n, _ = nghe(logp(np.r_[np.zeros(4800, 'f4'), b])); d = SequenceMatcher(None, sach(n), sach(t), autojunk=False).ratio()
         dau = SequenceMatcher(None, sach(n)[:12], sach(t)[:12], autojunk=False).ratio(); nhanh = len(t) / (len(b) / 48000)
-        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); sai = lech_o(n, t) + dau_; diem -= .3 * len(sai) / max(4, len(sach(t).split()))
+        diem = d - (.1 if dau < .6 else 0) - (.1 if nhanh > 24 else 0) - (.2 if hut(n, t) else 0); dau_ = [] if MIEN else lech_dau(n, t); sai = lech_o(n, t) + dau_; diem -= .3 * len(sai) / max(4, len(sach(t).split())); diem += CHON(b, t) if CHON else 0
         if tot is None or diem > tot[0]: tot = (diem, b, sai)
         for i in sai: DOC[i] = (DOC.get(i, 0) + 1) % 4
+        if CHON: continue
         if tot[2] and lan < (5 if lech_o(n, t) else 4): continue
         if tot[0] > (.9 if len(t) > 25 else .84) or lan > 2 and tot[0] > .8: break
     if tot is None: return t, -1

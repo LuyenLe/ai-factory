@@ -39,8 +39,47 @@ def nang(b, ve, nghi=.16):
     return np.concatenate(ra[:-1])
 
 
+def nhip(x, sr, so):
+    """nhịp kể: số tiếng mỗi giây (không tính chỗ nghỉ) và độ lên xuống của giọng (nửa cung)"""
+    import parselmouth
+    w = sr // 100; e = np.convolve(np.abs(x), np.ones(w * 2) / w / 2, 'same')[::w]; on = e > np.percentile(e, 90) * .06; i = np.where(on)[0]; on = on[i[0]:i[-1] + 1]; im = k = 0
+    for y in np.r_[on, True]:
+        if not y: k += 1
+        else: im += k if k >= 12 else 0; k = 0
+    F = parselmouth.Sound(x.astype('f8'), sr).to_pitch_ac(time_step=.01, pitch_floor=130, pitch_ceiling=550).selected_array['frequency']; h = 12 * np.log2(F[F > 0] / 200)
+    return so / ((len(on) - im) / 100), float(np.percentile(h, 92) - np.percentile(h, 8))
+
+
+def diem_ke(b, t):
+    """bản ghi giọng đọc thật của cô: 3,2 đến 4,2 tiếng mỗi giây, lên xuống 6 đến 9 nửa cung; lượt thu nào gần như thế thì được chọn"""
+    r, h = nhip(b, 48000, len(T.sach(t).split())); return -.12 * max(0, abs(r - 3.7) - .3) - .02 * max(0, 7 - h) - .02 * max(0, h - 10)
+
+
+NGHI = {',': .3, '.': .6, '?': .6, '!': .6, ':': .3}
+
+
+def ke(t):
+    """lời kể: chọn lượt thu có nhịp tự nhiên, chậm lại nếu vẫn nhanh, chỗ có dấu câu thì nghỉ đủ lâu như người kể chuyện"""
+    cu = T.tep; T.tep = lambda t: cu(t) + '_ke'; T.CHON = diem_ke
+    try: _, d = T.thu(t); p = T.tep(t)
+    finally: T.tep, T.CHON = cu, None
+    doc = lambda b, *f: np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'mp3', '-i', '-', *f, '-f', 'f32le', '-ar', '24000', '-ac', '1', '-'], input=b, capture_output=True, check=True).stdout, '<f4').copy()
+    b = open(p + '.mp3', 'rb').read(); r, h = nhip(doc(b), 24000, len(T.sach(t).split())); cham = float(np.clip(4 / r, .85, 1)); x = doc(b, '-af', f'rubberband=tempo={cham:.4f}:formant=preserved:pitchq=quality')
+    def ghi(x):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-b:a', '48k', '-map_metadata', '-1', '-y', p + '_nghi.mp3'], input=x.astype('<f4').tobytes(), check=True); return open(p + '_nghi.mp3', 'rb').read()
+    M = [int(m) / 100 for m in moc(ghi(x), t).split('|')[0].split(',')]; ra, a, i = [], 0, 0; e = np.convolve(np.abs(x), np.ones(480) / 480, 'same')
+    for w in t.split():
+        i += len(T.sach(w).split())
+        if w[-1] not in NGHI or i >= len(M): continue
+        v = int(M[i] * 24000); u = max(int(M[i - 1] * 24000) + 2400, v - 14400); im = np.where(e[u:v + 1200] < max(.006, e[u:v + 1200].min() * 1.3))[0]; c = u + int(im[len(im) // 2]); co = len(im) / 24000  # chỗ lặng nhất trước tiếng sau dấu câu
+        them = max(0, NGHI[w[-1]] - co); mem = np.linspace(1, 0, 240); y = x[a:c].copy(); y[-240:] *= mem; ra += [y, np.zeros(int(them * 24000), 'f4')]; x[c:c + 240] *= mem[::-1]; a = c
+    x = np.concatenate(ra + [x[a:]]); return x, ghi(x), d, (round(r, 2), round(cham, 2), round(h, 1))
+
+
 def mot(a):
-    vai, t, nhanh, ve = a; T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
+    vai, t, nhanh, ve = a
+    if vai == 'thay' and not ve: T.GIONG = VAI[vai][0]; x, b, d, so = ke(t); return [len(x), base64.b64encode(b).decode(), d, moc(b, t), so]
+    T.GIONG, cao = VAI[vai]; _, d = T.thu(t); p = T.tep(t); o = json.load(open(p + '.json')); b = open(p + '.mp3', 'rb').read()
     if cao != 1 or nhanh != 1:
         q = f"{p}_{cao}_{nhanh}.mp3"; r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.mp3', '-af', f'rubberband=pitch={cao}:tempo={nhanh}:formant=shifted', '-ar', '24000', '-b:a', '48k', '-map_metadata', '-1', '-y', q], capture_output=True, text=True); assert not r.returncode, r.stderr; b = open(q, 'rb').read()
     if ve:
@@ -54,4 +93,4 @@ if __name__ == '__main__':
         A = [(v, t.replace('…', ''), n, c) for v, t, n, c in K[i].values()]
         with ProcessPoolExecutor(2) as x: R = list(x.map(mot, A))
         open(f'{D}/../site/giong/phim_{i}.js', 'w').write('napGiong({\n' + ',\n'.join(f'"phim_{i}.{k}":"{r[0]}|{r[1]}","phim_{i}.{k}#":"{r[3]}"' for k, r in zip(K[i], R)) + '\n});\n')
-        for (k, (v, t, *_)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')
+        for (k, (v, t, *_)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[4] if len(r) > 4 else ""} {r[3].split("|")[0]}')
