@@ -71,6 +71,6 @@ if __name__ == '__main__':
     K = json.loads(subprocess.check_output(['node', '-e', f"const K=eval(require('fs').readFileSync('{D}/../site/kich.js','utf8')+';KICH');console.log(JSON.stringify(Object.fromEntries(Object.entries(K).map(([i,k])=>[i,Object.fromEntries(Object.entries(k.thoai).map(([j,[v,t]])=>[j,[v,(k.doc||{{}})[j]||t,(k.nhanh||{{}})[j]||1,(k.cao||{{}})[j]||null]]))]))))"]))
     for i in sys.argv[1:] or K:
         A = [(v, t.replace('…', ''), n, c) for v, t, n, c in K[i].values()]
-        with ProcessPoolExecutor(2) as x: R = list(x.map(mot, A))
+        with ProcessPoolExecutor(int(os.environ.get('THO', 2))) as x: R = list(x.map(mot, A))
         open(f'{D}/../site/giong/phim_{i}.js', 'w').write('napGiong({\n' + ',\n'.join(f'"phim_{i}.{k}":"{r[0]}|{r[1]}","phim_{i}.{k}#":"{r[3]}"' for k, r in zip(K[i], R)) + '\n});\n')
         for (k, (v, t, *_)), r in zip(K[i].items(), R): print(f'{r[2]:.2f} {r[0] / 24000:.1f}s {v}: {t}   {r[3].split("|")[0]}')

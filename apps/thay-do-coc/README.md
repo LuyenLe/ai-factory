@@ -23,6 +23,7 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 | `kho/`, `site/kho/` | Kho tra cứu: nguồn và bản đã gộp (`python3 kho/nap_kho.py`) |
 | `site/noidung.js`, `site/lon.js` | Bài viết nội dung và màn hình người lớn |
 | `site/kich.js`, `site/hoathinh.js` | Kịch bản, đạo diễn và các cảnh của phim hoạt hình |
+| `site/phimanh.js`, `cong-cu/tach_tranh.py` | Phim dựng từ tranh có sẵn: tách nhân vật khỏi nền, máy quay và hiệu ứng theo lời (mẫu: `site/phim_bodua.js`). Tranh không có trong kho này |
 | `site/nguoixua.js`, `site/canhxua.js` | Nhân vật thời xưa có khung xương; cảnh làng quê, đêm trăng, nhà gỗ |
 | `site/giong/nen.js` | Tiếng nền: chim, suối, gió, dế, sáo trúc (`cong-cu/tao_nen.py`) |
 | `site/tranh.js` | Hình vẽ SVG |

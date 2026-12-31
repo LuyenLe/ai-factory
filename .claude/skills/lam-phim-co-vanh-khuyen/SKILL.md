@@ -26,10 +26,12 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 
 - Mở đầu bằng **tên phim, ngắn gọn**; không mở bằng câu hỏi. Câu ngắn thì lấy nguyên câu ("Có công mài sắt có ngày nên kim"); câu dài thì lấy tên chuyện ("Câu chuyện bó đũa") và để nguyên câu làm bài học cuối phim. Nhấn cao hơn ở vế đầu (`cao`). Nghỉ khoảng 1,5 giây rồi mới vào chuyện.
 - Chuyện phải có **nguyên cớ**: nhân vật đang vướng điều gì, ai chỉ cho, làm thử ra sao, kết quả thế nào. Thường là chuyện trong một gia đình.
-- Người lớn trong chuyện giảng bằng việc làm trước, lời nói sau; có thể kể một tấm gương trong sử nước ta. Chi tiết lịch sử phải đúng.
+- Người lớn trong chuyện giảng bằng việc làm trước, lời nói sau; chỉ kể một tấm gương trong sử nước ta khi nó nối thẳng vào chuyện. **Không chen ví dụ lịch sử vào giữa chuyện gia đình**: đoạn Ngô Quyền trong phim bó đũa làm gãy mạch, chủ app đã bỏ. Chuyện lịch sử hay thì làm phim riêng. Chi tiết lịch sử phải đúng.
 - Bối cảnh là **thời xưa**: áo quần, nhà tranh, đồ dùng xưa. Không chen ví dụ thời nay vào giữa chuyện.
 - Kết: nhắc lại nguyên câu, một lời khuyên ngắn của cô, một tình huống của bạn Tí, rồi mời viết bình luận. Nghỉ rõ trước phần bạn Tí.
-- Phim dài khoảng 1 phút 20 đến 1 phút 50. Lời khen mới phải được duyệt trước.
+- Mỗi chuyện hai bản: **bản ngắn 45 đến 55 giây** (trọn chuyện, một câu chốt, một câu hỏi) để đăng video dọc, **bản dài 75 đến 95 giây** thêm phần làm hoà và tình huống bạn Tí. Cảnh dùng chung, danh sách riêng (`DIEN.bodua` là mẫu bản ngắn).
+- Giữa phim có một câu đố trước lúc gay cấn nhất ("Đố con, bó đũa có gãy không?") rồi nghỉ gần một giây cho trẻ đoán.
+- Lời khen mới phải được duyệt trước.
 
 ## Giọng và tiếng
 
@@ -70,7 +72,19 @@ Chủ app thấy bản đầu của phim bó đũa "chưa được hay lắm". �
 - **Đổi khung hình theo lời**: toàn cảnh, hai người, cận mặt người đang nói, cận phản ứng. Một khung không quá 3 đến 4 giây (`mayCat`).
 - **Diễn thay cho đứng**: mỗi câu lời kể có một việc nhìn thấy được, tắt tiếng vẫn hiểu. Nét mặt làm mạnh hơn đời thật.
 - Mỗi cảnh có **một chỗ bất ngờ hoặc buồn cười**, có tiếng động đi kèm.
-- Bản cảnh thử để ở `DIEN[tên].moi`, chạy với `THU=1`; so hai bản rồi mới thay cả phim.
+- Cảnh nối cảnh bằng **cắt thẳng** (`cat: 1`), không mờ chồng: mờ chồng cùng một nhân vật ra hai bóng, và nhân vật cảnh sau bay đè lên cảnh trước.
+- Chừa mép cho nút của TikTok, YouTube: chữ quan trọng nằm trong khoảng 6% đến 82% chiều cao. Dòng chữ lớn dài thì hạ máy quay để cây, đầu người nằm dưới chữ.
+- Trong cảnh `cat`, `luc()` vẫn chạy tiếp sau khi câu đọc xong; hành động kéo dài quá câu (bẻ ba chiếc đũa) mới diễn đủ.
+
+## Phim dựng từ tranh của chủ app (cách ưu tiên)
+
+Tranh chủ app gửi đẹp hơn hình vẽ bằng mã và tốn ít công hơn hẳn. Phim mẫu: `site/phim_bodua.js` (bản ngắn, dùng 14 trong 19 tranh).
+1. Chốt lời, rồi gửi chủ app bảng thao tác đánh số. **Đọc lại từng thao tác xem có đúng ý câu chuyện không trước khi gửi**: mình từng ghi "giằng cái chổi" cho cảnh tị nạnh, trong khi tị nạnh là đùn đẩy việc cho nhau; tranh vẽ theo bảng nên sai theo.
+2. Trong bảng ghi rõ: nét mặt từng người, đồ vật còn nguyên hay đã gãy, kiểu tóc và áo giữ y nhau ở mọi tranh, nhân vật khác nhau mặc khác màu. Xin tranh không có chữ, không có bong bóng thoại, mỗi tranh một tệp nếu được.
+3. Tách lớp: `tach_tranh.py bảng.webp thư_mục_ra --mau thư_mục_mẫu [--them ...]`. Tự cắt ô, phóng nét gấp 4, tách nhân vật khỏi nền, lấp nền, nối thêm trời cho chữ lớn. Xem lớp nhân vật có sót tay hay đồ cầm không; sót thì thêm vùng bằng `--them`. Cần `m.onnx` (realesr-animevideov3) và `isnetis.onnx` (skytnt/anime-seg) từ Hugging Face.
+4. Dựng bằng `HOATHINH.BO.phimTranh`: mỗi cảnh là một bảng khung hình theo lời (`khi`, `so`, `x`, `z`, `hieu`, `noi`). Không vẽ thêm người.
+5. Tranh chiếm phần trên, phụ đề nằm trong dải kem bên dưới, không che tranh.
+- Tranh của chủ app để ở `site/hinh/<phim>/`, **không đẩy lên GitHub công khai**.
 
 ## Mẹo dựng cảnh
 
