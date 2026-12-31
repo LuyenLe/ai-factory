@@ -16,8 +16,8 @@ from hashlib import md5
 import numpy as np
 
 GIONG, SR, DAN = os.environ.get('GIONG', 'Thái Sơn'), 24000, 'Nghe này. '  # giọng này hay nuốt phụ âm đầu câu, nên đọc một câu dẫn rồi cắt bỏ
-V = C = VB = None
-tep = lambda t: f"ts/{md5((t if GIONG == 'Thái Sơn' else GIONG + '|' + t).encode()).hexdigest()}"  # mỗi giọng một kho riêng
+V = C = VB = None; MIEN = os.environ.get('MIEN', '')  # MIEN=nam: đọc giọng Nam; nam_nhe: chỉ đổi d, gi và dấu ngã
+tep = lambda t: f"ts/{md5((t if GIONG == 'Thái Sơn' else GIONG + MIEN + '|' + t).encode()).hexdigest()}"  # mỗi giọng một kho riêng
 
 
 def mo():
@@ -69,6 +69,14 @@ def lech_o(n, t):
     return r
 
 
+def giong_nam(p):
+    """phiên âm giọng Bắc -> giọng Nam: d, gi đọc như y; ngã đọc như hỏi; n, t cuối sau a, ă, â, ơ, ư, o đọc như ng, c"""
+    p = p.replace('z', 'j').replace('5', '4')
+    if MIEN == 'nam':
+        for a, b in (('n', 'ŋ'), ('t̪', 'k')): p = re.sub(rf'(aː|a|əː|ə|yə|y|ɔ)([ɜ0-9]?){a}(?=[ .,!?;:]|$)', rf'\1\2{b}', p)
+    return p
+
+
 def phien_am():
     """chèn bước đổi phiên âm vào máy đọc; DOC[i] là cách đọc của tiếng thứ i trong lời (không kể câu dẫn)"""
     import vieneu.v3turbo as M
@@ -78,7 +86,7 @@ def phien_am():
         k = M.goc_(t, d).split(' '); n = len(sach(t).split()); chu = [i for i, x in enumerate(k) if re.search(r'\w', x)]
         if len(chu) == n:
             for j, i in enumerate(chu): c = DOC.get(M.dem_ + j - 2, 0); k[i] = O.sub(lambda m: CACH[c][m[0]] if 'k' not in k[i][m.end():] else ('o', 'oː', 'o', 'oʊ')[c] if m[0] == 'o' else m[0], k[i])
-        M.dem_ += n; return ' '.join(k)
+        M.dem_ += n; k = ' '.join(k); return giong_nam(k) if MIEN.startswith('nam') else k
     M._phonemize = f
 
 
