@@ -49,8 +49,10 @@ Góc bố mẹ → Quay video bài giảng: bài tự chạy như phim, khổ d�
     node cong-cu/quay.js c:maisat doc ra.mp4     # một câu
     node cong-cu/quay.js b:tu20 ngang ra.mp4     # cả bài
     node cong-cu/quay.js h:v3ss doc ra.mp4       # ngữ pháp, viết văn
+    node cong-cu/loi_gia.js motcay               # lời giả im lặng, để dựng hình trước khi thu giọng
+    node cong-cu/soat_phim.js motcay doc         # tự bắt lỗi hình (mặt bị che, tay sai chỗ, chữ rớt dòng) và ghép ảnh cả phim
 
-Câu có kịch bản trong `kich.js` thì chạy thành phim hoạt hình (hiện có `maisat`). Thu giọng các vai: `python cong-cu/thu_phim.py maisat`.
+Câu có kịch bản trong `kich.js` thì chạy thành phim hoạt hình (hiện có `maisat`, `motcay`). Thu giọng các vai: `python cong-cu/thu_phim.py maisat`.
 
 Tiếng nền luôn nhỏ hơn lời đọc chừng 15 dB trở lên. Tiếng chim, suối, gió, gà, dế, mài đá: [Mixkit](https://mixkit.co/license/#sfxFree) (Sound Effects Free License: dùng được trong video và sản phẩm bán, không phát lại riêng từng tiếng). Giai điệu sáo tự viết, tiếng nhạc cụ từ FluidR3 GM (giấy phép MIT).
 

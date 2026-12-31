@@ -7,7 +7,7 @@ from hashlib import md5
 import numpy as np
 import tao_giong as T
 
-VAI = {'thay': (os.environ.get('GIONG', 'Thái Sơn'), 1), 'ba': ('Kim Thanh', .94), 'be': ('Mỹ Duyên', 1.24), 'ti': ('Quỳnh Anh', 1.3)}
+VAI = {'thay': (os.environ.get('GIONG', 'Thái Sơn'), 1), 'ba': ('Kim Thanh', .94), 'be': ('Mỹ Duyên', 1.24), 'ti': ('Quỳnh Anh', 1.3), 'em': ('Quỳnh Anh', 1.36)}
 D = os.path.dirname(os.path.abspath(__file__))
 
 

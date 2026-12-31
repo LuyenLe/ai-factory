@@ -1,4 +1,4 @@
-/* Kịch bản phim hoạt hình. thoai: { khoá: [vai, lời] }, vai: thay, ba, be, ti. Cảnh diễn nằm trong hoathinh.js (DIEN).
+/* Kịch bản phim hoạt hình. thoai: { khoá: [vai, lời] }, vai: thay, ba, be, em, ti. Cảnh diễn nằm trong hoathinh.js (DIEN).
    Chuyện của câu cổ thì dựng bối cảnh thời xưa, ví dụ cũng lấy gương người xưa. an: lời không hiện phụ đề vì đã có chữ lớn.
    doc: cách đọc khác với phụ đề (bỏ dấu phẩy cho liền mạch).
    nhanh: hệ số tốc độ của câu nói (1.1 là nhanh hơn 10%).
@@ -28,4 +28,26 @@ maisat: { an: ['m1', 'c1'], doc: { a2: 'Bà đang mài thanh sắt này thành c
   c2: ['thay', 'Cứ kiên trì từng chút một, việc khó mấy cũng làm được.'],
   g1: ['thay', 'Bạn Tí cũng đang tập thổi sáo. Nhưng mới có hai hôm, bạn ấy đã kêu:'],
   g2: ['ti', 'Khó quá, tớ nghỉ thôi!'],
-  g3: ['thay', 'Con sẽ nói gì với Tí? Viết vào phần bình luận cho cô nhé!'] } } };
+  g3: ['thay', 'Con sẽ nói gì với Tí? Viết vào phần bình luận cho cô nhé!'] } },
+motcay: { an: ['m1', 'c1'], cao: { m1: [2, 1] }, doc: { k1: 'Nước ta bao lần đánh thắng kẻ thù to lớn, cũng chính nhờ vào sự đoàn kết của các thế hệ cha ông đời trước đấy các cháu ạ.' }, thoai: {
+  m1: ['thay', 'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao!'],
+  s1: ['thay', 'Ngày xưa, có hai anh em suốt ngày cãi nhau. Việc gì cũng tị, chẳng ai chịu giúp ai.'],
+  s2: ['be', 'Em làm đi, anh không làm đâu!'],
+  s3: ['em', 'Anh làm đi, em cũng không làm!'],
+  a1: ['thay', 'Bà thấy vậy, bèn gọi hai cháu lại, đưa ra một bó đũa.'],
+  a2: ['ba', 'Cháu nào bẻ gãy được bó đũa này, sẽ được bà thưởng.'],
+  a3: ['thay', 'Người anh bẻ đỏ cả mặt. Người em cũng gắng hết sức. Bó đũa vẫn không gãy.'],
+  a4: ['be', 'Khó quá bà ơi, không ai bẻ nổi đâu ạ!'],
+  b1: ['thay', 'Bà liền cởi dây buộc, rồi lần lượt bẻ gãy từng chiếc đũa.'],
+  b2: ['ba', 'Nếu bẻ từng chiếc đũa thì rất dễ, bẻ cả bó thì rất khó.'],
+  b3: ['ba', 'Khi các cháu không đoàn kết, cũng sẽ giống như từng chiếc đũa đơn lẻ.'],
+  b4: ['ba', 'Khi anh em cháu biết đoàn kết, đùm bọc, giúp đỡ lẫn nhau, thì sẽ giống như một bó đũa vậy.'],
+  k1: ['ba', 'Nước ta bao lần đánh thắng kẻ thù to lớn, cũng chính nhờ vào sự đoàn kết của các thế hệ cha ông đời trước đấy, các cháu ạ.'],
+  d1: ['ba', 'Ngày trước, Ngô Quyền cùng quân dân đẽo cọc nhọn, đóng xuống lòng sông Bạch Đằng.'],
+  d2: ['ba', 'Mỗi người một tay, cả nước một lòng, nên đánh tan quân giặc đấy!'],
+  e1: ['thay', 'Từ đó, hai anh em làm gì cũng có nhau. Anh gánh nước, em tưới rau.'],
+  e2: ['thay', 'Vườn nhà xanh tốt nhất làng.'],
+  c1: ['thay', 'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao!'],
+  c2: ['thay', 'Biết chung sức, việc lớn mấy cũng xong.'],
+  g1: ['thay', 'Bạn Tí đẩy xe lúa lên dốc một mình, đẩy mãi không được. Các bạn đứng bên đường nhìn.'],
+  g2: ['thay', 'Nếu con ở đó, con sẽ làm gì? Viết vào phần bình luận cho cô nhé!'] } } };
