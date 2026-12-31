@@ -1,5 +1,5 @@
 /* Bài học về câu (p 'cau'), viết văn (p 'van') và phân biệt ba loại câu dân gian (p 'loai', hiện ở cả ba mục).
-   y mở đầu · mau [[câu, giảng]] thầy làm mẫu · meo mẹo nhớ
+   y mở đầu · mau [[câu, giảng]] cô làm mẫu · meo mẹo nhớ
    b ngân hàng bài tập: có nhan thì [câu, thứ tự nhãn đúng, vì sao]; không thì [câu hỏi, [đáp án, nhiễu...], vì sao]
    cham: [câu tách bằng "|", thứ tự phần đúng, vì sao], hoi là câu hỏi chung · de đề viết, goi các điều tự kiểm */
 /* ===== NHẬN DẠNG CÂU ===== */

@@ -24,4 +24,4 @@ maisat: { an: ['c1'], thoai: {
   c2: ['thay', 'Cứ kiên trì từng chút một, việc khó mấy cũng làm được.'],
   g1: ['thay', 'Còn bạn Tí, tập thổi sáo mới hai hôm đã kêu:'],
   g2: ['ti', 'Khó quá, tớ nghỉ thôi!'],
-  g3: ['thay', 'Con sẽ nói gì với Tí? Viết vào phần bình luận cho thầy nhé!'] } } };
+  g3: ['thay', 'Con sẽ nói gì với Tí? Viết vào phần bình luận cho cô nhé!'] } } };

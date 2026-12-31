@@ -1,4 +1,4 @@
-# Thầy đồ Vành Khuyên
+# Cô giáo Vành Khuyên
 
 App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng thành ngữ, tục ngữ, ca dao; nhận ra các dạng câu tiếng Việt; và viết văn hay hơn.
 
@@ -6,7 +6,7 @@ App giúp học sinh tiểu học (lớp 1 đến 5) thuộc và dùng đúng th
 
 - 120 câu (40 thành ngữ, 51 tục ngữ, 29 ca dao), chia 40 bài, mỗi bài chỉ một loại câu. Trang chủ có 6 mục riêng: Thành ngữ, Tục ngữ, Ca dao, Ngữ pháp, Viết văn hay, Đọc hiểu. Mỗi câu có: từ khó, nghĩa, dùng khi nào, ví dụ, tranh vẽ, tiếng bắt vần.
 - 59 bài: các dạng câu, viết câu cho hay, 21 bài viết theo kiểu bài của từng lớp, 10 bài đọc hiểu (văn bản tự viết). Bài viết văn có phần để con tự viết. Các bài theo lớp soạn theo hiểu biết về Chương trình 2018, chưa đối chiếu từng dòng với văn bản gốc.
-- Mỗi bài theo thứ tự: thầy làm mẫu, thầy trò cùng làm, con tự làm.
+- Mỗi bài theo thứ tự: cô làm mẫu, cô trò cùng làm, con tự làm.
 - Ôn theo hẹn 1, 3, 7, 16, 35, 90 ngày. Mỗi lần nhớ đúng, bức tranh được in thêm một màu, như tranh Đông Hồ.
 - Phần người lớn: tra cứu khoảng 2.900 thành ngữ, tục ngữ, ca dao xếp theo bảng chữ cái, tìm được khi gõ không dấu; 12 bài viết nội dung thu hút và xưởng viết có Claude góp ý.
 - Góc bố mẹ: tiến độ, câu hay quên, tình huống để hỏi con trong bữa cơm.
@@ -60,7 +60,7 @@ Tiếng nền luôn nhỏ hơn lời đọc chừng 15 dB trở lên. Tiếng ch
 
 ## Giọng đọc
 
-VieNeu-TTS (Phạm Nguyễn Ngọc Bảo, giấy phép Apache 2.0), giọng "Thái Sơn". Mỗi clip được một mô hình nhận dạng tiếng nói nghe lại và chấm; clip kém thì thu lại.
+VieNeu-TTS (Phạm Nguyễn Ngọc Bảo, giấy phép Apache 2.0), giọng riêng của chủ app, tạo từ bản ghi của chính họ bằng `giong_rieng.py` (tệp giọng không để trong kho mã). Các vai trong phim dùng giọng có sẵn. Mỗi câu được đổi nhẹ cao độ và tốc độ theo cụm, xem `uon` trong `tao_giong.py`. Mỗi clip được một mô hình nhận dạng tiếng nói nghe lại và chấm; clip kém thì thu lại.
 
 ## Nguồn kho tra cứu
 
@@ -68,4 +68,4 @@ Một phần tự viết, phần còn lại lấy từ bộ VIVID (ReML-AI, gi�
 
 ## Dữ liệu
 
-Tiến độ lưu trên máy, và trong vùng riêng của tài khoản khi mở trên claude.ai. Nút "Nhờ thầy góp ý" gửi bài viết của con cho Claude; chỉ gửi khi bấm nút.
+Tiến độ lưu trên máy, và trong vùng riêng của tài khoản khi mở trên claude.ai. Nút "Nhờ cô góp ý" gửi bài viết của con cho Claude; chỉ gửi khi bấm nút.

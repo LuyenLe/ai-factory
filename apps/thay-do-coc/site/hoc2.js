@@ -216,7 +216,7 @@ meo: 'Tên, tác giả, nói về gì, thích nhất điều gì, lời mời.',
 ['Lời mời nào hấp dẫn nhất?', ['Bạn thử đọc trang đầu xem có dừng lại được không nhé!', 'Đọc đi.', 'Hết.'], 'Lời mời vui, có thử thách.']],
 de: 'Viết bài giới thiệu một cuốn sách hoặc truyện con thích, đừng kể hết cái kết.', goi: ['hoa', 'cham', 'cau6', 'moi'] });
 /* ===== ĐỌC HIỂU ===== */
-HOC({ i: 'd1gio', l: 1, p: 'doc', t: 'Chiếc ô của Thỏ', y: 'Thầy đọc trước, con nghe và chỉ tay theo. Rồi mình cùng tìm câu trả lời trong bài.', doan: ['Chiếc ô của Thỏ', 'Trời mưa to. Thỏ có một chiếc ô đỏ. Thỏ thấy Nhím ướt lướt thướt. Thỏ gọi: “Nhím ơi, vào đây với tớ!” Hai bạn đi chung một ô. Ô hơi chật nhưng rất vui.'],
+HOC({ i: 'd1gio', l: 1, p: 'doc', t: 'Chiếc ô của Thỏ', y: 'Cô đọc trước, con nghe và chỉ tay theo. Rồi mình cùng tìm câu trả lời trong bài.', doan: ['Chiếc ô của Thỏ', 'Trời mưa to. Thỏ có một chiếc ô đỏ. Thỏ thấy Nhím ướt lướt thướt. Thỏ gọi: “Nhím ơi, vào đây với tớ!” Hai bạn đi chung một ô. Ô hơi chật nhưng rất vui.'],
 mau: [['Thỏ có một chiếc ô đỏ.', 'Hỏi ô màu gì, con tìm chữ đỏ ngay trong câu này.'], ['Ô hơi chật nhưng rất vui.', 'Hỏi vì sao vui, con nghĩ thêm: vì có bạn đi cùng.']],
 meo: 'Đọc câu hỏi, rồi tìm câu trả lời ở trong bài.', b: [
 ['Trời hôm ấy thế nào?', ['Mưa to', 'Nắng to', 'Có tuyết'], 'Câu đầu tiên viết: Trời mưa to.'],

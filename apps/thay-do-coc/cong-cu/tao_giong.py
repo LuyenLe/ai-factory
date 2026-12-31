@@ -22,7 +22,7 @@ tep = lambda t: f"ts/{md5((t if GIONG == 'Thái Sơn' else GIONG + '|' + t).enco
 
 def mo():
     global V, C, VB
-    if V: return
+    if C: return
     import onnxruntime as o
     from vieneu import Vieneu
     x = o.SessionOptions(); x.intra_op_num_threads = 1; x.inter_op_num_threads = 1
@@ -79,10 +79,49 @@ def thu(t):
         if tot is None or diem > tot[0]: tot = (diem, b)
         if tot[0] > (.9 if len(t) > 25 else .84) or lan > 2 and tot[0] > .8: break
     if tot is None: return t, -1
-    d, b = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = soxr.resample(b, 48000, SR); m = 240; c[:m] *= np.linspace(0, 1, m); c[-m:] *= np.linspace(1, 0, m)
-    x = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '40k', '-map_metadata', '-1', '-f', 'mp3', '-'], input=(np.clip(c, -1, 1) * 32767).astype('<i2').tobytes(), capture_output=True, check=True).stdout
-    open(p + '.mp3', 'wb').write(x); json.dump({'d': float(d), 'n': len(c), 't': t}, open(p + '.tmp', 'w'), ensure_ascii=False); os.rename(p + '.tmp', p + '.json')
+    d, b = tot; b = b * (.104 / np.sqrt(np.mean(b[np.abs(b) > .01] ** 2))); c = np.clip(soxr.resample(b, 48000, SR), -1, 1)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', p + '.flac'], input=(c * 32767).astype('<i2').tobytes(), check=True)
+    lp = logp(b); n, moc = nghe(lp); k = len(b) / 48000 / len(lp); json.dump({'d': float(d), 't': t, 'nghe': n, 'moc': [round(m * k, 3) for m in moc]}, open(p + '.goc', 'w'), ensure_ascii=False); hoan(t)
     return t, float(d)
+
+
+def uon(c, t, n, moc, luc=1, lan=0):
+    """giọng có lúc nhanh lúc chậm, lúc cao lúc thấp: cắt ở chỗ nghỉ thành từng cụm, mỗi cụm đổi nhẹ cao độ (tối đa .9 nửa cung) và tốc độ (tối đa 7%)"""
+    from random import Random
+    w = 120; e = np.convolve(np.abs(c), np.ones(240) / 240, 'same')[::w]; im = e < .006; cat, s = [], None  # chỗ nghỉ dài hơn 0,12 giây
+    for i, x in enumerate(np.r_[im, False]):
+        if x and s is None: s = i
+        elif not x and s is not None:
+            if (i - s) * w > .12 * SR and s * w > .25 * SR and i * w < len(c) - .25 * SR: cat.append((s + i) // 2 * w)
+            s = None
+    B = [0] + cat + [len(c)]; ngau = Random(f'{t}{lan}'); goc = [i for i, x in enumerate(t) if not x.isspace()]; ra, tong = [], max(1, len(n.replace(' ', '')))
+    cho = lambda s: goc[min(len(goc) - 1, round(sum(1 for x, m in zip(n, moc) if x != ' ' and m < s) / tong * (len(goc) - 1)))]
+    for a, b in zip(B, B[1:]):
+        x, y = cho(a / SR), cho(b / SR); y = next((k for k in range(max(x, y - 5), min(len(t), y + 6)) if t[k] in '.!?…:,;'), y); dau = next((k for k in t[y:] if k in '.!?…'), '.'); het = t[y] in '.!?…'; dai = len(t[x:y].split())
+        cao = {'?': .4, '!': .5}.get(dau, 0) + (.25 if a == 0 else -.1) - (.35 if het and dau == '.' else 0) + ngau.uniform(-.25, .25)
+        nhanh = 1 + {'?': .01, '!': .03}.get(dau, 0) + (.03 if dai > 7 else -.03 if dai < 4 else 0) - (.025 if het and len(B) > 2 else 0) + ngau.uniform(-.02, .02)
+        cao, nhanh = float(np.clip(cao, -.9, .9)) * luc, 1 + (float(np.clip(nhanh, .93, 1.07)) - 1) * luc; z = c[a:b]
+        if len(z) > .3 * SR:
+            z = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'rubberband=pitch={2 ** (cao / 12):.5f}:tempo={nhanh:.4f}:formant=preserved:pitchq=quality', '-f', 'f32le', '-'], input=z.astype('<f4').tobytes(), capture_output=True, check=True).stdout, '<f4').copy()
+            k = min(120, len(z) // 4); z[:k] *= np.linspace(0, 1, k); z[-k:] *= np.linspace(1, 0, k)
+        ra.append(z)
+    return np.concatenate(ra)
+
+
+def hoan(t):
+    """bản thu gốc (.flac) -> uốn giọng -> mp3 dùng trong app; đổi cách uốn thì chỉ cần chạy lại bước này"""
+    import soxr
+    p = tep(t); o = json.load(open(p + '.goc')); c = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p + '.flac', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, '<f4').copy()
+    ro = lambda a: SequenceMatcher(None, sach(nghe(logp(np.r_[np.zeros(4800, 'f4'), soxr.resample(a, SR, 48000)]))[0]), sach(t), autojunk=False).ratio()
+    mo(); goc, tot = ro(c), None
+    for luc, lan in ((1, 0), (1, 1), (.6, 2), (.6, 3)):  # uốn xong nghe lại; kém rõ hơn bản gốc thì thử kiểu khác, uốn nhẹ hơn
+        u = uon(c, t, o['nghe'], o['moc'], luc, lan); d = ro(u)
+        if tot is None or d > tot[0]: tot = d, u
+        if d >= goc - .02: break
+    c = tot[1] if tot[0] >= goc - .05 else c; m = 240; c[:m] *= np.linspace(0, 1, m); c[-m:] *= np.linspace(1, 0, m)
+    x = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '40k', '-map_metadata', '-1', '-f', 'mp3', '-'], input=(np.clip(c, -1, 1) * 32767).astype('<i2').tobytes(), capture_output=True, check=True).stdout
+    open(p + '.mp3', 'wb').write(x); json.dump({'d': o['d'], 'n': len(c), 't': t}, open(p + '.tmp', 'w'), ensure_ascii=False); os.rename(p + '.tmp', p + '.json')
+    return t, o['d']
 
 
 def dong_goi(g, d):

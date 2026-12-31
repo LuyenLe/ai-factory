@@ -102,8 +102,8 @@ document.body?.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" style
 /* vẽ một bức: muc 0..4 là số màu đã in */
 const tranh = (a, muc = 4, nhan = '') => { const [nen, ...ds] = a.split('|');
   return `<svg class="tr t${muc}" viewBox="0 0 400 260" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${nhan || 'Tranh minh hoạ'}">${NEN[nen]}${ds.map(d => { const [n, x, y, s, f] = d.split(' '); return `<use href="#s-${n}" transform="translate(${x} ${y}) scale(${f ? -s : s} ${s})"/>`; }).join('')}</svg>`; };
-/* thầy đồ Vành Khuyên cỡ lớn, có nét mặt: vui, nghi, mung */
-const chim = (mat = 'vui') => { const n = mat === 'nghi', m = mat === 'mung', dx = n ? 3 : 1.5, dy = n ? -5 : 0; return `<svg class="chim t4" viewBox="-66 -128 132 132" role="img" aria-label="Thầy đồ Vành Khuyên"><g class="s">
+/* cô giáo Vành Khuyên cỡ lớn, có nét mặt: vui, nghi, mung */
+const chim = (mat = 'vui') => { const n = mat === 'nghi', m = mat === 'mung', dx = n ? 3 : 1.5, dy = n ? -5 : 0; return `<svg class="chim t4" viewBox="-66 -128 132 132" role="img" aria-label="Cô giáo Vành Khuyên"><g class="s">
 <path class="f" style="fill:var(--l2)" d="M-20-20L-46-2-36 0-30 3-14-8z"/><path d="M-11-8V1M11-8V1" style="stroke-width:4"/><path d="M-19 2l8-3 7 3M4 2l7-3 8 3"/>
 <path class="f" style="fill:var(--c)" d="M-24-52Q-44-28-28-10 0 0 28-10 44-28 24-52z"/><path class="f" style="fill:var(--c2)" d="M-10-50L0-36 10-50z"/><path d="M0-36V-5"/><g class="k"><circle cx="5" cy="-27" r="1.8"/><circle cx="5" cy="-16" r="1.8"/></g>
 <path class="f" style="fill:var(--l)" d="M0-112C26-112 42-96 42-76 42-56 24-45 0-45S-42-56-42-76C-42-96-26-112 0-112z"/><path style="fill:var(--v);stroke:none" d="M-31-55Q-15-69 0-66 15-69 31-55 19-46.5 0-46.5T-31-55z"/>
