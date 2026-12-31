@@ -34,7 +34,7 @@ let SM = null;
 /* ---- giọng đọc: clip thu sẵn trong giong/*.js, mỗi câu một gói ---- */
 let ac, luot = 0, dang = [], mo = null, ds_ = []; const KHO = {}, NAP = {}, DEM = new Map(), TRE = 1105 / 24000, cho = ms => new Promise(r => setTimeout(r, ms));
 window.napGiong = o => Object.assign(KHO, o);
-const goi = k => k.startsWith('phim_') ? k.split('.')[0] : k.includes('.') ? (cOf(k.split('.')[0]) ? k.split('.')[0] : 'h_' + k.split('.')[0]) : 'chung';
+const goi = k => /^(phim|nd)_/.test(k) ? k.split('.')[0] : k.includes('.') ? (cOf(k.split('.')[0]) ? k.split('.')[0] : 'h_' + k.split('.')[0]) : 'chung';
 const nap = n => NAP[n] ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = `giong/${n}.js`; s.onload = ok; s.onerror = () => { delete NAP[n]; s.remove(); no(Error('tai')); }; document.head.append(s); });
 function moTieng() { try { if (!ac) { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {} ac = new (window.AudioContext || window.webkitAudioContext)(); } if (ac.state !== 'running') mo = ac.resume().catch(() => {}); } catch {} }
 function clip(k) { let c = DEM.get(k); if (!c) { const [n, b] = KHO[k].split('|'), t = atob(b), u = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) u[i] = t.charCodeAt(i); c = new Promise((ok, no) => { const r = ac.decodeAudioData(u.buffer, ok, no); r?.catch?.(no); }).then(a => { const d = n / 24000; return { a, d, o: a.duration - d > .03 ? Math.min(TRE, a.duration - d) : 0 }; }); if (DEM.size > 160) DEM.clear(); DEM.set(k, c); c.catch(() => DEM.delete(k)); } return c; }
