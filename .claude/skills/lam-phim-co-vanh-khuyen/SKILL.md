@@ -28,8 +28,10 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 - Chuyện phải có **nguyên cớ**: nhân vật đang vướng điều gì, ai chỉ cho, làm thử ra sao, kết quả thế nào. Thường là chuyện trong một gia đình.
 - Người lớn trong chuyện giảng bằng việc làm trước, lời nói sau; chỉ kể một tấm gương trong sử nước ta khi nó nối thẳng vào chuyện. **Không chen ví dụ lịch sử vào giữa chuyện gia đình**: đoạn Ngô Quyền trong phim bó đũa làm gãy mạch, chủ app đã bỏ. Chuyện lịch sử hay thì làm phim riêng. Chi tiết lịch sử phải đúng.
 - Bối cảnh là **thời xưa**: áo quần, nhà tranh, đồ dùng xưa. Không chen ví dụ thời nay vào giữa chuyện.
-- Kết: nhắc lại nguyên câu, một lời khuyên ngắn của cô, một tình huống của bạn Tí, rồi mời viết bình luận. Nghỉ rõ trước phần bạn Tí.
-- Mỗi chuyện hai bản: **bản ngắn 45 đến 55 giây** (trọn chuyện, một câu chốt, một câu hỏi) để đăng video dọc, **bản dài 75 đến 95 giây** thêm phần làm hoà và tình huống bạn Tí. Cảnh dùng chung, danh sách riêng (`DIEN.bodua` là mẫu bản ngắn).
+- Kết: nhắc lại nguyên câu, một lời khuyên ngắn của cô, rồi một câu hỏi về chính con để mời viết bình luận. Tình huống bạn Tí chỉ dùng khi không làm gãy mạch; có thì nghỉ rõ trước đó.
+- **Làm bản đầy đủ, khoảng 90 đến 100 giây, kể cả cho video dọc.** Bản rút còn 60 giây của phim bó đũa bị chủ app chê là "chưa truyền tải được hết thông điệp". Thông điệp cần đủ năm bước: lúc đầu sai thế nào, thử thách, người lớn làm cho thấy, lời giảng trọn ý, rồi **nhân vật đổi khác nhìn thấy được**.
+- Cho nhân vật đổi khác bằng chính việc đã làm sai lúc đầu: cái chổi hai anh em đùn đẩy ở đầu phim, cuối phim anh quét, em bưng rổ hốt lá (`mLam`). Trẻ tự rút ra bài học, không cần giảng thêm.
+- Trước lời giảng, cho trẻ trong phim hỏi một câu ("Ơ, sao bà bẻ được ạ?") để lời giảng thành câu trả lời.
 - Giữa phim có một câu đố trước lúc gay cấn nhất ("Đố con, bó đũa có gãy không?") rồi nghỉ gần một giây cho trẻ đoán.
 - Lời khen mới phải được duyệt trước.
 
@@ -46,6 +48,7 @@ Thư mục làm việc: `apps/thay-do-coc`. Kho này công khai: không đưa l�
 
 Tay
 - Tay trái, tay phải đúng bên; khuỷu gập đúng chiều, không bẻ chéo ra trước.
+- **Bàn tay phải ôm lấy vật**: bốn ngón quấn qua vật, ngón cái đè lên trên, vật dài thò ra ngoài hai bàn tay, thấy cả hai ống tay áo. Dùng `om(A)` rồi `cam(A, vat)`; vật dựng hay nghiêng thì khai `A.gT`, `A.gS` là góc của vật. Nắm tròn đặt cạnh vật từng bị chê. Phóng to ảnh cỡ thật để xem từng chỗ cầm, nhất là lúc vừa cắt cảnh và lúc đang đưa vật qua lại.
 - Tay cầm quạt, cầm đồ luôn ở **trước** thân, không đưa ra sau lưng. Vật vẽ trên thân, dưới bàn tay cầm nó.
 - Lúc nói chuyện tay dưới vai, cử động nhỏ.
 - Khoác vai, xoa đầu: tay vòng **sau** đầu người kia, không ngang mặt.
@@ -90,9 +93,9 @@ Chủ app gửi tranh thì **vẽ lại nhân vật và cảnh theo tranh**, có
 
 ## Tiếng động
 
-- Mỗi động tác có một tiếng thật của riêng nó, khớp đúng lúc: bước chân, chổi quét, gỗ kẽo kẹt, đũa gãy, ngã, trẻ cười, nước rót, vỗ cánh. Chủ app chê bản đầu là "âm thanh chưa sống động".
-- Tiếng nằm trong `giong/nen.js`, tạo bằng `cong-cu/tao_dong.py` (chạy sau `tao_nen.py`). Gọi bằng `q.tieng('gay', ms)`. Có sẵn: ken, ken2, gay, gay2, roidua, nga, boing2, cuoiem, cuoihai, reo, votay2, quet, gio, chan, rot, gacuc, gagay, canh.
-- Tiếng cười, tiếng reo đặt vào khoảng lặng, không chồng lên lời kể.
+- Mỗi động tác có một tiếng thật của riêng nó, khớp đúng lúc: bước chân, chổi quét, gỗ kẽo kẹt, đũa gãy, ngã, nước rót, vỗ cánh. Chủ app chê bản đầu là "âm thanh chưa sống động".
+- Tiếng nằm trong `giong/nen.js`, tạo bằng `cong-cu/tao_dong.py` (chạy sau `tao_nen.py`). Gọi bằng `q.tieng('gay', ms)`. Có sẵn: ken, ken2, gay, gay2, roidua, nga, boing2, quet, gio, chan, rot, gacuc, gagay, canh.
+- **Không dùng tiếng cười, tiếng reo lấy từ kho tiếng có sẵn**: chủ app chê "không ổn tí nào", nghe lạc với nhân vật. Vui thì diễn bằng nét mặt; muốn có tiếng cười thì xin chủ app thu thật.
 
 ## Mẹo dựng cảnh
 

@@ -31,7 +31,7 @@ maisat: { an: ['m1', 'c1'], doc: { a2: 'Bà đang mài thanh sắt này thành c
   g3: ['thay', 'Con sẽ nói gì với Tí? Viết vào phần bình luận cho cô nhé!'] } },
 motcay: { ten: 'Câu chuyện bó đũa', an: ['m1', 'c1'], cao: { m1: [1.5], s2: [0, 1.6], s3: [.4, 2] }, doc: { e1: 'Từ đó, hai anh em làm gì cũng có nhau. Anh gánh nước. Em tưới rau.', e2: 'Vườn nhà, xanh tốt nhất làng.' }, thoai: {
   m1: ['thay', 'Câu chuyện bó đũa.'],
-  s1: ['thay', 'Ngày xưa, có hai anh em suốt ngày cãi nhau. Việc gì cũng tị, chẳng ai chịu giúp ai.'],
+  s1: ['thay', 'Ngày xưa, có hai anh em, việc gì cũng đùn đẩy cho nhau.'],
   s2: ['be', 'Em làm đi, anh không làm đâu!'],
   s3: ['em', 'Anh làm đi, em cũng không làm!'],
   a1: ['thay', 'Bà thấy vậy, bèn gọi hai cháu lại, đưa ra một bó đũa.'],
@@ -40,15 +40,17 @@ motcay: { ten: 'Câu chuyện bó đũa', an: ['m1', 'c1'], cao: { m1: [1.5], s2
   a3: ['thay', 'Người anh bẻ đỏ cả mặt. Người em cũng gắng hết sức. Bó đũa vẫn không gãy.'],
   a4: ['be', 'Khó quá bà ơi, không ai bẻ nổi đâu ạ!'],
   b1: ['thay', 'Bà liền cởi dây buộc, rồi lần lượt bẻ gãy từng chiếc đũa.'],
+  b0: ['em', 'Ơ, sao bà bẻ được ạ?'],
   b2: ['ba', 'Nếu bẻ từng chiếc đũa thì rất dễ, bẻ cả bó thì rất khó.'],
   b3: ['ba', 'Khi các cháu không đoàn kết, cũng sẽ giống như từng chiếc đũa đơn lẻ.'],
   b4: ['ba', 'Khi anh em cháu biết đoàn kết, đùm bọc, giúp đỡ lẫn nhau, thì sẽ giống như một bó đũa vậy.'],
+  d1: ['be', 'Em ơi, để anh quét sân!'],
+  d2: ['em', 'Em hốt lá cùng anh!'],
   e1: ['thay', 'Từ đó, hai anh em làm gì cũng có nhau. Anh gánh nước, em tưới rau.'],
   e2: ['thay', 'Vườn nhà xanh tốt nhất làng.'],
   c1: ['thay', 'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao!'],
   c2: ['thay', 'Biết chung sức, việc lớn mấy cũng xong.'],
-  g1: ['thay', 'Bạn Tí đẩy xe lúa lên dốc một mình, đẩy mãi không được. Các bạn đứng bên đường nhìn.'],
-  g2: ['thay', 'Nếu con ở đó, con sẽ làm gì? Viết vào phần bình luận cho cô nhé!'] } },
+  g3: ['thay', 'Còn con, con đã giúp anh chị em việc gì? Viết vào phần bình luận cho cô nhé!'] } },
 /* bản ngắn của Câu chuyện bó đũa, để đăng video dọc */
 bodua: { ten: 'Câu chuyện bó đũa', an: ['m1', 'c1'], cao: { m1: [1.5], s2: [0, 1.6], s3: [.4, 2] }, thoai: {
   m1: ['thay', 'Câu chuyện bó đũa.'],
